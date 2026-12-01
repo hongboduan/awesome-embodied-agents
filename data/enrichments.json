@@ -274,27 +274,27 @@
   },
   "2609.24170": {
     "arxivId": "2609.24170",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.24170",
-      "sourceUrl": "https://arxiv.org/pdf/2609.24170v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2609.24170v2",
+      "version": 2,
       "pageCount": 24,
       "textPages": 24,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.24170-v1.text.json",
-      "extractedAt": "2026-10-11T08:59:35Z"
+      "textPath": ".cache/papers/2609.24170-v2.text.json",
+      "extractedAt": "2026-12-01T16:14:58Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2: The model-facing context and execution loop. A frozen language model chooses world- frame end-effector (EEF) targets at the grasp point through move_eef. The action conversion module is non-learned. It validates the request, converts grasp-point targets to flange poses, plans joint paths, and constructs executable joint commands. Requested gripper changes follow the arm- motion phase. The two return routes are the two branches of a request. A rejected target returns an error as the tool result and causes no motion, so the model retries against the same observation; this is the dashed route. An accepted target returns its planned duration, executes, and only then produces the next observation with the achieved state and arrival error; this is the solid route. give_up requests termination, but only the environment determines success. The context retains the latest two RGB frames from each camera.",
       "figureLabel": "Figure 2",
       "selection": "source-hint",
-      "path": "assets/papers/2609.24170-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.24170v1",
+      "path": "assets/papers/2609.24170-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.24170v2",
       "page": 4,
-      "version": 1,
+      "version": 2,
       "width": 816,
       "height": 577,
       "crop": [
@@ -307,7 +307,7 @@
     "extractionFingerprint": "94bad81fdac2b943",
     "ai": {
       "status": "editorial-preserved",
-      "version": 1,
+      "version": 2,
       "message": "人工内容保留。"
     }
   },
@@ -20139,6 +20139,435 @@
         186.11,
         596.0,
         514.91
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.40946": {
+    "arxivId": "2611.40946",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.40946",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40946v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.40946-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:01Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of asynchronous skill scheduling and compact planner training. Left: Unlike blocking serial agents, our scheduler overlaps planning with execution, reacts to mid-skill reports, waits for post-motion observation when needed, and commits conditional successor skills via run_if, outperforming methods like VIA, AgenticRoboRL-9B, and RPent across time budgets. Middle: We fine-tune Qwen3.5-9B under DeepSeek-V4.1-Flash supervision, off-clock time-aligned DAgger, and multi-skill refinement, with low latency inference enabled by prefix KV caching, bounded reasoning tokens, and speculative MTP decoding. Right: Evaluation covers LIBERO, LIBERO-Pro, LIBERO-Plus, and physical ReBot, Franka, and RealMan robots.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.40946-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40946v1",
+      "page": 2,
+      "version": 1,
+      "width": 966,
+      "height": 504,
+      "crop": [
+        64.87,
+        71.95,
+        547.13,
+        323.16
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.40769": {
+    "arxivId": "2611.40769",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.40769",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40769v1",
+      "version": 1,
+      "pageCount": 33,
+      "textPages": 33,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.40769-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:04Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. A self-verification framework for LLM agents that control robots. Left: a VLA policy executes a task; after it drops the shoe beside the box, an agent takes over and puts the shoe into the box. With RoboVerify, the agent samples K candidate actions per decision and verifies them to choose one. Right:",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.40769-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40769v1",
+      "page": 1,
+      "version": 1,
+      "width": 934,
+      "height": 199,
+      "crop": [
+        68.72,
+        544.39,
+        535.35,
+        643.1
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.40424": {
+    "arxivId": "2611.40424",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.40424",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40424v1",
+      "version": 1,
+      "pageCount": 31,
+      "textPages": 31,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.40424-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:07Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Omnimodal perception tasks. (a) In a crowded shopping mall, one shopper asks the robot for directions to the cinema while two others talk to each other. The labels show speaker IDs and English translations of their Mandarin utterances. The arrow shows whom the speaker is facing. (b) Given a spoken instruction, the robot locates the referenced object and returns a bounding box in its camera view.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.40424-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40424v1",
+      "page": 6,
+      "version": 1,
+      "width": 942,
+      "height": 412,
+      "crop": [
+        70.52,
+        70.89,
+        541.48,
+        276.17
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.40914": {
+    "arxivId": "2611.40914",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.40914",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40914v1",
+      "version": 1,
+      "pageCount": 29,
+      "textPages": 29,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.40914-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:10Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. The substrate is being standardized faster than it is being secured. (a) Public MCP-server counts on a log scale—roughly 50 at launch (Nov 2024), more than 10,000 by December 2025, 22,408 registry entries by April 2026 [14, 24, 88]—with the protocol milestones that institutionalized the agent substrate: A2A (April 2025) [34], its donation to the Linux Foundation (June 2025) [34], WebMCP at Google I/O (May 2026) [35, 36], and MCP and A2A under the Agentic AI Foundation (August 2026) [49]; monthly SDK downloads reached 97M by early 2026. (b) Authorization posture of 7,973 live remote MCP servers measured in May 2026 [125]: 40.55% expose tools with no authentication, and every one of 119 OAuth-enabled servers tested exhibited at least one authentication flaw. Substrates that grow by more than two orders of magnitude in seventeen months, while two in five service endpoints lack authentication, are the setting of this paper.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.40914-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40914v1",
+      "page": 6,
+      "version": 1,
+      "width": 814,
+      "height": 818,
+      "crop": [
+        39.83,
+        78.68,
+        446.18,
+        487.46
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39655": {
+    "arxivId": "2611.39655",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39655",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39655v1",
+      "version": 1,
+      "pageCount": 43,
+      "textPages": 43,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39655-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:14Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. We introduce EmbodiedBrain, a 3D visual harness designed to unleash capabilities of Vision–Language Models (VLMs).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39655-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39655v1",
+      "page": 1,
+      "version": 1,
+      "width": 1024,
+      "height": 952,
+      "crop": [
+        50.45,
+        222.26,
+        561.5,
+        697.83
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39816": {
+    "arxivId": "2611.39816",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39816",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39816v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39816-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:16Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. HardwareRSI for recursive self-improvement (RSI) of robot hardware. (a) An agent that revises its control software still acts and senses through the same hardware. In HardwareRSI, the agent can also edit the hardware design in CAD, operate the modified robot, and use the resulting observations to guide its next redesign. (b) In simulation, the original gripper is too wide to enter the bin (v0). A suction cup on a long rod reaches the bracket, but the bin rim obscures the contact (v1). Repositioning the wrist camera reveals that the bracket’s flat face is too narrow for the cup to seal (v2). The agent switches to long fingers (v3) and, after the bracket slips, adds rubber tips that allow it to lift the bracket out (v4). The insets show the wrist-camera views before and after repositioning. Labels above each trial show the hardware configuration, and labels below give the outcome. Agent-designed parts are orange, with earlier additions in lighter shades. The bracket is blue. (c) On a physical arm, the original gripper grasps only a corner of a wide box, and the box slips. The agent designs sleeves that fit over the gripper fingers (CAD model in inset) and lifts the box with the printed sleeves. After the first successful lift, the agent continues the recursive self-improvement loop with the redesigned gripper, reducing the lift time from 15.6 s to 9.0 s.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39816-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39816v1",
+      "page": 1,
+      "version": 1,
+      "width": 1054,
+      "height": 836,
+      "crop": [
+        42.96,
+        190.69,
+        569.05,
+        608.48
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39809": {
+    "arxivId": "2611.39809",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39809",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39809v1",
+      "version": 1,
+      "pageCount": 74,
+      "textPages": 74,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39809-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:22Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Embodied Virtual-to-Real Agents (EVA). A conceptual comparison of biological intelligence, which grew from sensorimotor interaction to visually guided behaviour and human language, with artificial intelligence, which has expanded from language and vision to GUI-based virtual agency. The dashed transition and question mark frame the step from virtual to physical-world agency as an open research direction, for which we propose EVA (Sec. 2.3).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39809-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39809v1",
+      "page": 1,
+      "version": 1,
+      "width": 966,
+      "height": 564,
+      "crop": [
+        64.87,
+        387.88,
+        547.05,
+        669.35
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39431": {
+    "arxivId": "2611.39431",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39431",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39431v1",
+      "version": 1,
+      "pageCount": 78,
+      "textPages": 78,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39431-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:27Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Agentic robotics across acting, building, and evolving. Acting: the Agent as Actor directs robot behavior through observation and action interfaces. Building: the Agent as Infrastructure constructs environments and datasets and orchestrates training, evaluation, and diagnosis. Evolving: the Agent as Evolver uses experimental feedback to select update targets, revise and validate system changes, and retain them for later use.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39431-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39431v1",
+      "page": 1,
+      "version": 1,
+      "width": 1012,
+      "height": 548,
+      "crop": [
+        44.89,
+        474.29,
+        550.44,
+        747.52
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39342": {
+    "arxivId": "2611.39342",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39342",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39342v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39342-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:28Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. RS-JEPA pipeline. (A) Stage 1 trains the world model and pretrains the other modules on demonstrations. (B) Each decision encodes the observation and the goal. (C) Upper levels search subgoal codes scored by the self-model and hold the first subgoal until the level below reaches it or exhausts its budget; Level 0 searches action chunks with the frozen world model. (D) The self-model predicts where the lower-level planner lands. (E) Each round retrains on executed outcomes only.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39342-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39342v1",
+      "page": 4,
+      "version": 1,
+      "width": 1015,
+      "height": 477,
+      "crop": [
+        52.5,
+        66.0,
+        559.52,
+        303.98
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39595": {
+    "arxivId": "2611.39595",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39595",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39595v1",
+      "version": 1,
+      "pageCount": 18,
+      "textPages": 18,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39595-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:31Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: The same held-out task under the starting harness H0 (top) and under a harness the agent learned for itself (bottom). Bars: model requests used, of a budget of 14; the learned harness finishes where H0 runs out.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39595-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39595v1",
+      "page": 1,
+      "version": 1,
+      "width": 962,
+      "height": 384,
+      "crop": [
+        66.0,
+        265.52,
+        546.69,
+        457.07
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39572": {
+    "arxivId": "2611.39572",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39572",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39572v1",
+      "version": 1,
+      "pageCount": 38,
+      "textPages": 38,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39572-v1.text.json",
+      "extractedAt": "2026-12-01T16:15:35Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of the survey through an illustrative cup-placement task. The four colored panels connect perception and state representation (Section 3), action interfaces and execution requirements (Section 4), decision-making, planning and coordination (Section 5), and closed-loop feedback and capability improvement (Section 6). Translucent cups depict predicted states used to inform action selection. Execution outcomes support recovery, while experience may support adaptation and learning whose gains and regressions require evaluation. These functions may share components; the section arrows indicate the organization of the survey rather than a fixed execution pipeline. The lower strip links these concerns to benchmarks, comparative results, and evaluation gaps (Section 7). * Required inputs depend on the action interface: a grasp pose may be supplied by the caller or determined internally by the executor.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39572-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39572v1",
+      "page": 1,
+      "version": 1,
+      "width": 1011,
+      "height": 624,
+      "crop": [
+        45.02,
+        404.27,
+        550.25,
+        715.86
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
