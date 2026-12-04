@@ -7851,27 +7851,27 @@
   },
   "2610.22471": {
     "arxivId": "2610.22471",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.22471",
-      "sourceUrl": "https://arxiv.org/pdf/2610.22471v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2610.22471v3",
+      "version": 3,
       "pageCount": 66,
       "textPages": 66,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.22471-v2.text.json",
-      "extractedAt": "2026-10-20T04:59:31Z"
+      "textPath": ".cache/papers/2610.22471-v3.text.json",
+      "extractedAt": "2026-12-04T01:12:17Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1 Probing the capability upper bound of GPT-6-Astra across 12 benchmarks under a unified protocol that 1) allows for in-context learning (ICL) on the training set and 2) extends the step limit (budget) up to 10×. RoboLab has no training set and thus no ICL; BEHAVIOR is not extended to 10× due to its large official budget. SOTA cut-off date: October 12, 2026. Details in Tab. 2.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.22471-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.22471v2",
+      "path": "assets/papers/2610.22471-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.22471v3",
       "page": 1,
-      "version": 2,
+      "version": 3,
       "width": 972,
       "height": 1006,
       "crop": [
@@ -7884,7 +7884,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -14403,40 +14403,40 @@
   },
   "2610.40799": {
     "arxivId": "2610.40799",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.40799",
-      "sourceUrl": "https://arxiv.org/pdf/2610.40799v1",
-      "version": 1,
-      "pageCount": 33,
-      "textPages": 33,
+      "sourceUrl": "https://arxiv.org/pdf/2610.40799v2",
+      "version": 2,
+      "pageCount": 42,
+      "textPages": 42,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.40799-v1.text.json",
-      "extractedAt": "2026-11-02T06:20:28Z"
+      "textPath": ".cache/papers/2610.40799-v2.text.json",
+      "extractedAt": "2026-12-04T01:12:13Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1 CaPtain-4B, a 4B open model post-trained with our pipeline CaPtain, controls a robot by writing code against low-level primitives. It improves over SFT across LIBERO and three perturbation suites, reaches 78.5 on LIBERO-PRO, and transfers zero-shot.",
-      "figureLabel": "Figure 1",
+      "caption": "Figure 2 Overview of CaPtain. Top: inference, one episode in CaPtain-Harness: at each request the policy writes a Python cell against a low-level API and receives text receipts and new images, for up to 60 requests. measure_object_- geometry returns measurements only (center, extents, heights); the grasp offset dz and orientation q are computed by the policy. Bottom: training and test: SFT on synthetic agent trajectories, then RL in which a physics critic turns privileged physical state into per-request credit; the critic is removed at test time.",
+      "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2610.40799-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.40799v1",
-      "page": 1,
-      "version": 1,
-      "width": 884,
-      "height": 454,
+      "path": "assets/papers/2610.40799-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.40799v2",
+      "page": 4,
+      "version": 2,
+      "width": 966,
+      "height": 516,
       "crop": [
-        85.29,
-        184.03,
-        526.74,
-        410.75
+        64.87,
+        56.93,
+        547.15,
+        314.32
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -18076,27 +18076,27 @@
   },
   "2611.25656": {
     "arxivId": "2611.25656",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.25656",
-      "sourceUrl": "https://arxiv.org/pdf/2611.25656v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2611.25656v2",
+      "version": 2,
       "pageCount": 16,
       "textPages": 16,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.25656-v1.text.json",
-      "extractedAt": "2026-11-20T07:27:15Z"
+      "textPath": ".cache/papers/2611.25656-v2.text.json",
+      "extractedAt": "2026-12-04T01:12:10Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2. A2-VLA overview. (a) The agent reconstructs demonstrated scenes, autonomously determines task-relevant affordance features, develops affordance-extraction skills, and tests cross-tool retargeting in simulation. Diagnostic feedback guides revisions; refined extraction skills enter the reusable library. (b) Encoded functional-region features join image, language, and robot-state tokens to condition the π0.5 action expert. It iteratively denoises action tokens, decoded into robot actions and an auxiliary affordance trajectory.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2611.25656-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.25656v1",
+      "path": "assets/papers/2611.25656-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.25656v2",
       "page": 5,
-      "version": 1,
+      "version": 2,
       "width": 960,
       "height": 545,
       "crop": [
@@ -18109,7 +18109,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -20964,6 +20964,357 @@
     "ai": {
       "status": "not-configured",
       "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2610.14018": {
+    "arxivId": "2610.14018",
+    "version": 3,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2610.14018",
+      "sourceUrl": "https://arxiv.org/pdf/2610.14018v3",
+      "version": 3,
+      "pageCount": 26,
+      "textPages": 26,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2610.14018-v3.text.json",
+      "extractedAt": "2026-12-04T01:12:20Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. RoboHarness is a minimal robot harness design contract that enables a wide range of embodiments to be trained in one agent. Left: each robot is a workspace with skills/, perception/, tools/ and robot config/; trajectories from all embodiments train one model (RoboCoder), co-trained with its harness. Top: scores of RoboCoder- 27B under RoboHarness and reference systems on BEHAVIOR, RoboDojo and RoboCasa365. Middle: rollouts on R1 Pro and ARX X5 where the agent writes and runs its own IK scripts. Bottom: the ∼200M-token data mixture.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2610.14018-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.14018v3",
+      "page": 1,
+      "version": 3,
+      "width": 904,
+      "height": 566,
+      "crop": [
+        83.19,
+        376.34,
+        534.81,
+        658.98
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 3,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.00920": {
+    "arxivId": "2612.00920",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.00920",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00920v1",
+      "version": 1,
+      "pageCount": 18,
+      "textPages": 18,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.00920-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:22Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Architectural overview of the RETAIN framework, showcasing its three key components: the online write (left), the bounded memory (middle) and the query-time read (right).",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.00920-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00920v1",
+      "page": 2,
+      "version": 1,
+      "width": 1015,
+      "height": 463,
+      "crop": [
+        52.5,
+        66.0,
+        559.51,
+        296.98
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.00725": {
+    "arxivId": "2612.00725",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.00725",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00725v1",
+      "version": 1,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.00725-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:26Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Overview of PuzzleMixEscape, an embodied escape-room benchmark spanning six capability dimensions. Representative puzzles illustrate how agents acquire and combine clues, reason about puzzle mechanisms, and interact with objects to progress toward escape. Individual levels may require multiple capabilities.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.00725-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00725v1",
+      "page": 2,
+      "version": 1,
+      "width": 960,
+      "height": 363,
+      "crop": [
+        66.0,
+        65.91,
+        546.0,
+        246.59
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.00636": {
+    "arxivId": "2612.00636",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.00636",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00636v1",
+      "version": 1,
+      "pageCount": 36,
+      "textPages": 36,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.00636-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:29Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Original conceptual schematic of action-dependent sensing. Actions change both object state and the sensing interface; inferred physical knowledge is conditional on the interaction protocol. No experimental data are depicted.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.00636-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.00636v1",
+      "page": 3,
+      "version": 1,
+      "width": 867,
+      "height": 153,
+      "crop": [
+        81.28,
+        332.72,
+        514.0,
+        408.51
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.01893": {
+    "arxivId": "2612.01893",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.01893",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01893v1",
+      "version": 1,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.01893-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:32Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 KARD system architecture. (a) Testing: the task agent reads the task brief, shared library, and frozen task skill, then submits Python programs to a sandboxed robot runtime or delegates fine contact alignment to a local agent with explicit step and motion limits. (b) Evolving: the agent edits the task skill during scored practice, and cross-run review merges run records and removes scene-specific parameters before freezing the skill for testing.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.01893-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01893v1",
+      "page": 4,
+      "version": 1,
+      "width": 941,
+      "height": 488,
+      "crop": [
+        71.67,
+        54.37,
+        541.78,
+        297.83
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.01439": {
+    "arxivId": "2612.01439",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.01439",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01439v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.01439-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3: Overview of the proposed BioAVNav framework.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.01439-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01439v1",
+      "page": 4,
+      "version": 1,
+      "width": 431,
+      "height": 456,
+      "crop": [
+        103.07,
+        49.69,
+        318.24,
+        277.34
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.01696": {
+    "arxivId": "2612.01696",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.01696",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01696v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.01696-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:38Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. System overview. (a) The execution-aware planner lists pots and safety shots, keeps those the robot can play from a reachable stance, and picks the best under simulated launch errors; the top view, to scale, shows a planned pot. Planner outputs are orange and simulator states green. (b) The walking policy brings the robot to the base target. (c) The striking policy adds an RL residual to a scripted stroke, while the legs follow a frozen walking policy with a small residual. (d) The simulated scene, with a side view of the cue path at contact.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.01696-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01696v1",
+      "page": 3,
+      "version": 1,
+      "width": 1014,
+      "height": 459,
+      "crop": [
+        52.5,
+        66.0,
+        559.48,
+        295.35
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.01411": {
+    "arxivId": "2612.01411",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.01411",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01411v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.01411-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:41Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of DexUnity. UniDexLab (left) provides research infrastructure for dexterous world models, spanning data, training, inference, and evaluation. UniDexWorld (right) is a unified egocentric world model that takes action sequences from either human hands or dexterous robotic hands as input and generates videos of the resulting manipulation along specified camera trajectories.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.01411-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01411v1",
+      "page": 1,
+      "version": 1,
+      "width": 1015,
+      "height": 363,
+      "crop": [
+        52.5,
+        284.13,
+        559.55,
+        465.27
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.40343": {
+    "arxivId": "2611.40343",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.40343",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40343v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.40343-v1.text.json",
+      "extractedAt": "2026-12-04T01:12:44Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2: FaT closed-loop architecture. FaT represents each frontier as a persistent multimodal token and presents all candidates jointly via a Set-of-Marks (SoM) bundle (RGB with detections, bird’s-eye occupancy map with indexed frontiers, and a feature table). A VLM performs comparative reasoning for frontier selection, with a geometric UCB fallback to guarantee progress. Stopping is governed by Bayesian SPRT, and rejected hypotheses trigger a 3D instance-level quarantine that reshapes spatial belief to prevent cyclic failures.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2611.40343-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40343v1",
+      "page": 3,
+      "version": 1,
+      "width": 1022,
+      "height": 614,
+      "crop": [
+        52.54,
+        45.11,
+        563.13,
+        351.82
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   }
