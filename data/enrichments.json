@@ -4018,27 +4018,27 @@
   },
   "2610.15814": {
     "arxivId": "2610.15814",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.15814",
-      "sourceUrl": "https://arxiv.org/pdf/2610.15814v1",
-      "version": 1,
-      "pageCount": 9,
-      "textPages": 9,
+      "sourceUrl": "https://arxiv.org/pdf/2610.15814v2",
+      "version": 2,
+      "pageCount": 13,
+      "textPages": 13,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.15814-v1.text.json",
-      "extractedAt": "2026-10-14T05:02:02Z"
+      "textPath": ".cache/papers/2610.15814-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:28Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2. Overview of the framework. The Executor plans and executes robot actions using current observations and accumulated experience. Across attempts, the Attributor diagnoses problems, proposes corrections, and refines them based on execution feedback. The Experience Memory stores skill, pending corrections, and execution history to guide subsequent attempts.",
-      "figureLabel": "Figure 2",
+      "caption": "Figure 3. Overview of the framework. The Executor plans and executes robot actions using current observations and accumulated experience. Across attempts, the Attributor diagnoses problems, proposes corrections, and refines them based on execution feedback. The Experience Memory stores skill, pending corrections, and execution history to guide subsequent attempts.",
+      "figureLabel": "Figure 3",
       "selection": "automatic",
-      "path": "assets/papers/2610.15814-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.15814v1",
-      "page": 3,
-      "version": 1,
+      "path": "assets/papers/2610.15814-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.15814v2",
+      "page": 4,
+      "version": 2,
       "width": 1017,
       "height": 566,
       "crop": [
@@ -4051,7 +4051,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -4135,40 +4135,40 @@
   },
   "2610.14117": {
     "arxivId": "2610.14117",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.14117",
-      "sourceUrl": "https://arxiv.org/pdf/2610.14117v1",
-      "version": 1,
-      "pageCount": 11,
-      "textPages": 11,
+      "sourceUrl": "https://arxiv.org/pdf/2610.14117v2",
+      "version": 2,
+      "pageCount": 15,
+      "textPages": 15,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.14117-v1.text.json",
-      "extractedAt": "2026-10-14T05:02:12Z"
+      "textPath": ".cache/papers/2610.14117-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:30Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1: Method overview. (a) CALL reuses frozen π0.5 features to predict when help is needed. Normal execution proceeds without an Astra query; selected requests activate Astra recovery, followed by a fresh π0.5 proposal when control returns. (b) Counterfactual π0.5 continuations provide soft help labels for CALL training. (c) Real wrist-camera frames show execution, a CALL trigger, Astra recovery, resumed π0.5 control, and task completion within one episode.",
+      "caption": "Figure 1. Reasoning–action collaboration paradigms. (a) Embodied Models: fast execution, but prone to failure in difficult states. (b) Frontier VLM: strong reasoning and recovery, but high cost and latency. (c) Call Every Step: continuous VLM supervision incurs redundant overhead. (d) Our Method (PICA): a local CALL policy invokes Astra selectively, which (A) resumes the VLA via no-op handback, (B) applies experience-guided recovery, or (C) performs visual intervention. Online learning further refines CALL decisions and recovery memory.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.14117-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.14117v1",
-      "page": 4,
-      "version": 1,
-      "width": 943,
-      "height": 680,
+      "path": "assets/papers/2610.14117-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.14117v2",
+      "page": 2,
+      "version": 2,
+      "width": 997,
+      "height": 522,
       "crop": [
-        62.03,
-        211.24,
-        533.25,
-        550.82
+        58.33,
+        57.13,
+        556.36,
+        317.63
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -4614,40 +4614,40 @@
   },
   "2610.20442": {
     "arxivId": "2610.20442",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.20442",
-      "sourceUrl": "https://arxiv.org/pdf/2610.20442v1",
-      "version": 1,
-      "pageCount": 79,
-      "textPages": 79,
+      "sourceUrl": "https://arxiv.org/pdf/2610.20442v2",
+      "version": 2,
+      "pageCount": 97,
+      "textPages": 97,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.20442-v1.text.json",
-      "extractedAt": "2026-10-15T04:50:08Z"
+      "textPath": ".cache/papers/2610.20442-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:26Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2. Overview of agentic robots across Model, Data, Environment, and Harness. The four domains connect model decisions, robot execution, environmental interaction, and learning from experience.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2610.20442-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.20442v1",
+      "path": "assets/papers/2610.20442-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.20442v2",
       "page": 3,
-      "version": 1,
-      "width": 928,
-      "height": 490,
+      "version": 2,
+      "width": 932,
+      "height": 448,
       "crop": [
-        66.0,
-        46.0,
-        530.0,
-        291.0
+        64.87,
+        45.02,
+        530.43,
+        268.95
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -18661,27 +18661,27 @@
   },
   "2611.31117": {
     "arxivId": "2611.31117",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.31117",
-      "sourceUrl": "https://arxiv.org/pdf/2611.31117v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2611.31117v2",
+      "version": 2,
       "pageCount": 57,
       "textPages": 57,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.31117-v1.text.json",
-      "extractedAt": "2026-11-24T10:03:48Z"
+      "textPath": ".cache/papers/2611.31117-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:22Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1 The self-upgrading loop: the agent works by day and rewrites its own weights at night. Top: its life on the job, as a schematic. By day the agent works with the weights it has; at night it turns to",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2611.31117-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.31117v1",
+      "path": "assets/papers/2611.31117-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.31117v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 966,
       "height": 593,
       "crop": [
@@ -18694,7 +18694,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -20384,27 +20384,27 @@
   },
   "2611.39809": {
     "arxivId": "2611.39809",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.39809",
-      "sourceUrl": "https://arxiv.org/pdf/2611.39809v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2611.39809v2",
+      "version": 2,
       "pageCount": 74,
       "textPages": 74,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.39809-v1.text.json",
-      "extractedAt": "2026-12-01T16:15:22Z"
+      "textPath": ".cache/papers/2611.39809-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:16Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1 Embodied Virtual-to-Real Agents (EVA). A conceptual comparison of biological intelligence, which grew from sensorimotor interaction to visually guided behaviour and human language, with artificial intelligence, which has expanded from language and vision to GUI-based virtual agency. The dashed transition and question mark frame the step from virtual to physical-world agency as an open research direction, for which we propose EVA (Sec. 2.3).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2611.39809-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.39809v1",
+      "path": "assets/papers/2611.39809-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39809v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 966,
       "height": 564,
       "crop": [
@@ -20417,7 +20417,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -20501,27 +20501,27 @@
   },
   "2611.39595": {
     "arxivId": "2611.39595",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.39595",
-      "sourceUrl": "https://arxiv.org/pdf/2611.39595v1",
-      "version": 1,
-      "pageCount": 18,
-      "textPages": 18,
+      "sourceUrl": "https://arxiv.org/pdf/2611.39595v2",
+      "version": 2,
+      "pageCount": 21,
+      "textPages": 21,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.39595-v1.text.json",
-      "extractedAt": "2026-12-01T16:15:31Z"
+      "textPath": ".cache/papers/2611.39595-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:17Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: The same held-out task under the starting harness H0 (top) and under a harness the agent learned for itself (bottom). Bars: model requests used, of a budget of 14; the learned harness finishes where H0 runs out.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2611.39595-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.39595v1",
+      "path": "assets/papers/2611.39595-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39595v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 962,
       "height": 384,
       "crop": [
@@ -20534,7 +20534,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -21777,6 +21777,240 @@
         48.0,
         564.01,
         173.04
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.02952": {
+    "arxivId": "2612.02952",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.02952",
+      "sourceUrl": "https://arxiv.org/pdf/2612.02952v2",
+      "version": 2,
+      "pageCount": 7,
+      "textPages": 7,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.02952-v2.text.json",
+      "extractedAt": "2026-12-06T07:46:04Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. The robot’s view and the execution of the follow run, from the recorded session. The reflex gets a fresh answer from the fast decision model about every 0.6 s (gray ticks, which come in pairs for consistency). Once it reports a sign (red), the sign acts in code at once: the robot nods, and a stop or turn sign ends the follower or preempts it with a turn. The chat brain and the planner (blue) take seconds per call and set up the follow plan only after the first sign.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.02952-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.02952v2",
+      "page": 2,
+      "version": 2,
+      "width": 515,
+      "height": 284,
+      "crop": [
+        43.91,
+        48.0,
+        300.59,
+        189.3
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.03110": {
+    "arxivId": "2612.03110",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.03110",
+      "sourceUrl": "https://arxiv.org/pdf/2612.03110v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.03110-v1.text.json",
+      "extractedAt": "2026-12-06T07:46:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of our INTERTROJAN framework for backdoor injection in MAS VLA systems.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.03110-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.03110v1",
+      "page": 4,
+      "version": 1,
+      "width": 1032,
+      "height": 435,
+      "crop": [
+        48.0,
+        48.0,
+        563.86,
+        264.61
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.04415": {
+    "arxivId": "2612.04415",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.04415",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04415v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.04415-v1.text.json",
+      "extractedAt": "2026-12-06T07:46:12Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. INSYNC aligns System 2 planning with System 1 ex- ecution. (a) In a dual-system agentic robotic learning, the System 2 VLM planner issues a command at each turn, and the System 1 low-level policy executes it. INSYNC trains the planner with turn-level rewards that penalize misalignment between planning and execution. (b) INSYNC substantially improves task success over the base VLM planner on EB-ALFRED and RoboLab-120 with vague instructions. The trained planner also generalizes to a different low-level policy without further training.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.04415-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04415v1",
+      "page": 1,
+      "version": 1,
+      "width": 473,
+      "height": 224,
+      "crop": [
+        322.04,
+        352.08,
+        558.01,
+        464.0
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.04994": {
+    "arxivId": "2612.04994",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.04994",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04994v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.04994-v1.text.json",
+      "extractedAt": "2026-12-06T07:46:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Task overview. As the environment changes from time t to t+n, the global graph updates the current scene state while the temporal graph marks the human–object relations active at each time step.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.04994-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04994v1",
+      "page": 1,
+      "version": 1,
+      "width": 481,
+      "height": 448,
+      "crop": [
+        318.14,
+        196.33,
+        558.05,
+        419.99
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.05107": {
+    "arxivId": "2612.05107",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.05107",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05107v1",
+      "version": 1,
+      "pageCount": 5,
+      "textPages": 5,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.05107-v1.text.json",
+      "extractedAt": "2026-12-06T07:46:36Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: HandoffSelect architecture, adapted from the two-layer organization of WorldScape R2SI [1]. The outer agent retrieves and tests external skills. The inner agent uses RGB-D observations and a world model to select a skill based on its predicted handoff to the next controller.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.05107-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05107v1",
+      "page": 2,
+      "version": 1,
+      "width": 906,
+      "height": 531,
+      "crop": [
+        71.4,
+        78.72,
+        523.86,
+        343.7
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.04995": {
+    "arxivId": "2612.04995",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.04995",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04995v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.04995-v1.text.json",
+      "extractedAt": "2026-12-06T07:46:40Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2: Overview of TOOLCRAFT. a) We decompose long-horizon demonstrations into periodic contact primitives that capture reusable tool–object interactions. b) Each primitive is factorized into a spatial component—where to act—and a learned primitive manifold—how to interact; smooth motion augmentation enriches this manifold from sparse demonstrations. c) Visual grounding predicts the spatial target from the full scene and the primitive latent from an object-centric crop. d) At test time, TOOLCRAFT enables sample-efficient exploration in the learned latent space: unsupervised skill modes provide executable anchors for coarse-to-fine refinement, recovering effective interaction strategies with only a few physical trials.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.04995-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.04995v1",
+      "page": 3,
+      "version": 1,
+      "width": 1036,
+      "height": 519,
+      "crop": [
+        47.69,
+        44.08,
+        565.32,
+        303.26
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
