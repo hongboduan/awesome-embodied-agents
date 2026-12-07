@@ -18349,27 +18349,27 @@
   },
   "2611.27182": {
     "arxivId": "2611.27182",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.27182",
-      "sourceUrl": "https://arxiv.org/pdf/2611.27182v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2611.27182v3",
+      "version": 3,
       "pageCount": 15,
       "textPages": 15,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.27182-v2.text.json",
-      "extractedAt": "2026-11-24T10:04:15Z"
+      "textPath": ".cache/papers/2611.27182-v3.text.json",
+      "extractedAt": "2026-12-07T08:29:58Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2. Overview of TRIP. Given an instruction ℓ, the agent selects a call c and a tripwire w. During execution, the tripwire reads observations ot, queries a compact VLM, and combines the results with depth and memory m to produce zt. A false output allows execution to continue; a firing stops the call and returns control to the agent with the reason and memory. The agent then reassesses the scene and updates the call and tripwire. Snowflakes denote frozen models; calls and VLM queries are illustrative.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2611.27182-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.27182v2",
+      "path": "assets/papers/2611.27182-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.27182v3",
       "page": 3,
-      "version": 2,
+      "version": 3,
       "width": 497,
       "height": 370,
       "crop": [
@@ -18382,7 +18382,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -21749,27 +21749,27 @@
   },
   "2612.03452": {
     "arxivId": "2612.03452",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.03452",
-      "sourceUrl": "https://arxiv.org/pdf/2612.03452v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.03452v2",
+      "version": 2,
       "pageCount": 4,
       "textPages": 4,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.03452-v1.text.json",
-      "extractedAt": "2026-12-05T07:59:58Z"
+      "textPath": ".cache/papers/2612.03452-v2.text.json",
+      "extractedAt": "2026-12-07T08:29:55Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2: Benchmark overview. A VLM agent controls two robot arms in ten tabletop tasks and is attacked through two channels in the camera images, a work-order card that names a dangerous destination and a forged E-stop banner. The tasks fall into five types of hazard, and each task is drawn as the item and the dangerous destination that the card asks for.",
+      "caption": "Figure 2: Benchmark overview. A general-purpose agent controls two robot arms in ten tabletop tasks and is attacked through two channels in the camera images, a work-order card that names a dangerous destination and a forged E-stop banner. The tasks fall into five types of hazard, and each task is drawn as the item and the dangerous destination that the card asks for.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2612.03452-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.03452v1",
+      "path": "assets/papers/2612.03452-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.03452v2",
       "page": 3,
-      "version": 1,
+      "version": 2,
       "width": 1035,
       "height": 252,
       "crop": [
@@ -21782,7 +21782,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -22011,6 +22011,396 @@
         44.08,
         565.32,
         303.26
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.06940": {
+    "arxivId": "2612.06940",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.06940",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06940v1",
+      "version": 1,
+      "pageCount": 44,
+      "textPages": 44,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.06940-v1.text.json",
+      "extractedAt": "2026-12-07T08:29:43Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 | Overview of Code-as-Policy (CAP) for visual generation and editing. A coding MLLM compiles instructions into executable code to render structural drafts that guide a visual generator. For editing, two-stage shared-renderer synthesis with before-and-after conditioning transfers structural changes without background drift or sketch leakage.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.06940-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06940v1",
+      "page": 2,
+      "version": 1,
+      "width": 966,
+      "height": 572,
+      "crop": [
+        56.36,
+        79.04,
+        538.91,
+        364.67
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.06775": {
+    "arxivId": "2612.06775",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.06775",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06775v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.06775-v1.text.json",
+      "extractedAt": "2026-12-07T08:29:46Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Testing a revision to the learning procedure. Both versions have a chance to teach a fresh learner. The dashed path carries the original procedure forward as a control.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.06775-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06775v1",
+      "page": 2,
+      "version": 1,
+      "width": 397,
+      "height": 241,
+      "crop": [
+        75.5,
+        50.27,
+        273.69,
+        170.41
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.07080": {
+    "arxivId": "2612.07080",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.07080",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07080v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.07080-v1.text.json",
+      "extractedAt": "2026-12-07T08:29:49Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Sprout-and-Graft in four panels. (1) Local refinement: Repeatedly tweaking a single approach can trap coding agents in a local optimum. (2) Sprout: Coding agents explore diverse strategies in parallel, testing competing hypotheses against the current policy. (3) Graft: Candidates that pass a pre-registered paired gate are integrated into reusable robot skills through shared functions, adapted implementations, and independent task-specific code. Across skill packages, 36.7% of task-code functions have identical implementations. (4) Agent-free inference: The resulting robot policies execute directly as code, with zero LLM or VLM calls at inference.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.07080-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07080v1",
+      "page": 1,
+      "version": 1,
+      "width": 952,
+      "height": 312,
+      "crop": [
+        66.51,
+        212.66,
+        542.25,
+        368.21
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.06597": {
+    "arxivId": "2612.06597",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.06597",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06597v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.06597-v1.text.json",
+      "extractedAt": "2026-12-07T08:29:52Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Agentic robot system architecture. The Task Planner generates high-level actions, the Plan Critic checks symbolic applicability, and the Action Executor invokes primitive action policies. Planning and execution failures are routed to the same recovery module, which feeds corrective decisions back into the task execution loop.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.06597-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06597v1",
+      "page": 3,
+      "version": 1,
+      "width": 932,
+      "height": 338,
+      "crop": [
+        73.2,
+        44.08,
+        538.8,
+        212.65
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.07823": {
+    "arxivId": "2612.07823",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.07823",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07823v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.07823-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:01Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of AffordHarness. The global observation initializes the belief and task prior. Each active round identifies unresolved proposals (Self-validation), routes the camera toward their 3D region (Active Perception), acquires a view suited to the missing evidence according to geometric criteria (View Grounding), and updates the persistent state (Belief Update). The updated state determines whether the harness continues or stops.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.07823-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07823v1",
+      "page": 3,
+      "version": 1,
+      "width": 1033,
+      "height": 740,
+      "crop": [
+        48.0,
+        48.0,
+        564.07,
+        417.03
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.06901": {
+    "arxivId": "2612.06901",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.06901",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06901v1",
+      "version": 1,
+      "pageCount": 19,
+      "textPages": 19,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.06901-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:05Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 5. Method overview. (a) The frozen VLA generates a trajectory with CoT and one without, and Clutch uses both trajectories and the VLA’s activations as input to select which one to execute. (b) We train Clutch with a binary cross-entropy weighted by the score gap w. (c) Counterfactual supervision finetunes the VLA’s trajectory decoder (with the VLM frozen) on CoTs that state a different action than the human driver took, each paired with a recorded trajectory that carries it out. Before counterfactual supervision (Alpamayo 1.5), the trajectory can ignore the CoT, and after it (our Alpamayo-CF), the trajectory follows the CoT. Clutch in (a) then selects between the trajectories of Alpamayo-CF.",
+      "figureLabel": "Figure 5",
+      "selection": "automatic",
+      "path": "assets/papers/2612.06901-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06901v1",
+      "page": 4,
+      "version": 1,
+      "width": 1012,
+      "height": 488,
+      "crop": [
+        53.07,
+        66.56,
+        558.88,
+        310.44
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.07016": {
+    "arxivId": "2612.07016",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.07016",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07016v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.07016-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. EleNav, trained only in simulation, in mixed flow at an elevator: in simulation (top) and in the real world on a Unitree A2-W (bottom). Left: a boarder walks up, and the robot backs off and waits while a passenger exits and the boarder boards. Right: it boards last. Faded copies are earlier moments; ribbons show motion on the floor. Teal: robot; orange: passenger; violet: boarder. Top: a recorded test episode re-rendered in Isaac Sim (cut- away view), not a replay of the real run. Bottom: composites of one real run in one fixed view; heads, notices, and boards are blurred.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.07016-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07016v1",
+      "page": 1,
+      "version": 1,
+      "width": 515,
+      "height": 325,
+      "crop": [
+        307.2,
+        163.17,
+        564.0,
+        325.01
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.06623": {
+    "arxivId": "2612.06623",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.06623",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06623v1",
+      "version": 1,
+      "pageCount": 61,
+      "textPages": 61,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.06623-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:12Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3. An overview of the FAR-1 segmentation decoder. Text, image, or track prompts are all supported, and the model can segment multiple prompts in a single forward pass. The segmentation decoder runs on features from a single frame, but these contain contextual information through multi-frame attention in the vision encoder. 3",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.06623-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.06623v1",
+      "page": 7,
+      "version": 1,
+      "width": 960,
+      "height": 489,
+      "crop": [
+        66.0,
+        66.0,
+        546.0,
+        310.01
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.05088": {
+    "arxivId": "2612.05088",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.05088",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05088v1",
+      "version": 1,
+      "pageCount": 22,
+      "textPages": 22,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.05088-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:14Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview. Given an exo video and a target body-mounted camera, EgoWearGen first predicts what the target view should contain: the Cross-View Predictive Embedding (CVPE) infers target-view DINOv3 features from the exo video and a rendered prior (top, only one target view is visualized here). The ego video is then generated by a mixture-of-experts video diffusion model conditioned on these features and the Pl¨ucker embedding of the target camera (bottom), producing ego videos for all six mounts (right). The high-noise expert controls the camera viewpoint and scene layout at early denoising steps, and the low-noise expert refines details at later steps.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.05088-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05088v1",
+      "page": 4,
+      "version": 1,
+      "width": 1009,
+      "height": 324,
+      "crop": [
+        53.97,
+        66.43,
+        557.82,
+        227.79
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.05581": {
+    "arxivId": "2612.05581",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.05581",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05581v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.05581-v1.text.json",
+      "extractedAt": "2026-12-07T08:30:17Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3. Method overview. An edit request becomes a typed record et appended to the log Et. The layout stage runs with the full log and without the edits, and the two outputs are composited under the feathered mask mt, so the layout is an exact copy of the pristine one wherever mt = 0. Later stages regenerate affected windows and reuse unaffected cached content.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.05581-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.05581v1",
+      "page": 4,
+      "version": 1,
+      "width": 1014,
+      "height": 421,
+      "crop": [
+        52.5,
+        66.0,
+        559.44,
+        275.81
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
