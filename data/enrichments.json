@@ -3823,27 +3823,27 @@
   },
   "2610.18792": {
     "arxivId": "2610.18792",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.18792",
-      "sourceUrl": "https://arxiv.org/pdf/2610.18792v1",
-      "version": 1,
-      "pageCount": 49,
-      "textPages": 49,
+      "sourceUrl": "https://arxiv.org/pdf/2610.18792v2",
+      "version": 2,
+      "pageCount": 59,
+      "textPages": 59,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.18792-v1.text.json",
-      "extractedAt": "2026-10-30T05:58:23Z"
+      "textPath": ".cache/papers/2610.18792-v2.text.json",
+      "extractedAt": "2026-12-09T11:38:36Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. SEAR is a framework and benchmark for self-evolving agentic robotics: frontier language- model agents that can improve robot performance from their own experience. We disentangle real progress across (top) 330 simulated tasks, two physics engines, and (middle) five physical tasks on a two-arm rig, tested on human-designed scenes. Bottom: the same harness on a dexterous hand.",
+      "caption": "Figure 1. SEAR is a framework and benchmark for self-evolving agentic robotics: frontier language- model agents that can improve robot performance from their own experience. We test whether their progress is real on (top) 330 simulated tasks in two physics engines and (middle) five physical tasks on a two-arm rig, graded on scenes that people set up. Bottom: the same harness on a dexterous hand.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.18792-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.18792v1",
+      "path": "assets/papers/2610.18792-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.18792v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 747,
       "height": 603,
       "crop": [
@@ -3856,7 +3856,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -4018,27 +4018,27 @@
   },
   "2610.15814": {
     "arxivId": "2610.15814",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.15814",
-      "sourceUrl": "https://arxiv.org/pdf/2610.15814v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2610.15814v3",
+      "version": 3,
       "pageCount": 13,
       "textPages": 13,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.15814-v2.text.json",
-      "extractedAt": "2026-12-06T07:46:28Z"
+      "textPath": ".cache/papers/2610.15814-v3.text.json",
+      "extractedAt": "2026-12-09T11:38:38Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 3. Overview of the framework. The Executor plans and executes robot actions using current observations and accumulated experience. Across attempts, the Attributor diagnoses problems, proposes corrections, and refines them based on execution feedback. The Experience Memory stores skill, pending corrections, and execution history to guide subsequent attempts.",
       "figureLabel": "Figure 3",
       "selection": "automatic",
-      "path": "assets/papers/2610.15814-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.15814v2",
+      "path": "assets/papers/2610.15814-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.15814v3",
       "page": 4,
-      "version": 2,
+      "version": 3,
       "width": 1017,
       "height": 566,
       "crop": [
@@ -4051,7 +4051,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -18349,27 +18349,27 @@
   },
   "2611.27182": {
     "arxivId": "2611.27182",
-    "version": 3,
+    "version": 4,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.27182",
-      "sourceUrl": "https://arxiv.org/pdf/2611.27182v3",
-      "version": 3,
+      "sourceUrl": "https://arxiv.org/pdf/2611.27182v4",
+      "version": 4,
       "pageCount": 15,
       "textPages": 15,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.27182-v3.text.json",
-      "extractedAt": "2026-12-07T08:29:58Z"
+      "textPath": ".cache/papers/2611.27182-v4.text.json",
+      "extractedAt": "2026-12-09T11:38:32Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2. Overview of TRIP. Given an instruction ℓ, the agent selects a call c and a tripwire w. During execution, the tripwire reads observations ot, queries a compact VLM, and combines the results with depth and memory m to produce zt. A false output allows execution to continue; a firing stops the call and returns control to the agent with the reason and memory. The agent then reassesses the scene and updates the call and tripwire. Snowflakes denote frozen models; calls and VLM queries are illustrative.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2611.27182-v3.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.27182v3",
+      "path": "assets/papers/2611.27182-v4.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.27182v4",
       "page": 3,
-      "version": 3,
+      "version": 4,
       "width": 497,
       "height": 370,
       "crop": [
@@ -18382,7 +18382,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 3,
+      "version": 4,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -18863,40 +18863,40 @@
   },
   "2611.30997": {
     "arxivId": "2611.30997",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.30997",
-      "sourceUrl": "https://arxiv.org/pdf/2611.30997v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2611.30997v2",
+      "version": 2,
       "pageCount": 19,
       "textPages": 19,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.30997-v1.text.json",
-      "extractedAt": "2026-11-24T10:04:03Z"
+      "textPath": ".cache/papers/2611.30997-v2.text.json",
+      "extractedAt": "2026-12-09T11:38:29Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2. Overview of Robo-MOPD. (1) Shared SFT initializes the unified 9B student planner πθ once (πθ0). (2) In each round, πθ runs closed-loop rollouts across LIBERO-PRO and RoboCasa365, mapping camera views and history to reasoning and a tool call. (3) The matching frozen specialist (πtea",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2611.30997-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.30997v1",
+      "path": "assets/papers/2611.30997-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.30997v2",
       "page": 4,
-      "version": 1,
+      "version": 2,
       "width": 1055,
-      "height": 405,
+      "height": 407,
       "crop": [
         43.56,
-        60.19,
+        61.53,
         570.69,
-        262.38
+        264.62
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -22680,6 +22680,318 @@
     "ai": {
       "status": "not-configured",
       "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.13193": {
+    "arxivId": "2612.13193",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.13193",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13193v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.13193-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:19Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 | Robota-RSI evolves one shared Robota-Harness through pre-training and consolidation. Its skills, exposed as native tools, combine perception, motion, veriﬁcation, and recovery, allowing a frozen controller to act through compact tool calls. The shared strategy and library transfer across backbones and platforms, while post-training adapts independent copies to target tasks. The lower panels summarize RoboDojo performance, transfer, RoboWild adaptation, and robot demonstrations.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.13193-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13193v1",
+      "page": 1,
+      "version": 1,
+      "width": 966,
+      "height": 611,
+      "crop": [
+        56.36,
+        394.19,
+        538.86,
+        699.4
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12448": {
+    "arxivId": "2612.12448",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12448",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12448v1",
+      "version": 1,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12448-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:21Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 | The KINEX agent. KINEX pairs any foundation model with a three-layer harness that connects it to physical and simulated robots. This architecture enables self-improvement, allowing the agent to control robots, compose tools, and consolidate reusable programs and skills.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12448-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12448v1",
+      "page": 1,
+      "version": 1,
+      "width": 927,
+      "height": 339,
+      "crop": [
+        64.87,
+        222.54,
+        527.75,
+        391.79
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12106": {
+    "arxivId": "2612.12106",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12106",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12106v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12106-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:28Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of FireWorld construction pipeline. Starting from a pool of indoor scenes and embodied assets, the system first performs scene scanning to recover semantic, spatial, geometric, and physical attributes and constructs a scene inventory. Based on this inventory, a fire plan is generated through semantic ignition selection, propagation configuration, and episode-level refinement. The resulting plan drives physics-inspired voxel propagation and synchronized rendering, which are finally used to simulate fire-aware multi-modal observations.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12106-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12106v1",
+      "page": 4,
+      "version": 1,
+      "width": 1029,
+      "height": 450,
+      "crop": [
+        47.8,
+        82.67,
+        561.61,
+        307.32
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.13239": {
+    "arxivId": "2612.13239",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.13239",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13239v1",
+      "version": 1,
+      "pageCount": 19,
+      "textPages": 19,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.13239-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:41Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of PhysGuide. Visually similar scenes with different physical properties can produce different outcomes un- der the same action. PhysGuide actively interacts with the envi- ronment, estimates physical properties from visuo-tactile observa- tions, and uses these estimates to guide subsequent manipulation.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.13239-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13239v1",
+      "page": 1,
+      "version": 1,
+      "width": 491,
+      "height": 267,
+      "crop": [
+        313.36,
+        212.11,
+        558.12,
+        345.07
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12760": {
+    "arxivId": "2612.12760",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12760",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12760v1",
+      "version": 1,
+      "pageCount": 17,
+      "textPages": 17,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12760-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:44Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of the approach: Left: The simulation setup including the curated training object set, noisy point cloud and partial object pose formulation. Middle: Training using teacher-student policy distillation. The teacher is trained using privileged shape and contact information with RL, and the student aims to imitate the teacher’s action given real-world observations. Right: Training environment for performing in-hand reorientation in any hand direction, with a few example objects from the diverse object set used.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12760-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12760v1",
+      "page": 4,
+      "version": 1,
+      "width": 1053,
+      "height": 388,
+      "crop": [
+        42.96,
+        49.4,
+        569.0,
+        242.54
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12298": {
+    "arxivId": "2612.12298",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12298",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12298v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12298-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:49Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3. Overview of UpBeat. (a) At inference, each motion slot reads streamed speech representations of the audio heard so far and the motion generated so far; a causal transformer predicts the next slot’s residual codes, adaptive guidance mixes the predictions with and without speech (∅) with a scale set by the uncertainty Ht of the coarse code, and a causal decoder streams SMPL-X motion. No step reads future audio. (b) In training, the online student samples its own rollout, a frozen offline teacher that observes the future speech scores every code of it, and the student is trained toward the teacher’s guided distribution with one exact KL term per motion slot and RVQ level. The student thereby learns what the coming speech implies for its motion while it still sees only past audio.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12298-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12298v1",
+      "page": 4,
+      "version": 1,
+      "width": 1015,
+      "height": 410,
+      "crop": [
+        52.5,
+        66.0,
+        559.51,
+        270.7
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.13264": {
+    "arxivId": "2612.13264",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.13264",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13264v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.13264-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:50Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of HAWM. An action-conditioned latent dynamics model predicts representation changes under planar and vertical embodied actions. Observed–imagined world-state construction organizes real and imagined evidence for observed and prospective states into a common world-state interface.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.13264-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.13264v1",
+      "page": 4,
+      "version": 1,
+      "width": 1024,
+      "height": 422,
+      "crop": [
+        50.16,
+        50.05,
+        561.89,
+        260.74
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12561": {
+    "arxivId": "2612.12561",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12561",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12561v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12561-v1.text.json",
+      "extractedAt": "2026-12-09T11:38:55Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Shared supervision for bimanual imitation. (a) Dashed arrows trace joint targets to separate output weights wL,i and wR,j or to the shared readout ψ. (b) Hands with different degrees of freedom use the same joint embedding ϕ. (c) Closed-loop gains are in percentage points (pp).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12561-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12561v1",
+      "page": 1,
+      "version": 1,
+      "width": 1002,
+      "height": 399,
+      "crop": [
+        55.81,
+        141.25,
+        556.19,
+        340.33
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   }
