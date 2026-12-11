@@ -274,27 +274,27 @@
   },
   "2609.24170": {
     "arxivId": "2609.24170",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.24170",
-      "sourceUrl": "https://arxiv.org/pdf/2609.24170v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2609.24170v3",
+      "version": 3,
       "pageCount": 24,
       "textPages": 24,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.24170-v2.text.json",
-      "extractedAt": "2026-12-01T16:14:58Z"
+      "textPath": ".cache/papers/2609.24170-v3.text.json",
+      "extractedAt": "2026-12-11T15:20:17Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2: The model-facing context and execution loop. A frozen language model chooses world- frame end-effector (EEF) targets at the grasp point through move_eef. The action conversion module is non-learned. It validates the request, converts grasp-point targets to flange poses, plans joint paths, and constructs executable joint commands. Requested gripper changes follow the arm- motion phase. The two return routes are the two branches of a request. A rejected target returns an error as the tool result and causes no motion, so the model retries against the same observation; this is the dashed route. An accepted target returns its planned duration, executes, and only then produces the next observation with the achieved state and arrival error; this is the solid route. give_up requests termination, but only the environment determines success. The context retains the latest two RGB frames from each camera.",
       "figureLabel": "Figure 2",
       "selection": "source-hint",
-      "path": "assets/papers/2609.24170-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.24170v2",
+      "path": "assets/papers/2609.24170-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.24170v3",
       "page": 4,
-      "version": 2,
+      "version": 3,
       "width": 816,
       "height": 577,
       "crop": [
@@ -307,7 +307,7 @@
     "extractionFingerprint": "94bad81fdac2b943",
     "ai": {
       "status": "editorial-preserved",
-      "version": 2,
+      "version": 3,
       "message": "人工内容保留。"
     }
   },
@@ -22763,27 +22763,27 @@
   },
   "2612.12106": {
     "arxivId": "2612.12106",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.12106",
-      "sourceUrl": "https://arxiv.org/pdf/2612.12106v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.12106v2",
+      "version": 2,
       "pageCount": 25,
       "textPages": 25,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.12106-v1.text.json",
-      "extractedAt": "2026-12-09T11:38:28Z"
+      "textPath": ".cache/papers/2612.12106-v2.text.json",
+      "extractedAt": "2026-12-11T15:20:42Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2: Overview of FireWorld construction pipeline. Starting from a pool of indoor scenes and embodied assets, the system first performs scene scanning to recover semantic, spatial, geometric, and physical attributes and constructs a scene inventory. Based on this inventory, a fire plan is generated through semantic ignition selection, propagation configuration, and episode-level refinement. The resulting plan drives physics-inspired voxel propagation and synchronized rendering, which are finally used to simulate fire-aware multi-modal observations.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2612.12106-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.12106v1",
+      "path": "assets/papers/2612.12106-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12106v2",
       "page": 4,
-      "version": 1,
+      "version": 2,
       "width": 1029,
       "height": 450,
       "crop": [
@@ -22796,7 +22796,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -23114,27 +23114,27 @@
   },
   "2612.14348": {
     "arxivId": "2612.14348",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.14348",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14348v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.14348v2",
+      "version": 2,
       "pageCount": 14,
       "textPages": 14,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.14348-v1.text.json",
-      "extractedAt": "2026-12-10T14:35:43Z"
+      "textPath": ".cache/papers/2612.14348-v2.text.json",
+      "extractedAt": "2026-12-11T15:20:36Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 1: Overview of our framework for multi-agent robot soccer on wheeled robots and two types of humanoids. The trained multi-agent policy selects atomic skills on humanoids and directly controls wheeled robots. We obtain the policy through balanced population evolution, and teammate messages are causally aggregated to support teamplay.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.14348-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14348v1",
+      "path": "assets/papers/2612.14348-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.14348v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 1012,
       "height": 539,
       "crop": [
@@ -23147,7 +23147,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -23270,40 +23270,40 @@
   },
   "2612.14607": {
     "arxivId": "2612.14607",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.14607",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14607v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.14607v2",
+      "version": 2,
       "pageCount": 22,
       "textPages": 22,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.14607-v1.text.json",
-      "extractedAt": "2026-12-10T14:36:04Z"
+      "textPath": ".cache/papers/2612.14607-v2.text.json",
+      "extractedAt": "2026-12-11T15:20:48Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: SpatialRT overview. Completely decoupling physics from pure-CUDA rendering unlocks 65,535 concurrent photorealistic worlds across flight, manipulation, doorway traversal, and legged locomotion (top), propelling single- RTX 4090 throughput past 1M FPS—208×–2,466× faster than native UE 5.8.2 Vulkan, MuJoCo+EGL, and Isaac Sim 6.2 Hydra RTX on complex indoor scenes (bottom; Table 2) and 342×–1,427× across multi-GPU RL (Table 3).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.14607-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14607v1",
+      "path": "assets/papers/2612.14607-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.14607v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 966,
-      "height": 583,
+      "height": 581,
       "crop": [
         56.36,
-        143.58,
+        142.59,
         538.92,
-        434.7
+        432.7
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -23337,6 +23337,318 @@
         50.69,
         564.15,
         189.69
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16165": {
+    "arxivId": "2612.16165",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16165",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16165v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16165-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:20Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Overview of the proposed lifelong safe task planning framework, SafeHive. The embodied agent continuously executes tasks in a household environment and obtains a sequence of trajectories τ[1 : n]. These trajectories are used to incrementally build and refine a spatially grounded hierarchical graph memory. Based on the hierarchical graph, the risk prediction module iteratively retrieves relevant subgraphs and reasons about potential hazards. The VLM-driven task planner utilizes the risk prediction results to generate safe actions. These actions are executed in the lifelong learning environment, yielding new trajectories that are further incorporated into the hierarchical graph memory, enabling continual and safety-aware task planning.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16165-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16165v1",
+      "page": 4,
+      "version": 1,
+      "width": 986,
+      "height": 509,
+      "crop": [
+        103.49,
+        47.19,
+        596.0,
+        301.1
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16356": {
+    "arxivId": "2612.16356",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16356",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16356v1",
+      "version": 1,
+      "pageCount": 18,
+      "textPages": 18,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16356-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:23Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. UNIFIED-RUA unifies multimodal reasoning, tool use, and continuous trajectory generation. (a) Tool-augmented and",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16356-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16356v1",
+      "page": 1,
+      "version": 1,
+      "width": 977,
+      "height": 386,
+      "crop": [
+        54.48,
+        177.63,
+        542.4,
+        370.28
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16660": {
+    "arxivId": "2612.16660",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16660",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16660v1",
+      "version": 1,
+      "pageCount": 11,
+      "textPages": 11,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16660-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:26Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of our proposed framework. Given a sharp reference image IS, we construct a selectively blurred auxiliary image IL preserving sharp agent and target regions. (a) Attention-Mass Guidance (AMG) pairs the shared latent xi with each image condition as (IS, xi) and (IL, xi), evaluates cross-attention maps AIS and AIL against the target mask M, and averages LIS and LIL into LAMG to update xi into x′",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16660-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16660v1",
+      "page": 4,
+      "version": 1,
+      "width": 1014,
+      "height": 399,
+      "crop": [
+        52.5,
+        66.0,
+        559.5,
+        265.0
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16642": {
+    "arxivId": "2612.16642",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16642",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16642v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16642-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:29Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. LoopROS overview. In-context learning-based logical constraints and trajectory tuning-based physical constraints integrate in- episode adaptation (blue) with across-episode experience reuse (red). Across 42 tasks, the LoopROS achieves 80.33% SR and 83.88 Score under ﬁve-category averaging, ranking No.1 in RoboDojo benchmark.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16642-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16642v1",
+      "page": 2,
+      "version": 1,
+      "width": 876,
+      "height": 607,
+      "crop": [
+        87.15,
+        66.0,
+        524.82,
+        368.51
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16706": {
+    "arxivId": "2612.16706",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16706",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16706v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16706-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:32Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2. Overview. Gradient LoRA learns the new task; in a budgeted session, marked by the dashed box, an LLM agent reads layer statistics, writes a program that edits A, and verifies it on practice rollouts. Real data from one layer and one session.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16706-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16706v1",
+      "page": 3,
+      "version": 1,
+      "width": 1054,
+      "height": 245,
+      "crop": [
+        42.96,
+        50.07,
+        569.06,
+        172.03
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.16873": {
+    "arxivId": "2612.16873",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.16873",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16873v1",
+      "version": 1,
+      "pageCount": 13,
+      "textPages": 13,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.16873-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:45Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2. Overview of DASH. The framework explicitly decouples representation learning from head optimization. In Phase 1, dense-location and pooled- proposal supervision distill frozen crop semantics into a full-image CLIP backbone. In Phase 2, this distilled backbone is frozen, and a full-precision FPN and the lightweight LCI-Head are trained. Finally, BiDASH binarizes only the specified head operators.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.16873-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16873v1",
+      "page": 4,
+      "version": 1,
+      "width": 1045,
+      "height": 357,
+      "crop": [
+        47.07,
+        19.93,
+        569.04,
+        197.82
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12444": {
+    "arxivId": "2612.12444",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12444",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12444v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12444-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:51Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1: Prompt engineering versus context engineering. (a) Prompt engineering optimizes a single message. (b) Context engineering treats the prompt as the core of a layered context that includes standing instructions (Charter), source material (Objects), memory (Notes), tools, and the environment.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12444-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12444v1",
+      "page": 4,
+      "version": 1,
+      "width": 826,
+      "height": 477,
+      "crop": [
+        99.5,
+        115.64,
+        512.44,
+        353.9
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.10984": {
+    "arxivId": "2612.10984",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.10984",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10984v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.10984-v1.text.json",
+      "extractedAt": "2026-12-11T15:20:54Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: NavRelay framework and skill-specific enhancements. The Planner assesses semantic completion, PASS delegates interruptible skill batches for progress review, and SCEP checks cited evidence against execution records before stage advancement. Cross-skill shared execution memory retains spatial maps, route progress, target identity records, and object views for embodied question answering (EQA). The skill examples illustrate temporal motion prediction and target reacquisition (OmniNavBench), trajectory-indexed route recovery (R2R-CE), and pose-bound reinspection before STOP (MP3D-OV development episode).",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.10984-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10984v1",
+      "page": 4,
+      "version": 1,
+      "width": 966,
+      "height": 653,
+      "crop": [
+        56.36,
+        334.14,
+        538.96,
+        660.39
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
