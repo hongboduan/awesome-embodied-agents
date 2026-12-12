@@ -23657,5 +23657,473 @@
       "version": 1,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
+  },
+  "2612.11964": {
+    "arxivId": "2612.11964",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.11964",
+      "sourceUrl": "https://arxiv.org/pdf/2612.11964v1",
+      "version": 1,
+      "pageCount": 24,
+      "textPages": 24,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.11964-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:01Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of PhysQuant. Nine task families span spatial understanding, spatial control, and long-horizon planning. The illustrated instructions require grounding physical and spatial measurements, executing metric goals, and coordinating actions under quan- titative constraints.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.11964-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.11964v1",
+      "page": 2,
+      "version": 1,
+      "width": 1014,
+      "height": 551,
+      "crop": [
+        52.5,
+        66.0,
+        559.45,
+        341.38
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.10305": {
+    "arxivId": "2612.10305",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.10305",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10305v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.10305-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:03Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of CrossSeg3D. Given an RGB-D stream, CrossSeg3D follows a “calibrate–predict–associate–update” cycle in which SMC calibrates incoming query measurements, TSP predicts memory states, and associated states recurrently update a 3D instance memory. GSC and EMA denote Global Scale Canonicalization and Ego-Motion Alignment, respectively.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.10305-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10305v1",
+      "page": 3,
+      "version": 1,
+      "width": 1039,
+      "height": 568,
+      "crop": [
+        47.17,
+        45.85,
+        566.3,
+        329.18
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12046": {
+    "arxivId": "2612.12046",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12046",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12046v1",
+      "version": 1,
+      "pageCount": 11,
+      "textPages": 11,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12046-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:07Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Overview of the exposure-matched comparison. (a) Time steps are shuffled separately before and after the disturbance, moving all robots’ reception states together. Each receiver’s planned downtime and how often each group loses reception together stay unchanged; blue cells mark outages. (b) The four tests combine interruption order with HOLD (use stored neighbor velocities for alignment) or DROP (suspend that alignment without erasing stored values). Compare columns for interruption order and rows for cache handling. (c) Task outcomes are used to compare overall failure risk, differences between paired conditions, and when collisions occur.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12046-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12046v1",
+      "page": 2,
+      "version": 1,
+      "width": 1054,
+      "height": 710,
+      "crop": [
+        42.96,
+        50.07,
+        569.02,
+        404.77
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.12202": {
+    "arxivId": "2612.12202",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.12202",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12202v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.12202-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:10Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of LISMO. Agent and partner speech are tokenized at 12.5 Hz and routed by the current role into a frozen 0.5B voice language model alongside motion instructions (left). At every layer, four 184M regional motion experts attend one-way to the voice model’s keys and values (KV), and, conditioned on activity level s, role, boundary pose, and motion history, independently denoise 4 s blocks (25 latents at 6.25 Hz) in 20 rectified-flow steps (center). Block-causal decoders emit 25 fps motion without revising previous frames to drive an avatar or three humanoids via GMR retargeting and RL tracking (right).",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.12202-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.12202v1",
+      "page": 4,
+      "version": 1,
+      "width": 828,
+      "height": 419,
+      "crop": [
+        99.6,
+        62.05,
+        513.27,
+        271.16
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.10550": {
+    "arxivId": "2612.10550",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.10550",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10550v1",
+      "version": 1,
+      "pageCount": 17,
+      "textPages": 17,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.10550-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:13Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of Dex-DAgger. (a) During an intervention, the 16-DoF active glove worn by the human (leader) commands the robot hand. (b) The commanded hand, 𝑞cmd = 𝑞glove, with the policy target 𝑞𝜋. (c) The robot hand (follower), stopped by an object at configuration 𝑞. The policy-intention feedback 𝜏𝜋toward 𝑞𝜋and the robot’s contact",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.10550-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10550v1",
+      "page": 4,
+      "version": 1,
+      "width": 983,
+      "height": 394,
+      "crop": [
+        65.55,
+        76.08,
+        556.82,
+        272.86
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.10457": {
+    "arxivId": "2612.10457",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.10457",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10457v1",
+      "version": 1,
+      "pageCount": 6,
+      "textPages": 6,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.10457-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:16Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2. Overall architecture of Phys-ICL. Dual-view 3D VAE latents combine standardized appearance with temporal differences relative to frame 1 (Equation (1)), paired with body-frame proprioception in an M-slot Context Bank C with 25% dropout and near-zero projection Wzero. Across all L DiT blocks, a block-sparse mask (Mattn = −∞) isolates the flow-matching policy branch from a training counterfactual probe branch queried by ublind",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.10457-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.10457v1",
+      "page": 2,
+      "version": 1,
+      "width": 1054,
+      "height": 284,
+      "crop": [
+        42.96,
+        48.0,
+        569.13,
+        190.0
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.09980": {
+    "arxivId": "2612.09980",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.09980",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09980v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.09980-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:21Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2. Overview of RoboShadow. Left: the real-to-sim-to-real loop on the nine RS-Real tasks and their RS-Shadow counterparts. (1) A task is teleoperated on the real workbench, (2) agentic real-to-sim rebuilds the scene so that the recording replays in simulation, (3) a code policy solves the task and provides the demonstrations, and (4) its trajectory is replayed on the real workbench. Middle: the shadow keeps the real joint speed limits, looks real (left half real, right half simulated), and keeps its clock running while the policy thinks. The physics and time panels are schematic. Right: 51 simulation-only RS-Exam tasks, where VLA, WAM and VLM policies share one wall clock. The strip shows one tea-making episode at L1, with thinking (dark), acting (blue) and three checkpoints (green) within the 200 s time limit.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.09980-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09980v1",
+      "page": 3,
+      "version": 1,
+      "width": 1042,
+      "height": 341,
+      "crop": [
+        45.81,
+        72.71,
+        566.19,
+        242.86
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.09755": {
+    "arxivId": "2612.09755",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.09755",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09755v1",
+      "version": 1,
+      "pageCount": 22,
+      "textPages": 22,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.09755-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:23Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: CityLoop sandbox and RouteGround interaction. CityLoop unifies request-to-route ini- tialization, move/stop execution, context updates, and termination feedback, and executes Route- Ground’s actions online, in 2DGS simulation, or on a real robot, with optional pose perturbation.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.09755-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09755v1",
+      "page": 2,
+      "version": 1,
+      "width": 816,
+      "height": 360,
+      "crop": [
+        102.0,
+        75.86,
+        509.99,
+        255.36
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.08790": {
+    "arxivId": "2612.08790",
+    "version": 3,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.08790",
+      "sourceUrl": "https://arxiv.org/pdf/2612.08790v3",
+      "version": 3,
+      "pageCount": 15,
+      "textPages": 15,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.08790-v3.text.json",
+      "extractedAt": "2026-12-12T14:56:25Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of PhotoKoopman-ODE. (I) Historical observations reconstruct 3DGS trajectories S(tu) and estimate each Gaussian’s visual importance wi. (II) Two branches run in parallel: a photometrically calibrated, spectrally bounded 2 × 2 Real-Schur Koopman operator (ModalPhotoCalib) predicts stable scene-wide motion SG(t), while a sparse control-node neural ODE tracks localized articulated motion SL(t). (III) A spatial gate learned solely from history blends both predictions to render unseen future views.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.08790-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.08790v3",
+      "page": 3,
+      "version": 3,
+      "width": 948,
+      "height": 371,
+      "crop": [
+        69.49,
+        62.0,
+        542.53,
+        246.53
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 3,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.08887": {
+    "arxivId": "2612.08887",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.08887",
+      "sourceUrl": "https://arxiv.org/pdf/2612.08887v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.08887-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:30Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. DemoShift-Bench reveals the brittleness of in-context learning (ICL) policies beyond curated demonstrations. Left: DemoShift-Bench evaluates five domain-shift axes: viewpoint, distractor, speed, specification, and cross-modal conflict. Right: Both a video-conditioned ICL policy (Zero-WAM) and an agentic VLM policy (GPT-6 Astra) show substantial performance drops under domain shifts.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.08887-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.08887v1",
+      "page": 1,
+      "version": 1,
+      "width": 497,
+      "height": 195,
+      "crop": [
+        311.25,
+        265.4,
+        559.29,
+        362.22
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.09151": {
+    "arxivId": "2612.09151",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.09151",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09151v1",
+      "version": 1,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.09151-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:32Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Experiment setup. A home-like environment with a living room and kitchen was designed to simulate everyday settings. A participant asked the Go2 robot dog [3] to search for an apple and helped it by providing feedback when needed. The apple was placed in the kitchen, visible to the participant but occluded from the robot by a curtain. The participant interacted with Go2 through an LLM-based chatbot interface.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.09151-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09151v1",
+      "page": 3,
+      "version": 1,
+      "width": 814,
+      "height": 204,
+      "crop": [
+        39.83,
+        78.21,
+        446.17,
+        179.91
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.09104": {
+    "arxivId": "2612.09104",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.09104",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09104v1",
+      "version": 1,
+      "pageCount": 12,
+      "textPages": 12,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.09104-v1.text.json",
+      "extractedAt": "2026-12-12T14:56:36Z"
+    },
+    "figure": {
+      "kind": "page-preview",
+      "caption": "论文 PDF 第 1 页预览；未自动定位可靠框架图。",
+      "figureLabel": null,
+      "selection": "automatic-fallback",
+      "path": "assets/papers/2612.09104-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.09104v1",
+      "page": 1,
+      "version": 1,
+      "width": 1224,
+      "height": 1584,
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
   }
 }
