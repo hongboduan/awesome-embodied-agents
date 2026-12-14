@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2612.12448",
+    "arxivId": "2612.12448",
+    "version": 1,
+    "title": "Kinex: One Self-Improving Agent for Every Robot",
+    "shortTitle": "Kinex",
+    "date": "2026-12-08",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "见论文作者列表",
+    "categories": [
+      "robot-use-agent",
+      "harness",
+      "self-improvement"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "Kinex 用 Device、Execution、Skill 三层结构，把不同机器人接入同一个可持续改进的 harness。",
+    "summaryEn": "Kinex 用 Device、Execution、Skill 三层结构，把不同机器人接入同一个可持续改进的 harness。",
+    "problem": "跨机器人形态与跨任务的通用 Robot-Use harness。",
+    "method": "支持 Code-as-Policy（蒸馏为零模型调用程序）与 Code-as-Skill（可复用技能库），并用持久 runtime 和统一 world clock 对齐仿真与真机。",
+    "findings": [
+      "RoboDojo success 77.4%，自我改进后 79.8%",
+      "RoboCasa 由 41% 提升至 82%",
+      "真机平均 wall time 降低 32%，API cost 降低 49%"
+    ],
+    "limitations": [
+      "结果需按论文协议与榜单口径核对。"
+    ],
+    "role": {
+      "model": "foundation model",
+      "harness": "device/execution/skill 三层 harness",
+      "evidence": "代码策略与技能迁移"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12448",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.12448"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "Kinex",
+      "code-as-policy",
+      "code-as-skill"
+    ]
+  }
+]
