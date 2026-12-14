@@ -10,9 +10,9 @@
 
 <!-- ATLAS:START -->
 
-**精选 64 条 · 论文 54 篇 · 项目 9 个 · 观点 1 篇**
+**精选 70 条 · 论文 60 篇 · 项目 9 个 · 观点 1 篇**
 
-来源核对 63 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 660 篇
+来源核对 69 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 662 篇
 
 ## 目录
 
@@ -23,6 +23,7 @@
   - [VLA / WAM · 1](#recent-policies)
   - [自我改进 · 1](#recent-learning)
   - [基准与评测 · 4](#recent-evaluation)
+  - [其他 Agent 研究 · 6](#recent-other)
 - [重点补充 · 早期首发](#selected-earlier)
 - [项目与系统](#projects)
 - [观点与讨论](#perspectives)
@@ -167,6 +168,40 @@
   2026-09-21 · 基准与评测 · 推理与规划 · VLA / WAM<br>
   系统测试 GPT-6 Astra 直接充当机器人策略的能力，揭示语义泛化与精细动作之间的明显差距。<br>
   [![arXiv: 2609.24170](https://img.shields.io/badge/arXiv-2609.24170-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.24170v1) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2609.24170)
+
+<a id="recent-other"></a>
+
+### 其他 Agent 研究
+
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
+  2026-12-10<br>
+  PyRUA-Coder 1.0 用可执行 Python 代码统一动作、推理和记忆，并以 Residual Contextual Reasoning 保留代码无法表达的任务上下文。<br>
+  [![arXiv: 2612.17172](https://img.shields.io/badge/arXiv-2612.17172-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.17172) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.17172)
+
+- **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**<br>
+  2026-12-08<br>
+  NVIDIA 提出统一的 Robot-Use harness 生命周期：预训练共享策略与工具库，整合为原生技能，再针对目标任务后训练。<br>
+  [![arXiv: 2612.13193](https://img.shields.io/badge/arXiv-2612.13193-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.13193) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://robota-ai.github.io/robota-rsi/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.13193)
+
+- **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)**<br>
+  2026-12-08<br>
+  Kinex 用 Device、Execution、Skill 三层结构，把不同机器人接入同一个可持续改进的 harness。<br>
+  [![arXiv: 2612.12448](https://img.shields.io/badge/arXiv-2612.12448-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12448) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.12448)
+
+- **[Next-Manip: On-Demand Agent–Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533)**<br>
+  2026-11-24<br>
+  按需在高层 Agent 与低层策略之间切换，需要时调用策略并在失败后恢复。<br>
+  [![arXiv: 2611.32533](https://img.shields.io/badge/arXiv-2611.32533-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.32533) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.32533)
+
+- **[Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562)**<br>
+  2026-11-13<br>
+  用仿真 Robot-Use RL 训练开放权重推理模型，让模型直接输出末端位姿并迁移到真机。<br>
+  [![arXiv: 2611.18562](https://img.shields.io/badge/arXiv-2611.18562-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.18562) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://mit-han-lab.github.io/pear-blog/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.18562)
+
+- **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)**<br>
+  2026-11-11<br>
+  把具身任务重新表述为软件交互，探索 computer-use agent 跨导航、分割与机器人控制。<br>
+  [![arXiv: 2611.09847](https://img.shields.io/badge/arXiv-2611.09847-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.09847) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.09847)
 
 <a id="selected-earlier"></a>
 

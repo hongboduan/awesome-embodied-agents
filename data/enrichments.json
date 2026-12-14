@@ -17211,9 +17211,9 @@
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
-      "status": "not-configured",
+      "status": "editorial-preserved",
       "version": 2,
-      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+      "message": "人工内容保留。"
     }
   },
   "2611.22584": {
@@ -22717,9 +22717,9 @@
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
-      "status": "not-configured",
+      "status": "editorial-preserved",
       "version": 1,
-      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+      "message": "人工内容保留。"
     }
   },
   "2612.12448": {
@@ -22756,9 +22756,9 @@
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
-      "status": "not-configured",
+      "status": "editorial-preserved",
       "version": 1,
-      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+      "message": "人工内容保留。"
     }
   },
   "2612.12106": {
@@ -24936,6 +24936,474 @@
         44.08,
         563.97,
         259.11
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.17172": {
+    "arxivId": "2612.17172",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.17172",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17172v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.17172-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:43Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 PyRUA-Coder 1.0 at a glance. An open 27B agent post-trained only in simulation runs zero-shot, in real time, on an unseen dual-arm Franka Research 3 (center). (a) Generated tokens per episode, reasoning included, against PEAR. (b) Seconds per LIBERO turn; GPT-6 Astra is measured via its API. (c) In-domain success against GPT-6 Astra controlling the end effector directly (EEF as Action), at maximum effort with PEAR’s protocol (RoboDojo: the public leaderboard at medium effort, on another episode set). (d) Zero-shot success on two unseen benchmarks: base model, SFT and RL (ours), against PEAR. (e) Real-world runs in seven task families.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.17172-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17172v1",
+      "page": 2,
+      "version": 1,
+      "width": 994,
+      "height": 617,
+      "crop": [
+        57.81,
+        71.95,
+        554.2,
+        379.57
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
+  },
+  "2611.32533": {
+    "arxivId": "2611.32533",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.32533",
+      "sourceUrl": "https://arxiv.org/pdf/2611.32533v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.32533-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:45Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of Next-Manip. Task Dynamics Context builds a task reference from a demonstration. The Agent Invocation Controller uses task information and observations to coordinate policy and agent execution.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2611.32533-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.32533v1",
+      "page": 3,
+      "version": 1,
+      "width": 1014,
+      "height": 399,
+      "crop": [
+        52.5,
+        66.0,
+        559.5,
+        265.5
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
+  },
+  "2611.09847": {
+    "arxivId": "2611.09847",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.09847",
+      "sourceUrl": "https://arxiv.org/pdf/2611.09847v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.09847-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:48Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Computer-use agents can operate any software through keyboard and mouse actions while observing the screen. We argue that physical environments are no different. Once exposed through software, they become just another interface for the same agent.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.09847-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.09847v1",
+      "page": 2,
+      "version": 1,
+      "width": 816,
+      "height": 309,
+      "crop": [
+        102.0,
+        66.0,
+        510.0,
+        220.23
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
+  },
+  "2612.18668": {
+    "arxivId": "2612.18668",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.18668",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18668v1",
+      "version": 1,
+      "pageCount": 28,
+      "textPages": 28,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.18668-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:52Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Thinker-RSI architecture and feedback loops. S2 invokes and reviews S1 skills, while S0 executes approved commands and returns measured feedback. Harness RSI updates reusable experience in HMR; Policy RSI uses execution data to train action-generation and world-prediction models.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.18668-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18668v1",
+      "page": 2,
+      "version": 1,
+      "width": 943,
+      "height": 535,
+      "crop": [
+        62.03,
+        41.49,
+        533.25,
+        308.01
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.19034": {
+    "arxivId": "2612.19034",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.19034",
+      "sourceUrl": "https://arxiv.org/pdf/2612.19034v1",
+      "version": 1,
+      "pageCount": 27,
+      "textPages": 27,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.19034-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:55Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of PLAMI. Our vision-language agent plans subtasks for a frozen VLA, monitors execution through structured reports and compact visual summaries, and selectively intervenes through policy retries or sensor-grounded direct control. All decisions rely on robot-accessible information, without privileged feedback. Right: PLAMI achieves higher success at lower inference cost than agent-only execution and substantially improves upon frozen VLAs across RoboCasa365 [28], RoboVoLo [5], and real-world manipulation tasks.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.19034-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.19034v1",
+      "page": 1,
+      "version": 1,
+      "width": 1004,
+      "height": 403,
+      "crop": [
+        55.34,
+        234.52,
+        556.66,
+        435.61
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.18627": {
+    "arxivId": "2612.18627",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.18627",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18627v1",
+      "version": 1,
+      "pageCount": 48,
+      "textPages": 48,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.18627-v1.text.json",
+      "extractedAt": "2026-12-14T05:47:58Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of Lento 1.0. (a) Trained purely in simulation across four benchmark sources, Lento transfers zero-shot to six unseen simulation splits and three physical robots (Franka, ARX X5, and YAM). (b) Operating at the Minimal-Complete Agent-Robot Interface (Min ARI, ℐ★), Lento internalizes three core manipulation capabilities into a CoT-free 27B VLM policy and pairs with RUAInfer for sub-second network-excluded real-world E2E latency (> 10× faster than GPT-6 Astra; Table 3). (c) Across all ten seen and unseen splits, Lento leads open-weight RUAs and approaches GPT-6 Astra while advancing into the real-world deployable regime.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.18627-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18627v1",
+      "page": 2,
+      "version": 1,
+      "width": 966,
+      "height": 554,
+      "crop": [
+        64.87,
+        60.61,
+        547.12,
+        337.13
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.19032": {
+    "arxivId": "2612.19032",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.19032",
+      "sourceUrl": "https://arxiv.org/pdf/2612.19032v1",
+      "version": 1,
+      "pageCount": 28,
+      "textPages": 28,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.19032-v1.text.json",
+      "extractedAt": "2026-12-14T05:48:02Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 3. Architecture of VTA. VTA separates semantic planning from high-frequency execution through action-grounded plan memory. An agentic planner defines a complete semantic subtask, which the video expert imagines as a coherent visual event using the ego view. The IDM compiles this rich visual intention into compact, reusable KV memory, while also decoding actions for motion supervision and synthetic demonstration labeling. The VLA conditions on this memory and live three-view observations to execute the intended behavior through repeated feedback decisions. To learn an execution-relevant interface, Stage I adapts the video expert to the target embodiment using clips segmented at semantic boundaries, while Stage II freezes it and jointly optimizes the IDM and VLA, allowing action-loss gradients to shape the compiled memory. At inference, the dense video cache is released after compilation, preserving event-level intent without burdening the feedback loop. The same visual thought can also provide dense rewards for VLA refinement through PPO.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.19032-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.19032v1",
+      "page": 5,
+      "version": 1,
+      "width": 1039,
+      "height": 538,
+      "crop": [
+        45.26,
+        48.2,
+        564.1,
+        316.76
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.18550": {
+    "arxivId": "2612.18550",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.18550",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18550v1",
+      "version": 1,
+      "pageCount": 59,
+      "textPages": 59,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.18550-v1.text.json",
+      "extractedAt": "2026-12-14T05:48:06Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. EmbodiChain system architecture. Green arrows denote data and observations, and blue arrows denote commands and updates. Dashed purple arrows indicate policy gradients. The dashed brown path represents the proposed feedback loop from physical deployment.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.18550-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18550v1",
+      "page": 5,
+      "version": 1,
+      "width": 966,
+      "height": 598,
+      "crop": [
+        64.87,
+        64.86,
+        547.14,
+        363.26
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.38765": {
+    "arxivId": "2611.38765",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.38765",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38765v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.38765-v1.text.json",
+      "extractedAt": "2026-12-14T05:48:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Streaming scene memory paradigms. Full-context methods grow linearly with the stream, while single-state recurrent models overwrite distant regions. MemRAE selects patches missed by the working latent, stores them in a bounded long-term bank, and recalls them at block boundaries so queries decode the working latent alone.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.38765-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38765v1",
+      "page": 2,
+      "version": 1,
+      "width": 706,
+      "height": 393,
+      "crop": [
+        129.78,
+        58.96,
+        482.23,
+        254.63
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.38748": {
+    "arxivId": "2611.38748",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.38748",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38748v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.38748-v1.text.json",
+      "extractedAt": "2026-12-14T05:48:10Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: The measurement setup. The two modes differ only in what refills the model’s three-frame window: its own output in A, real frames in B. Only in B is a mid-rollout change present in the model’s input, so every intervention is run there. Disagreement and latent error are computed entirely inside the learned feature space; only the probe crosses into physical units, and only the simulator supplies ground truth.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.38748-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38748v1",
+      "page": 4,
+      "version": 1,
+      "width": 916,
+      "height": 640,
+      "crop": [
+        69.32,
+        94.34,
+        526.61,
+        413.57
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.38542": {
+    "arxivId": "2611.38542",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.38542",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38542v1",
+      "version": 1,
+      "pageCount": 31,
+      "textPages": 31,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.38542-v1.text.json",
+      "extractedAt": "2026-12-14T05:48:14Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1 Overview of Yuheng: universal semantic progress modeling from a single reference demonstration. (A) In- context progress model. Given ordered keyframes and custom progress anchors from one demonstration of any em- bodiment, Yuheng (Yuheng-4B and Yuheng-27B) scores cross-embodiment queries without task-specific retraining, capturing retries, recoveries, stalls, and failures rather than flawed elapsed time proxies. (B) Rubric grounded data engine. Reference calibrated rubrics and semantic annotation curate a compact, verified corpus across eight real world and simulation datasets. (C) Yuheng Bench evaluation. Across unseen manipulation tasks with a balanced outcome distribution, Yuheng-27B establishes a new state of the art and surpasses GPT-6-Astra, while Yuheng-4B outperforms prior open baselines with far fewer training trajectories. (D) Downstream applications. Calibrated semantic progress directly supports policy refinement (online RL and offline weighted imitation), data curation and teleoperation quality assessment, runtime monitoring and autonomous stopping, and one-shot semantic keyframe transfer (Sec. 5).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.38542-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.38542v1",
+      "page": 2,
+      "version": 1,
+      "width": 960,
+      "height": 720,
+      "crop": [
+        66.0,
+        71.98,
+        546.0,
+        431.47
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.37268": {
+    "arxivId": "2611.37268",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.37268",
+      "sourceUrl": "https://arxiv.org/pdf/2611.37268v2",
+      "version": 2,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.37268-v2.text.json",
+      "extractedAt": "2026-12-14T05:48:17Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of the VimRobo framework for embodied reasoning. (a) Visual and Motion Memory Construction indexes evidence and summarizes motion. (b) Multi-Perspective Memory Retrieval locates evidence and reranks semantic candidates by spatial or temporal anchors. (c) In-Context Scene Relation Reconstruction uses task-specific skills to organize and visually verify evidence for scene relations.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2611.37268-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.37268v2",
+      "page": 2,
+      "version": 2,
+      "width": 928,
+      "height": 300,
+      "crop": [
+        65.72,
+        71.66,
+        529.11,
+        221.25
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",

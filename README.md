@@ -10,9 +10,9 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 <!-- ATLAS:START -->
 
-**64 curated entries · 54 papers · 9 projects · 1 perspective**
+**70 curated entries · 60 papers · 9 projects · 1 perspective**
 
-63 source-checked · 1 full-review · 0 AI drafts · 660 discovery candidates
+69 source-checked · 1 full-review · 0 AI drafts · 662 discovery candidates
 
 ## Contents
 
@@ -23,6 +23,7 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
   - [VLA & World Models · 1](#recent-policies)
   - [Self-improvement · 1](#recent-learning)
   - [Benchmarks & Evaluation · 4](#recent-evaluation)
+  - [Other agent research · 6](#recent-other)
 - [Selected earlier foundations](#selected-earlier)
 - [Projects and systems](#projects)
 - [Perspectives and essays](#perspectives)
@@ -167,6 +168,40 @@ Each paper appears once under its primary topic; secondary topics remain visible
   2026-09-21 · Benchmarks & Evaluation · Reasoning & Planning · VLA & World Models<br>
   系统测试 GPT-6 Astra 直接充当机器人策略的能力，揭示语义泛化与精细动作之间的明显差距。<br>
   [![arXiv: 2609.24170](https://img.shields.io/badge/arXiv-2609.24170-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.24170v1) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2609.24170)
+
+<a id="recent-other"></a>
+
+### Other agent research
+
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
+  2026-12-10<br>
+  PyRUA-Coder uses executable Python as a shared representation for action, reasoning, and memory, augmented with residual contextual annotations.<br>
+  [![arXiv: 2612.17172](https://img.shields.io/badge/arXiv-2612.17172-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.17172) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.17172)
+
+- **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)**<br>
+  2026-12-08<br>
+  NVIDIA 提出统一的 Robot-Use harness 生命周期：预训练共享策略与工具库，整合为原生技能，再针对目标任务后训练。<br>
+  [![arXiv: 2612.13193](https://img.shields.io/badge/arXiv-2612.13193-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.13193) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://robota-ai.github.io/robota-rsi/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.13193)
+
+- **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)**<br>
+  2026-12-08<br>
+  Kinex 用 Device、Execution、Skill 三层结构，把不同机器人接入同一个可持续改进的 harness。<br>
+  [![arXiv: 2612.12448](https://img.shields.io/badge/arXiv-2612.12448-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12448) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.12448)
+
+- **[Next-Manip: On-Demand Agent–Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533)**<br>
+  2026-11-24<br>
+  按需在高层 Agent 与低层策略之间切换，需要时调用策略并在失败后恢复。<br>
+  [![arXiv: 2611.32533](https://img.shields.io/badge/arXiv-2611.32533-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.32533) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.32533)
+
+- **[Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562)**<br>
+  2026-11-13<br>
+  Robot-use reinforcement learning in simulation trains an open-weight reasoning model to emit end-effector poses and transfer to real robots.<br>
+  [![arXiv: 2611.18562](https://img.shields.io/badge/arXiv-2611.18562-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.18562) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://mit-han-lab.github.io/pear-blog/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.18562)
+
+- **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)**<br>
+  2026-11-11<br>
+  Reframes embodied tasks as software interaction.<br>
+  [![arXiv: 2611.09847](https://img.shields.io/badge/arXiv-2611.09847-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.09847) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.09847)
 
 <a id="selected-earlier"></a>
 
