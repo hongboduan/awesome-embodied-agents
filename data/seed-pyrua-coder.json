@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2612.17172",
+    "arxivId": "2612.17172",
+    "version": 1,
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "shortTitle": "PyRUA-Coder 1.0",
+    "date": "2026-12-10",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "Ruiyang Si et al.",
+    "categories": [
+      "robot-use-agent",
+      "code-as-action",
+      "real-time",
+      "open-world"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "PyRUA-Coder 1.0 用可执行 Python 代码统一动作、推理和记忆，并以 Residual Contextual Reasoning 保留代码无法表达的任务上下文。",
+    "summaryEn": "PyRUA-Coder uses executable Python as a shared representation for action, reasoning, and memory, augmented with residual contextual annotations.",
+    "problem": "Robot-Use Agent 需要同时满足实时执行与开放世界泛化，长链式推理会带来高 token 和延迟。",
+    "method": "基于 Qwen3.8-27B，在仿真中进行 Residual Context Distillation 与强化学习；单一 Robot API 覆盖视觉、分割、深度回投影、末端运动和夹爪操作。",
+    "findings": [
+      "五个仿真基准上比同规模 reasoning agent 少 18–45 倍 token，单轮约 1 秒。",
+      "RCR 在两个未见基准上额外提升 6.6 与 12.1 个百分点。",
+      "RoboTwin 2.0 未见机器人和物理引擎上成功率 57.1%。",
+      "可零样本实时运行于未见双臂真机。"
+    ],
+    "limitations": [
+      "代码接口和 Embodiment Card 仍提供了结构化先验。",
+      "真机结果规模有限，开放世界泛化不能由单一 benchmark 完全证明。"
+    ],
+    "role": {
+      "model": "开放权重 27B robot-use model",
+      "harness": "单一 Robot API + Python cells + RCR",
+      "evidence": "代码执行、局部语义标注、finish 状态检查"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "project": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
+      "code": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder"
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.17172"
+      },
+      {
+        "label": "PyRUA project README",
+        "url": "https://github.com/DAGroup-PKU/PyRUA-Lean"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "PyRUA",
+      "RCR",
+      "code-as-action",
+      "real-time"
+    ]
+  }
+]
