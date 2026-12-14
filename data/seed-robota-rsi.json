@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2612.13193",
+    "arxivId": "2612.13193",
+    "version": 1,
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "shortTitle": "Robota-RSI",
+    "date": "2026-12-08",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "见论文作者列表",
+    "categories": [
+      "robot-use-agent",
+      "harness",
+      "self-improvement"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "NVIDIA 提出统一的 Robot-Use harness 生命周期：预训练共享策略与工具库，整合为原生技能，再针对目标任务后训练。",
+    "summaryEn": "NVIDIA 提出统一的 Robot-Use harness 生命周期：预训练共享策略与工具库，整合为原生技能，再针对目标任务后训练。",
+    "problem": "如何让 Robot-Use Agent 的 harness 跨任务、跨模型和跨机器人复用。",
+    "method": "Coding Agent 根据执行反馈修订 instructions 与 executable tools；Consolidation 将工具组合、检查和恢复封装进 Robota-Harness；Post-training 保留继承技能并适配新任务。",
+    "findings": [
+      "Opus 5.5 在 34 个 RoboDojo 配置上由 9.1% 提升至 49.4%",
+      "直接迁移到 GPT-6.2 Astra 后成功率 65.3%",
+      "LIBERO-Long 未见初始状态成功率由 56% 提升至 80%"
+    ],
+    "limitations": [
+      "需要结合原论文评测协议阅读，不能直接与不同榜单成绩排序。"
+    ],
+    "role": {
+      "model": "foundation model / reasoning model",
+      "harness": "可执行工具、技能与反馈闭环",
+      "evidence": "执行反馈、工具版本与成功率"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13193",
+      "project": "https://robota-ai.github.io/robota-rsi/",
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13193"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "NVIDIA",
+      "harness-pretraining",
+      "consolidation",
+      "post-training"
+    ]
+  }
+]
