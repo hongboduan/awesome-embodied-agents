@@ -1,0 +1,60 @@
+[
+  {
+    "id": "2611.32533",
+    "arxivId": "2611.32533",
+    "version": 1,
+    "title": "Next-Manip: On-Demand Agent–Policy Collaboration for Robotic Manipulation",
+    "shortTitle": "Next-Manip",
+    "date": "2026-11-24",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "见论文作者列表",
+    "categories": [
+      "embodied-agent",
+      "robot-use-agent"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "summaryZh": "按需在高层 Agent 与低层策略之间切换，需要时调用策略并在失败后恢复。",
+    "summaryEn": "按需在高层 Agent 与低层策略之间切换，需要时调用策略并在失败后恢复。",
+    "problem": "具身 Agent 的规划与执行协同。",
+    "method": "Agent 根据任务阶段与反馈决定何时委派 policy，并回收策略执行证据。",
+    "findings": [
+      "RoboDojo Standard 12 项任务总体 success 59.58%"
+    ],
+    "limitations": [
+      "评测协议和任务覆盖有限。"
+    ],
+    "role": {
+      "model": "reasoning model + policy",
+      "harness": "agent-policy collaboration",
+      "evidence": "execution feedback"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32533",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.32533"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-11",
+      "agent-policy",
+      "RoboDojo"
+    ]
+  }
+]
