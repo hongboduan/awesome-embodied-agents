@@ -1,0 +1,64 @@
+[
+  {
+    "id": "2611.18562",
+    "arxivId": "2611.18562",
+    "version": 1,
+    "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+    "shortTitle": "RURL / PEAR",
+    "date": "2026-11-13",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "Jiaming Tang et al.",
+    "categories": [
+      "robot-use-agent",
+      "reinforcement-learning",
+      "sim-to-real",
+      "post-training"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "用仿真 Robot-Use RL 训练开放权重推理模型，让模型直接输出末端位姿并迁移到真机。",
+    "summaryEn": "Robot-use reinforcement learning in simulation trains an open-weight reasoning model to emit end-effector poses and transfer to real robots.",
+    "problem": "开放权重模型在机器人使用上落后于前沿模型。",
+    "method": "PEAR 后训练引擎在 LIBERO 与 RoboDojo 中进行 RURL，不使用示范或机器人 harness。",
+    "findings": [
+      "LIBERO success 1.6%→74.4%",
+      "双臂真机成功率 60%，base model 为 0%"
+    ],
+    "limitations": [
+      "真机试验规模有限。"
+    ],
+    "role": {
+      "model": "27B reasoning model",
+      "harness": "无 harness，直接输出末端位姿",
+      "evidence": "仿真 RL 与真机成功率"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.18562",
+      "project": "https://mit-han-lab.github.io/pear-blog/",
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.18562"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-11",
+      "RURL",
+      "PEAR"
+    ]
+  }
+]
