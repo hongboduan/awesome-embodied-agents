@@ -1,0 +1,66 @@
+[
+  {
+    "id": "2612.11024",
+    "arxivId": "2612.11024",
+    "version": 1,
+    "title": "R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+    "shortTitle": "R²SI",
+    "date": "2026-12-07",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "Honglin Zhang et al.",
+    "categories": [
+      "self-improvement",
+      "harness",
+      "memory",
+      "robot-use-agent"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "冻结推理与策略模型，通过共享 instructions、Python tools、执行设置和示范库递归改进机器人 Agent。",
+    "summaryEn": "Recursive revision of shared instructions, Python tools, execution settings, and demonstrations while keeping model weights fixed.",
+    "problem": "一次任务中的修复如何跨任务复用且不破坏旧能力。",
+    "method": "Recursion Agent 分析 episode 记录，提出候选版本，在开发任务上比较后固化共享技能与工具。",
+    "findings": [
+      "RoboDojo final score 70.85，success 63.13%。",
+      "RoboCasa365 同一 Franka 接口上由 62% 提升到 72%。"
+    ],
+    "limitations": [
+      "结果依赖开发任务与版本选择协议。",
+      "不同模型、工具和评测预算不可直接横向比较。"
+    ],
+    "role": {
+      "model": "固定推理/策略模型",
+      "harness": "递归修订 instructions、tools、settings",
+      "evidence": "工具返回结果、错误、动作数和图像"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11024",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv metadata",
+        "url": "https://arxiv.org/abs/2612.11024"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "recursive-self-improvement",
+      "RoboDojo"
+    ]
+  }
+]
