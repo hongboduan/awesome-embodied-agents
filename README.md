@@ -10,15 +10,15 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 <!-- ATLAS:START -->
 
-**63 curated entries · 53 papers · 9 projects · 1 perspective**
+**64 curated entries · 54 papers · 9 projects · 1 perspective**
 
-62 source-checked · 1 full-review · 0 AI drafts · 657 discovery candidates
+63 source-checked · 1 full-review · 0 AI drafts · 660 discovery candidates
 
 ## Contents
 
 - [Recent papers](#recent-papers)
   - [Reasoning & Planning · 6](#recent-planning)
-  - [Memory & Knowledge · 4](#recent-memory)
+  - [Memory & Knowledge · 5](#recent-memory)
   - [Skills & Code · 5](#recent-code)
   - [VLA & World Models · 1](#recent-policies)
   - [Self-improvement · 1](#recent-learning)
@@ -71,6 +71,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
 <a id="recent-memory"></a>
 
 ### Memory & Knowledge
+
+- **[R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024)**<br>
+  2026-12-07 · Memory & Knowledge<br>
+  Recursive revision of shared instructions, Python tools, execution settings, and demonstrations while keeping model weights fixed.<br>
+  [![arXiv: 2612.11024](https://img.shields.io/badge/arXiv-2612.11024-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.11024) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.11024)
 
 - **[HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse](https://arxiv.org/abs/2611.16487)**<br>
   2026-11-12 · Memory & Knowledge · Benchmarks & Evaluation<br>

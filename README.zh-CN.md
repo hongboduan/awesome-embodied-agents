@@ -10,15 +10,15 @@
 
 <!-- ATLAS:START -->
 
-**精选 63 条 · 论文 53 篇 · 项目 9 个 · 观点 1 篇**
+**精选 64 条 · 论文 54 篇 · 项目 9 个 · 观点 1 篇**
 
-来源核对 62 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 657 篇
+来源核对 63 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 660 篇
 
 ## 目录
 
 - [近期论文](#recent-papers)
   - [推理与规划 · 6](#recent-planning)
-  - [记忆与知识 · 4](#recent-memory)
+  - [记忆与知识 · 5](#recent-memory)
   - [技能与代码 · 5](#recent-code)
   - [VLA / WAM · 1](#recent-policies)
   - [自我改进 · 1](#recent-learning)
@@ -71,6 +71,11 @@
 <a id="recent-memory"></a>
 
 ### 记忆与知识
+
+- **[R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024)**<br>
+  2026-12-07 · 记忆与知识<br>
+  冻结推理与策略模型，通过共享 instructions、Python tools、执行设置和示范库递归改进机器人 Agent。<br>
+  [![arXiv: 2612.11024](https://img.shields.io/badge/arXiv-2612.11024-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.11024) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.11024)
 
 - **[HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse](https://arxiv.org/abs/2611.16487)**<br>
   2026-11-12 · 记忆与知识 · 基准与评测<br>

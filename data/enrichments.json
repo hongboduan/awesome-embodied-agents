@@ -20189,27 +20189,27 @@
   },
   "2611.40769": {
     "arxivId": "2611.40769",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.40769",
-      "sourceUrl": "https://arxiv.org/pdf/2611.40769v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2611.40769v3",
+      "version": 3,
       "pageCount": 33,
       "textPages": 33,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.40769-v2.text.json",
-      "extractedAt": "2026-12-10T14:35:55Z"
+      "textPath": ".cache/papers/2611.40769-v3.text.json",
+      "extractedAt": "2026-12-14T03:31:11Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. A self-verification framework for LLM agents that control robots. Left: a VLA policy executes a task; after it drops the shoe beside the box, an agent takes over and puts the shoe into the box. With RoboVerify, the agent samples K candidate actions per decision and verifies them to choose one. Right:",
+      "caption": "Figure 1. A self-verification harness for LLM agents that control robots. Left: a VLA policy executes a task; after it drops the shoe beside the box, an agent takes over and puts the shoe into the box. With RoboVerify, the agent samples K candidate actions per decision and verifies them to choose one. Right:",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2611.40769-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.40769v2",
+      "path": "assets/papers/2611.40769-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.40769v3",
       "page": 1,
-      "version": 2,
+      "version": 3,
       "width": 934,
       "height": 199,
       "crop": [
@@ -20222,7 +20222,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -22522,9 +22522,9 @@
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
-      "status": "not-configured",
+      "status": "editorial-preserved",
       "version": 1,
-      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+      "message": "人工内容保留。"
     }
   },
   "2612.10228": {
@@ -23270,27 +23270,27 @@
   },
   "2612.14607": {
     "arxivId": "2612.14607",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.14607",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14607v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2612.14607v3",
+      "version": 3,
       "pageCount": 22,
       "textPages": 22,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.14607-v2.text.json",
-      "extractedAt": "2026-12-11T15:20:48Z"
+      "textPath": ".cache/papers/2612.14607-v3.text.json",
+      "extractedAt": "2026-12-14T03:31:21Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: SpatialRT overview. Completely decoupling physics from pure-CUDA rendering unlocks 65,535 concurrent photorealistic worlds across flight, manipulation, doorway traversal, and legged locomotion (top), propelling single- RTX 4090 throughput past 1M FPS—208×–2,466× faster than native UE 5.8.2 Vulkan, MuJoCo+EGL, and Isaac Sim 6.2 Hydra RTX on complex indoor scenes (bottom; Table 2) and 342×–1,427× across multi-GPU RL (Table 3).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.14607-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.14607v2",
+      "path": "assets/papers/2612.14607-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.14607v3",
       "page": 1,
-      "version": 2,
+      "version": 3,
       "width": 966,
       "height": 581,
       "crop": [
@@ -23303,7 +23303,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -24552,6 +24552,396 @@
     "ai": {
       "status": "not-configured",
       "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.18131": {
+    "arxivId": "2612.18131",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.18131",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18131v1",
+      "version": 1,
+      "pageCount": 17,
+      "textPages": 17,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.18131-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:04Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: VENOM’s multi-brain organization for persistent agency. Four specialized brains coordinate through persistent work and continuous memory. Dialogue and visual evidence revise ongoing work. The Task Executor runs registered actions, and outcomes feed back into memory for later decisions. The Watchdog monitors execution liveness. Arrows show coordination and evidence flow.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.18131-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18131v1",
+      "page": 3,
+      "version": 1,
+      "width": 908,
+      "height": 449,
+      "crop": [
+        79.04,
+        347.05,
+        532.98,
+        571.37
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.17522": {
+    "arxivId": "2612.17522",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.17522",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17522v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.17522-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:07Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Observations and actions pass through the service API. A request for simulator files is blocked. The model has no network access of its own; only the trusted driver talks to the service.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.17522-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17522v1",
+      "page": 2,
+      "version": 1,
+      "width": 921,
+      "height": 476,
+      "crop": [
+        67.97,
+        66.42,
+        527.58,
+        303.83
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.17848": {
+    "arxivId": "2612.17848",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.17848",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17848v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.17848-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:14Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Generalization, fault tolerance, and inference cost scaling. A. Success rate on seen in-distribution (ID) and unseen out-of-distribution (OOD) tasks, comparing a general compiled Code-as-Policy program (CaP (gen)) against an online LLM-in-the-loop controller (Direct Agent). B. Success on nominal (Clean) and perturbed (Upset) trials across compiled baselines (general, per-task tuned, and warning-prompted CaP), ReCaP Hybrid, and Direct Agent (Sec. V-A). C. Cumulative output and input tokens (in millions) over N episodes, including upfront development cost. Solid curves show 10% upset prevalence, shaded bands span 0–30%, and markers (N∗) denote break-even points with Direct Agent.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.17848-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.17848v1",
+      "page": 1,
+      "version": 1,
+      "width": 540,
+      "height": 392,
+      "crop": [
+        307.2,
+        155.77,
+        576.83,
+        351.33
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.18211": {
+    "arxivId": "2612.18211",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.18211",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18211v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.18211-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:17Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of ObsOcc. The Ray Lifter constructs geometry-anchored depth candidates and represents them as Gaussian queries for the Ray Decoder. The transient semantic Gaussians are voxelized and discarded. Their categorical predictions and endpoint-and-path update range St form a voxel observation for a training-free Dirichlet update.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.18211-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18211v1",
+      "page": 3,
+      "version": 1,
+      "width": 1032,
+      "height": 279,
+      "crop": [
+        48.0,
+        48.0,
+        563.97,
+        187.44
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.41643": {
+    "arxivId": "2611.41643",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.41643",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41643v1",
+      "version": 1,
+      "pageCount": 24,
+      "textPages": 24,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.41643-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:23Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: HoloMotion-2 framework. (a) A teacher supplies trajectories for behavior cloning and labels for DAgger. A sparse command prior learns from a dense reference posterior, and a latent-routed MoE flow decoder generates state–action trajectories. (b) Gradients through a differentiable world model refine the policy in closed loop.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.41643-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41643v1",
+      "page": 4,
+      "version": 1,
+      "width": 961,
+      "height": 349,
+      "crop": [
+        66.0,
+        66.0,
+        546.01,
+        239.75
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.41846": {
+    "arxivId": "2611.41846",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.41846",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41846v2",
+      "version": 2,
+      "pageCount": 22,
+      "textPages": 22,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.41846-v2.text.json",
+      "extractedAt": "2026-12-14T03:31:27Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Overview of Harness2. A VLM used directly as the policy fails at fine-grained manipulation: some stages need geometry it cannot perceive at the millimeter level, and others need control more reliable and faster than its calls. In Harness2, an outer harness (Claude) rolls out the inner harness, the VLM (Astra) with its tools, in simulation (1) and builds the tools that the VLM lacks (2): skills in weights (VLA skills, visual localizers) and skills in code (scripts, skill cards). The frozen inner harness is then deployed zero-shot on the real robot (3). Against the best RoboDojo entry on each task, success in simulation rises by up to 8.2×, and a real trial runs an estimated 8–15× faster than direct VLM control (4).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.41846-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41846v2",
+      "page": 2,
+      "version": 2,
+      "width": 872,
+      "height": 578,
+      "crop": [
+        88.38,
+        57.76,
+        523.64,
+        346.08
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.41794": {
+    "arxivId": "2611.41794",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.41794",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41794v1",
+      "version": 1,
+      "pageCount": 28,
+      "textPages": 28,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.41794-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:30Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Schematic overview of ASAP. Top: τt0 ∼p0 be- comes a safe plan in any N ≥1 steps. Bottom: the QP min- imally corrects MeanFlow’s H-state proposal, restoring the barrier for constraints unseen in training (red).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.41794-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41794v1",
+      "page": 4,
+      "version": 1,
+      "width": 556,
+      "height": 314,
+      "crop": [
+        40.97,
+        66.98,
+        318.24,
+        223.48
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.41449": {
+    "arxivId": "2611.41449",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.41449",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41449v1",
+      "version": 1,
+      "pageCount": 26,
+      "textPages": 26,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.41449-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Overview of EoL3D. EoL desktops are disassembled under a fixed observation setup. After every step, the remaining assembly is imaged from four views and reconstructed in 3D, and two side-view cameras record the human operation. EoL3D provides scanner-view annotations that link persistent instance identities with visible and full-extent masks, component states, and the part relations that define removal prerequisites. These records support component detection and segmentation, vision-language questions on perception, understanding, and planning, and depth and part-level point-cloud data. Separately collected robot demonstrations cover component removal in the fixture and on-motherboard settings.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.41449-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.41449v1",
+      "page": 1,
+      "version": 1,
+      "width": 1058,
+      "height": 1098,
+      "crop": [
+        48.11,
+        109.11,
+        576.6,
+        657.58
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39990": {
+    "arxivId": "2611.39990",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39990",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39990v1",
+      "version": 1,
+      "pageCount": 22,
+      "textPages": 22,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39990-v1.text.json",
+      "extractedAt": "2026-12-14T03:31:36Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Planning as likelihood evaluation. (a) Existing planners roll the predictor out along each candidate and score the endpoint with a distance written after training. (b) S-JEPA reads the cost from the predictor’s own denoising objective at the noised goal gτ: one forward pass bounds the negative log-likelihood of the goal under the actions. (c) Trials completed with the same predictor architecture, data and budget, and planning time on PointMaze.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39990-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39990v1",
+      "page": 1,
+      "version": 1,
+      "width": 493,
+      "height": 470,
+      "crop": [
+        311.25,
+        229.69,
+        557.11,
+        464.21
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2611.39507": {
+    "arxivId": "2611.39507",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2611.39507",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39507v2",
+      "version": 2,
+      "pageCount": 7,
+      "textPages": 7,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2611.39507-v2.text.json",
+      "extractedAt": "2026-12-14T03:31:38Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 3. Overview of the KitchenVLM framework and robot tasks. Top: a multimodal LLM processes a human video to generate an initial action sequence, which is grounded into robot-executable actions through object and action mapping. Bottom: the correction stage, where keyframes from the video are compared with robot observations by a VLM evaluator to detect domain mismatches, and an LLM planner produces a corrected action sequence. KitchenVLM thus aligns human demonstrations with the robot’s environment and skills.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2611.39507-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.39507v2",
+      "page": 3,
+      "version": 2,
+      "width": 1032,
+      "height": 431,
+      "crop": [
+        48.0,
+        44.08,
+        563.97,
+        259.11
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   }
