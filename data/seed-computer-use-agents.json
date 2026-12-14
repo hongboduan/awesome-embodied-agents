@@ -1,0 +1,64 @@
+[
+  {
+    "id": "2611.09847",
+    "arxivId": "2611.09847",
+    "version": 1,
+    "title": "Computer-Use Agents Are Embodied Generalists",
+    "shortTitle": "CUA Embodied Generalists",
+    "date": "2026-11-11",
+    "year": 2026,
+    "addedAt": "2026-12-14",
+    "authors": "见论文作者列表",
+    "categories": [
+      "computer-use",
+      "generalist-agent",
+      "robot-use-agent"
+    ],
+    "tasks": [
+      "manipulation",
+      "navigation",
+      "segmentation"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "把具身任务重新表述为软件交互，探索 computer-use agent 跨导航、分割与机器人控制。",
+    "summaryEn": "Reframes embodied tasks as software interaction.",
+    "problem": "数字 Agent 的工具使用与机器人空间动作之间存在接口鸿沟。",
+    "method": "视觉 grounding、强化学习环境和高速交互组成统一路线。",
+    "findings": [
+      "Qwen3.5 9B 文本动作 success 56%，π0.5 为 59%。",
+      "单动作约 400ms。"
+    ],
+    "limitations": [
+      "复杂 humanoid 可能需要专门 tokenizer 或 action head。"
+    ],
+    "role": {
+      "model": "computer-use VLM",
+      "harness": "视觉 grounding 与高速 action loop",
+      "evidence": "文本动作与机器人示范"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.09847",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.09847"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-14",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-11",
+      "computer-use",
+      "generalist"
+    ]
+  }
+]
