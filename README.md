@@ -12,7 +12,7 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 **70 curated entries · 60 papers · 9 projects · 1 perspective**
 
-69 source-checked · 1 full-review · 0 AI drafts · 662 discovery candidates
+69 source-checked · 1 full-review · 0 AI drafts · 682 discovery candidates
 
 ## Contents
 
