@@ -8,7 +8,9 @@ import os
 import re
 import sys
 import time
+from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
@@ -70,6 +72,26 @@ def parse_feed(xml):
     return entries, int(total_text)
 
 
+ARXIV_429_BACKOFF_SECONDS = (10, 20, 40)
+ARXIV_MAX_RETRY_WAIT_SECONDS = 120
+
+
+def retry_after_seconds(headers):
+    value = headers.get("Retry-After", "").strip() if headers is not None else ""
+    if not value:
+        return 0
+    try:
+        return max(0, int(value))
+    except ValueError:
+        try:
+            retry_at = parsedate_to_datetime(value)
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+            return max(0, retry_at.timestamp() - time.time())
+        except (ValueError, OverflowError, OSError):
+            return 0
+
+
 class ArxivClient:
     def __init__(self, settings):
         self.settings = settings
@@ -77,18 +99,34 @@ class ArxivClient:
 
     def fetch(self, parameters):
         interval = max(3.0, float(self.settings.get("minRequestIntervalSeconds", 3.1)))
-        if self.last_request is not None:
-            wait = interval - (time.monotonic() - self.last_request)
-            if wait > 0:
-                time.sleep(wait)
         url = self.settings.get("endpoint", "https://export.arxiv.org/api/query") + "?" + urlencode(parameters)
-        self.last_request = time.monotonic()
         request = Request(url, headers={"User-Agent": self.settings.get("userAgent", "EmbodiedAgentAtlas/1.0"), "Accept": "application/atom+xml"})
-        with urlopen(request, timeout=int(self.settings.get("timeoutSeconds", 45))) as response:
-            raw = response.read(20_000_001)
-        if len(raw) > 20_000_000:
-            raise ValueError("Unexpectedly large arXiv response")
-        return parse_feed(raw)
+        timeout = int(self.settings.get("timeoutSeconds", 45))
+        for attempt in range(len(ARXIV_429_BACKOFF_SECONDS) + 1):
+            if self.last_request is not None:
+                wait = interval - (time.monotonic() - self.last_request)
+                if wait > 0:
+                    time.sleep(wait)
+            self.last_request = time.monotonic()
+            try:
+                with urlopen(request, timeout=timeout) as response:
+                    raw = response.read(20_000_001)
+            except HTTPError as exc:
+                exc.close()
+                if exc.code != 429 or attempt == len(ARXIV_429_BACKOFF_SECONDS):
+                    raise
+                delay = max(interval, ARXIV_429_BACKOFF_SECONDS[attempt], retry_after_seconds(exc.headers))
+                if delay > ARXIV_MAX_RETRY_WAIT_SECONDS:
+                    # Fail this scan rather than retry before the server allows.
+                    raise
+                print(f"arXiv rate limited (HTTP 429); retry {attempt + 1}/"
+                      f"{len(ARXIV_429_BACKOFF_SECONDS)} in {delay:.1f}s.", file=sys.stderr)
+                time.sleep(delay)
+                continue
+
+            if len(raw) > 20_000_000:
+                raise ValueError("Unexpectedly large arXiv response")
+            return parse_feed(raw)
 
 
 def discover(client, settings, cutoff):
