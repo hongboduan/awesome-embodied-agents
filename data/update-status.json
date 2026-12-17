@@ -1,13 +1,12 @@
 {
-  "mode": "error",
+  "mode": "active",
   "scheduleEnabled": true,
-  "lastSuccess": "2026-12-15T19:39:00Z",
-  "lastAttempt": "2026-12-16T11:48:31Z",
-  "message": "本次抓取失败，保留已有论文数据；等待下次重试。",
-  "fetched": 748,
+  "lastSuccess": "2026-12-17T06:04:09Z",
+  "lastAttempt": "2026-12-17T06:04:09Z",
+  "message": "最近发现 23 篇候选，记录 11 次版本变化。",
+  "fetched": 775,
   "discoverySince": "2026-09-01",
   "discoveryQuery": "(cat:cs.RO OR cat:cs.AI OR cat:cs.CV) AND (all:\"embodied agent\" OR all:\"robot agent\" OR all:\"robotic agent\" OR all:\"agentic robot\" OR all:\"robot planning\" OR all:\"robot reasoning\" OR all:\"code as policies\" OR all:\"embodied memory\" OR all:\"robot self-improvement\" OR (all:\"robot\" AND (all:\"GPT-6\" OR all:\"Astra\" OR all:\"in-context learning\" OR all:\"tool use\")))",
-  "newCandidates": 0,
-  "versionChanges": 0,
-  "error": "TimeoutError: The read operation timed out"
+  "newCandidates": 23,
+  "versionChanges": 11
 }
