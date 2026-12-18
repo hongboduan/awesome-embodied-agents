@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2612.13810",
+    "arxivId": "2612.13810",
+    "version": 1,
+    "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-Agent for Interactive Operations",
+    "shortTitle": "Apexio",
+    "date": "2026-12-03",
+    "year": 2026,
+    "addedAt": "2026-12-18",
+    "authors": "见论文或项目作者列表",
+    "categories": [
+      "embodied-agent",
+      "always-on-perception",
+      "real-time"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "腾讯提出分层具身架构：Always-On Perception–Action、按需 Cognition 和高频 Reflexive Execution，通过预测误差与任务进度动态分配能力。",
+    "summaryEn": "腾讯提出分层具身架构：Always-On Perception–Action、按需 Cognition 和高频 Reflexive Execution，通过预测误差与任务进度动态分配能力。",
+    "problem": "具身 Agent 如何在连续交互、执行反馈和多机器人环境中保持实时性与可恢复性。",
+    "method": "PerAction 持续感知与动作，Cognition 处理复杂规划，Reflexive Execution 处理高频身体控制，三者形成持续协作回路。",
+    "findings": [
+      "代码与预训练 checkpoint 已公开",
+      "面向持续运行、开放环境和计算成本平衡"
+    ],
+    "limitations": [
+      "项目或论文的具体评测协议需要与官方榜单分开核对。"
+    ],
+    "role": {
+      "model": "VLM / foundation model",
+      "harness": "实时执行、工具调用与反馈闭环",
+      "evidence": "状态、动作、执行结果和恢复信号"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13810",
+      "project": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "code": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+    },
+    "evidence": [
+      {
+        "label": "项目/论文来源",
+        "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-18",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "Apexio",
+      "stratified-agent",
+      "always-on"
+    ]
+  }
+]
