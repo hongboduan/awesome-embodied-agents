@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2612.06958",
+    "arxivId": "2612.06958",
+    "version": 1,
+    "title": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+    "shortTitle": "Genie Master-Harness",
+    "date": "2026-12-04",
+    "year": 2026,
+    "addedAt": "2026-12-18",
+    "authors": "见论文或项目作者列表",
+    "categories": [
+      "continual-harness",
+      "multi-robot",
+      "memory-recovery"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "面向持续多机器人工作的 Embodied Execution Protocol，将能力调用、空间引导、持久任务状态、异步反思和恢复组织在一个 harness 中。",
+    "summaryEn": "面向持续多机器人工作的 Embodied Execution Protocol，将能力调用、空间引导、持久任务状态、异步反思和恢复组织在一个 harness 中。",
+    "problem": "具身 Agent 如何在连续交互、执行反馈和多机器人环境中保持实时性与可恢复性。",
+    "method": "EEP 连接 Agent guidance、policy、物理反馈和任务连续性；执行证据可用于验证候选解并保留改进。",
+    "findings": [
+      "六项真机任务宏平均成功率 78.67%",
+      "RoboDojo 报告总体分 61.90、平均成功率 56.42%"
+    ],
+    "limitations": [
+      "项目或论文的具体评测协议需要与官方榜单分开核对。"
+    ],
+    "role": {
+      "model": "VLM / foundation model",
+      "harness": "实时执行、工具调用与反馈闭环",
+      "evidence": "状态、动作、执行结果和恢复信号"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06958",
+      "project": "https://arxiv.org/abs/2612.06958",
+      "code": null
+    },
+    "evidence": [
+      {
+        "label": "项目/论文来源",
+        "url": "https://arxiv.org/abs/2612.06958"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-18",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "EEP",
+      "multi-robot",
+      "continual-agent"
+    ]
+  }
+]
