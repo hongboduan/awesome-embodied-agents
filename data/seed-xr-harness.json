@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2612.26417",
+    "arxivId": "2612.26417",
+    "version": 1,
+    "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
+    "shortTitle": "XR-Harness",
+    "date": "2026-12-16",
+    "year": 2026,
+    "addedAt": "2026-12-18",
+    "authors": "见论文或项目作者列表",
+    "categories": [
+      "harness",
+      "physical-foundation-model",
+      "robot-use-agent"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "XR-Harness 通过 Robot Agent Protocol 将 embodiment 变成运行时可发现的上下文，并用异步 runtime 连接推理、连续控制、验证和人工干预。",
+    "summaryEn": "XR-Harness 通过 Robot Agent Protocol 将 embodiment 变成运行时可发现的上下文，并用异步 runtime 连接推理、连续控制、验证和人工干预。",
+    "problem": "具身 Agent 如何在连续交互、执行反馈和多机器人环境中保持实时性与可恢复性。",
+    "method": "RAP 暴露统一 embodiment primitives 与 physical contracts；异步执行记录带 provenance 的交互经验。",
+    "findings": [
+      "RoboDojo 四维平均分 75.5，GPT-6 Astra success 69.3%",
+      "同一上层 harness 跨异构模拟器与多臂真机运行"
+    ],
+    "limitations": [
+      "项目或论文的具体评测协议需要与官方榜单分开核对。"
+    ],
+    "role": {
+      "model": "VLM / foundation model",
+      "harness": "实时执行、工具调用与反馈闭环",
+      "evidence": "状态、动作、执行结果和恢复信号"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26417",
+      "project": "https://arxiv.org/abs/2612.26417",
+      "code": "https://arxiv.org/abs/2612.26417"
+    },
+    "evidence": [
+      {
+        "label": "项目/论文来源",
+        "url": "https://arxiv.org/abs/2612.26417"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-18",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "RAP",
+      "embodiment-primitives",
+      "experience-generation"
+    ]
+  }
+]
