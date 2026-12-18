@@ -7695,40 +7695,40 @@
   },
   "2610.23479": {
     "arxivId": "2610.23479",
-    "version": 3,
+    "version": 4,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.23479",
-      "sourceUrl": "https://arxiv.org/pdf/2610.23479v3",
-      "version": 3,
-      "pageCount": 47,
-      "textPages": 47,
+      "sourceUrl": "https://arxiv.org/pdf/2610.23479v4",
+      "version": 4,
+      "pageCount": 49,
+      "textPages": 49,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.23479-v3.text.json",
-      "extractedAt": "2026-11-05T06:57:30Z"
+      "textPath": ".cache/papers/2610.23479-v4.text.json",
+      "extractedAt": "2026-12-18T05:35:42Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2. Overview. At each turn the model writes one Python cell, which runs in a sandbox. Its robot calls go to the host, where perception locates objects and an adapter turns motions into the actions of each setting.",
+      "caption": "Figure 2. Overview of HexaShell. At each turn, a vision language model writes one Python cell, which runs in a sandbox and calls the robot API. Behind the API, perception turns pixels into 3D positions and motion moves the arms; the printed results and images return to the model. Every simulator and robot shares the agent loop and the API; each setting has its own adapter and its own description of the robot in the prompt. Blue arrows are calls, green arrows results.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2610.23479-v3.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.23479v3",
-      "page": 4,
-      "version": 3,
-      "width": 966,
-      "height": 751,
+      "path": "assets/papers/2610.23479-v4.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.23479v4",
+      "page": 5,
+      "version": 4,
+      "width": 970,
+      "height": 774,
       "crop": [
         64.87,
         18.44,
-        547.14,
-        393.25
+        549.15,
+        404.69
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "editorial-preserved",
-      "version": 3,
+      "version": 4,
       "message": "人工内容保留。"
     }
   },
@@ -23387,40 +23387,40 @@
   },
   "2612.16356": {
     "arxivId": "2612.16356",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.16356",
-      "sourceUrl": "https://arxiv.org/pdf/2612.16356v1",
-      "version": 1,
-      "pageCount": 18,
-      "textPages": 18,
+      "sourceUrl": "https://arxiv.org/pdf/2612.16356v2",
+      "version": 2,
+      "pageCount": 19,
+      "textPages": 19,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.16356-v1.text.json",
-      "extractedAt": "2026-12-11T15:20:23Z"
+      "textPath": ".cache/papers/2612.16356-v2.text.json",
+      "extractedAt": "2026-12-18T05:36:18Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. UNIFIED-RUA unifies multimodal reasoning, tool use, and continuous trajectory generation. (a) Tool-augmented and",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.16356-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.16356v1",
+      "path": "assets/papers/2612.16356-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.16356v2",
       "page": 1,
-      "version": 1,
-      "width": 977,
-      "height": 386,
+      "version": 2,
+      "width": 978,
+      "height": 363,
       "crop": [
-        54.48,
-        177.63,
-        542.4,
-        370.28
+        53.97,
+        166.05,
+        542.45,
+        347.34
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -25064,27 +25064,27 @@
   },
   "2612.18668": {
     "arxivId": "2612.18668",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.18668",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18668v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2612.18668v3",
+      "version": 3,
       "pageCount": 28,
       "textPages": 28,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.18668-v2.text.json",
-      "extractedAt": "2026-12-15T15:14:42Z"
+      "textPath": ".cache/papers/2612.18668-v3.text.json",
+      "extractedAt": "2026-12-18T05:36:14Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: Thinker-RSI architecture and feedback loops. S2 invokes and reviews S1 skills, while S0 executes approved commands and returns measured feedback. Harness RSI updates reusable experience in HMR; Policy RSI uses execution data to train action-generation and world-prediction models.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.18668-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18668v2",
+      "path": "assets/papers/2612.18668-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18668v3",
       "page": 2,
-      "version": 2,
+      "version": 3,
       "width": 943,
       "height": 535,
       "crop": [
@@ -25097,7 +25097,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -25142,27 +25142,27 @@
   },
   "2612.18627": {
     "arxivId": "2612.18627",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.18627",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18627v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.18627v2",
+      "version": 2,
       "pageCount": 48,
       "textPages": 48,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.18627-v1.text.json",
-      "extractedAt": "2026-12-14T05:47:58Z"
+      "textPath": ".cache/papers/2612.18627-v2.text.json",
+      "extractedAt": "2026-12-18T05:36:16Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. Overview of Lento 1.0. (a) Trained purely in simulation across four benchmark sources, Lento transfers zero-shot to six unseen simulation splits and three physical robots (Franka, ARX X5, and YAM). (b) Operating at the Minimal-Complete Agent-Robot Interface (Min ARI, ℐ★), Lento internalizes three core manipulation capabilities into a CoT-free 27B VLM policy and pairs with RUAInfer for sub-second network-excluded real-world E2E latency (> 10× faster than GPT-6 Astra; Table 3). (c) Across all ten seen and unseen splits, Lento leads open-weight RUAs and approaches GPT-6 Astra while advancing into the real-world deployable regime.",
+      "caption": "Figure 1. Overview of Lento 1.0. (a) Trained purely in simulation across four benchmark sources, Lento transfers zero-shot to six unseen simulation splits and three physical robots (Franka, ARX X5, and YAM). (b) Operating at the Minimal-Complete Agent-Robot Interface (Min ARI, ℐ★), Lento internalizes three core manipulation capabilities into a CoT-free 27B VLM policy and pairs with RUAInfer for sub-second network-excluded real-world E2E latency (> 10× faster than GPT-6 Astra; Table 3). (c) Across all ten seen and unseen splits, Lento leads open-weight RUAs and surpasses GPT-6 Astra on average while advancing into the real-world deployable regime.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.18627-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18627v1",
+      "path": "assets/papers/2612.18627-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18627v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 966,
       "height": 554,
       "crop": [
@@ -25175,7 +25175,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -25844,40 +25844,40 @@
   },
   "2612.22483": {
     "arxivId": "2612.22483",
-    "version": 1,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.22483",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22483v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.22483v3",
+      "version": 3,
       "pageCount": 15,
       "textPages": 15,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.22483-v1.text.json",
-      "extractedAt": "2026-12-15T15:14:23Z"
+      "textPath": ".cache/papers/2612.22483-v3.text.json",
+      "extractedAt": "2026-12-18T05:36:02Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. One metric map, built from RGB wrist motion and shared by the whole agent. Left: RGB frames of one recorded episode. Centre: the map at the end of that episode, drawn from its stored points and colours; the gap in front is where a mug stood before it was hung on the rack. Right: what each point stores besides position and colour. Bottom: Uni-StereoX’s graded scores beside the public RoboDojo Agent board (Section 4.3). 1. Introduction",
+      "caption": "Figure 1. One metric map, built from RGB wrist motion and shared by the whole agent. Left: RGB frames of one recorded episode. Centre: the map at the end of that episode, drawn from its stored points and colours; the gap in front is where a mug stood before it was hung on the rack. Right: what each point stores besides position and colour. Bottom: Uni-MapX’s graded scores with both planners beside the public RoboDojo Agent board (Section 4.3). 1. Introduction",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.22483-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22483v1",
+      "path": "assets/papers/2612.22483-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.22483v3",
       "page": 1,
-      "version": 1,
+      "version": 3,
       "width": 997,
-      "height": 469,
+      "height": 468,
       "crop": [
         49.44,
-        322.25,
+        321.65,
         547.44,
-        556.01
+        555.41
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -27120,6 +27120,279 @@
         44.95,
         568.88,
         234.75
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.29099": {
+    "arxivId": "2612.29099",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.29099",
+      "sourceUrl": "https://arxiv.org/pdf/2612.29099v1",
+      "version": 1,
+      "pageCount": 10,
+      "textPages": 10,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.29099-v1.text.json",
+      "extractedAt": "2026-12-18T05:35:45Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 4. Architecture and three-stage inner loop of WorldRUA.",
+      "figureLabel": "Figure 4",
+      "selection": "automatic",
+      "path": "assets/papers/2612.29099-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.29099v1",
+      "page": 6,
+      "version": 1,
+      "width": 543,
+      "height": 533,
+      "crop": [
+        47.32,
+        65.62,
+        318.24,
+        331.98
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.27860": {
+    "arxivId": "2612.27860",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.27860",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27860v1",
+      "version": 1,
+      "pageCount": 10,
+      "textPages": 10,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.27860-v1.text.json",
+      "extractedAt": "2026-12-18T05:35:47Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of experience-driven robotic learning. (1) A structured prompt combines the task, observations, robot state, and available knowledge. (2) The multimodal actor compares intended and observed effects, selects a motion request, and receives new observations after motion validation, planning, and execution. (3) Persistent memory stores task lessons, physical knowledge, and conditional strategies for retrieval in subsequent tasks; video demonstrations provide additional strategies and subgoals. (4) At episode end, a reviewer inspects recorded experience and proposes evidence-grounded knowledge updates. Together, these components connect action, reflection, and knowledge reuse while keeping model parameters fixed.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.27860-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27860v1",
+      "page": 3,
+      "version": 1,
+      "width": 1048,
+      "height": 366,
+      "crop": [
+        44.4,
+        26.26,
+        567.6,
+        208.66
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.28344": {
+    "arxivId": "2612.28344",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.28344",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28344v1",
+      "version": 1,
+      "pageCount": 12,
+      "textPages": 12,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.28344-v1.text.json",
+      "extractedAt": "2026-12-18T05:35:51Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Overview of GrimoDex. We ask how far code-as-policy can reach for cross-embodiment dexterous manip- ulation, and what determines the reach. (a) The agent learns the physical facts of the embodiment and a handbook, finds object-centric grasps through exploration, distills general skills into the handbook and reusable code into a primitive library, and casts a frozen, standalone Python policy that runs without agents, demonstrations, or LLMs at test time. (b) The physical layer spans 6 arms and 12 hands, each described by its physical knowledge, together with a shared vocabulary of object-agnostic gestures. (c) On Bench2Dex, GrimoDex reaches SOTA performance with 80.3% success rate, 91.6% LSCR, and a score of 86.4. (d) Four key insights from the agent’s records. (e) Concrete instances evaluated on contact-rich tasks.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.28344-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28344v1",
+      "page": 2,
+      "version": 1,
+      "width": 917,
+      "height": 695,
+      "crop": [
+        76.63,
+        71.95,
+        534.98,
+        418.73
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.28251": {
+    "arxivId": "2612.28251",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.28251",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28251v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.28251-v1.text.json",
+      "extractedAt": "2026-12-18T05:35:54Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of Ego2Robot. (a) Monocular wearable and tabletop human videos exhibit head motion, clutter, and hand kinematics that fail under 1:1 copying or full-scene 3D reconstruction. (b) Our selective code world distills keyframes via GPT 6.3 Astra (Max) into an object program, simulates MuJoCo contact physics strictly for active payloads (retaining 64.8% real background photography), and retargets contact- consistent motion across embodiments. (c) Verified replays span dual arms, 16-DoF Allegro hands, force-controlled surface tasks (3.57 N wipe), and alternate mounts, halving localization error (4.98% vs. 11.11%) at $13.97 API cost.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.28251-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28251v1",
+      "page": 1,
+      "version": 1,
+      "width": 1054,
+      "height": 481,
+      "crop": [
+        42.96,
+        107.98,
+        569.09,
+        347.8
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.27944": {
+    "arxivId": "2612.27944",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.27944",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27944v1",
+      "version": 1,
+      "pageCount": 45,
+      "textPages": 45,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.27944-v1.text.json",
+      "extractedAt": "2026-12-18T05:36:01Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. An overview of our ATHENA harness. ATHENA uses the same perception and movement tools over a top-down map automatically built from depth for instruction-following, object-goal, image-goal, and multi-goal navigation.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.27944-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27944v1",
+      "page": 3,
+      "version": 1,
+      "width": 966,
+      "height": 491,
+      "crop": [
+        64.88,
+        66.0,
+        547.13,
+        311.04
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.23203": {
+    "arxivId": "2612.23203",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.23203",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23203v1",
+      "version": 1,
+      "pageCount": 29,
+      "textPages": 29,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.23203-v1.text.json",
+      "extractedAt": "2026-12-18T05:36:05Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3: Overview of CapabilityBench. LivingGrid generates a home and its residents with their daily schedules (1). The benchmark defines 23 graded scenarios in four capability clusters, next to the ungraded routines (2). Each scenario is staged in the generated home, with its props, wording, and speaker drawn for the seed (3). Graded episodes run between routines in one rollout over several days that is never reset; the timeline shows the first two days of an Apartment rollout, and dashed arcs link an episode to a later one that depends on it (4). Every tick the agent receives a textual observation and returns an action, and the world applies the transitions of the robot, the residents, and autonomous processes (5). Every milestone met pays a reward of 1 to its cluster, and the per-cluster returns give the capability profile (6).",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.23203-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23203v1",
+      "page": 5,
+      "version": 1,
+      "width": 931,
+      "height": 620,
+      "crop": [
+        64.87,
+        64.86,
+        529.9,
+        374.4
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.23083": {
+    "arxivId": "2612.23083",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.23083",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23083v1",
+      "version": 1,
+      "pageCount": 10,
+      "textPages": 10,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.23083-v1.text.json",
+      "extractedAt": "2026-12-18T05:36:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Compounding Gray Failure in Embodied Multi-Agent Systems. (A) Embodied agents collaborate in parallel groups through successive physical handovers, while future inputs remain unknown. (B) A schematic illustrates how an output can appear locally complete yet preclude downstream completion. (C–D) Examples from CGF-Bench’s Online Logistics Fulfillment and Voxel Assembly tasks contrast completed configurations with collapsed stacks or blocked assembly.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.23083-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23083v1",
+      "page": 1,
+      "version": 1,
+      "width": 1015,
+      "height": 405,
+      "crop": [
+        52.5,
+        212.75,
+        559.66,
+        414.98
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
