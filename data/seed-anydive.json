@@ -1,0 +1,66 @@
+[
+  {
+    "id": "",
+    "arxivId": "",
+    "version": 1,
+    "title": "AnyDive",
+    "shortTitle": "AnyDive",
+    "date": "2026-12-17",
+    "year": 2026,
+    "addedAt": "2026-12-18",
+    "authors": "见论文或项目作者列表",
+    "categories": [
+      "computer-use",
+      "robot-use-agent",
+      "real-time"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon",
+      "generalization"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "Joy Future Academy 的统一 Anything-Use Agent 框架，用语音或文本实时控制电脑与模拟机器人，并支持中途打断、纠正和继续。",
+    "summaryEn": "Joy Future Academy 的统一 Anything-Use Agent 框架，用语音或文本实时控制电脑与模拟机器人，并支持中途打断、纠正和继续。",
+    "problem": "具身 Agent 如何在连续交互、执行反馈和多机器人环境中保持实时性与可恢复性。",
+    "method": "统一 CUA 与 RUA 的交互层：桌面控制、LIBERO、RoboDojo 和 ROSWorld demo 共享流式执行与 interrupt/resume 机制。",
+    "findings": [
+      "支持语音/文本指令与实时中断",
+      "覆盖电脑、模拟机械臂和 robot-at-the-keyboard 场景"
+    ],
+    "limitations": [
+      "项目或论文的具体评测协议需要与官方榜单分开核对。"
+    ],
+    "role": {
+      "model": "VLM / foundation model",
+      "harness": "实时执行、工具调用与反馈闭环",
+      "evidence": "状态、动作、执行结果和恢复信号"
+    },
+    "links": {
+      "paper": null,
+      "project": "https://github.com/jd-opensource/AnyDive",
+      "code": "https://github.com/jd-opensource/AnyDive"
+    },
+    "evidence": [
+      {
+        "label": "项目/论文来源",
+        "url": "https://github.com/jd-opensource/AnyDive"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-18",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "AnyDive",
+      "CUA",
+      "RUA",
+      "interruptible-agent"
+    ]
+  }
+]
