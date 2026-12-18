@@ -10,9 +10,9 @@
 
 <!-- ATLAS:START -->
 
-**精选 70 条 · 论文 60 篇 · 项目 9 个 · 观点 1 篇**
+**精选 74 条 · 论文 64 篇 · 项目 9 个 · 观点 1 篇**
 
-来源核对 69 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 715 篇
+来源核对 73 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 714 篇
 
 ## 目录
 
@@ -23,7 +23,7 @@
   - [VLA / WAM · 1](#recent-policies)
   - [自我改进 · 1](#recent-learning)
   - [基准与评测 · 4](#recent-evaluation)
-  - [其他 Agent 研究 · 6](#recent-other)
+  - [其他 Agent 研究 · 10](#recent-other)
 - [重点补充 · 早期首发](#selected-earlier)
 - [项目与系统](#projects)
 - [观点与讨论](#perspectives)
@@ -173,6 +173,16 @@
 
 ### 其他 Agent 研究
 
+- **[AnyDive](https://github.com/jd-opensource/AnyDive)**<br>
+  2026-12-17<br>
+  Joy Future Academy 的统一 Anything-Use Agent 框架，用语音或文本实时控制电脑与模拟机器人，并支持中途打断、纠正和继续。<br>
+  [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jd-opensource/AnyDive) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/jd-opensource/AnyDive) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=)
+
+- **[XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](https://arxiv.org/abs/2612.26417)**<br>
+  2026-12-16<br>
+  XR-Harness 通过 Robot Agent Protocol 将 embodiment 变成运行时可发现的上下文，并用异步 runtime 连接推理、连续控制、验证和人工干预。<br>
+  [![arXiv: 2612.26417](https://img.shields.io/badge/arXiv-2612.26417-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.26417) [![Source code](https://img.shields.io/badge/Code-181717?style=flat-square)](https://arxiv.org/abs/2612.26417) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://arxiv.org/abs/2612.26417) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.26417)
+
 - **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
   2026-12-10<br>
   PyRUA-Coder 1.0 用可执行 Python 代码统一动作、推理和记忆，并以 Residual Contextual Reasoning 保留代码无法表达的任务上下文。<br>
@@ -187,6 +197,16 @@
   2026-12-08<br>
   Kinex 用 Device、Execution、Skill 三层结构，把不同机器人接入同一个可持续改进的 harness。<br>
   [![arXiv: 2612.12448](https://img.shields.io/badge/arXiv-2612.12448-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12448) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.12448)
+
+- **[Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](https://arxiv.org/abs/2612.06958)**<br>
+  2026-12-04<br>
+  面向持续多机器人工作的 Embodied Execution Protocol，将能力调用、空间引导、持久任务状态、异步反思和恢复组织在一个 harness 中。<br>
+  [![arXiv: 2612.06958](https://img.shields.io/badge/arXiv-2612.06958-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.06958) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://arxiv.org/abs/2612.06958) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.06958)
+
+- **[Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-Agent for Interactive Operations](https://arxiv.org/abs/2612.13810)**<br>
+  2026-12-03<br>
+  腾讯提出分层具身架构：Always-On Perception–Action、按需 Cognition 和高频 Reflexive Execution，通过预测误差与任务进度动态分配能力。<br>
+  [![arXiv: 2612.13810](https://img.shields.io/badge/arXiv-2612.13810-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.13810) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.13810)
 
 - **[Next-Manip: On-Demand Agent–Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533)**<br>
   2026-11-24<br>

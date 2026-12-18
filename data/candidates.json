@@ -718,62 +718,6 @@
     "discoveredAt": "2026-12-17"
   },
   {
-    "id": "2612.26417",
-    "arxivId": "2612.26417",
-    "version": 1,
-    "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
-    "shortTitle": "XR-Harness",
-    "date": "2026-12-16",
-    "year": 2026,
-    "authors": "Heiro Lin and Vincent Chen and Haolin Zhuang and Alan Song and Niko Huang and Ebbo Xue and Tim Ma and Leon Pan and Adam Lee and Banghong Liang and Cris Wu and Hea and Ruiyang Xu and Harrison Huang and Lumen Zhang and Lily Li and Howard Chen and Sloan Han and Kevin Cheung and Aden Zhou and Alex Li and Regis Cheng and Ryan Yu and Pushi Zhang and Wynton Wang and Enzo Yu and Porter Pan and Ingrid Yu and Howard Lu and Lian Ruan and Cloud Yan and Lane Jin and Shalfun Li and Roy Gan and Hao Wang",
-    "categories": [
-      "planning",
-      "spatial",
-      "code",
-      "recovery"
-    ],
-    "tasks": [
-      "general"
-    ],
-    "environment": [],
-    "summaryZh": "自动发现候选；中文解读待审核。",
-    "abstractEn": "General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organizing sustained, goal-directed interaction across multiple representations of a continuously evolving physical world, where models reason, act, verify outcomes, and revise plans while linking decisions, physical consequences, and corrections. By relating actions to observed effects over time, models can learn the underlying structure, dynamics, and causal relationships of the physical world, enabling increasingly complex and compositional problem solving. We present XR-Harness, a unified framework for physical-world interaction and agentic experience generation that unlocks existing foundation models today while laying a learning-ready foundation for next-generation physical foundation models. Its Robot Agent Protocol (RAP) makes embodiment a runtime-discoverable context rather than a hardcoded assumption, exposing unified embodiment primitives and physical contracts shared by deliberative VLMs and compatible visuomotor policies. Above RAP, an asynchronous execution runtime coordinates multi-rate reasoning, continuous control, grounded verification, and reversible human intervention, capturing live interactions as structured, provenance-tracked experience. On RoboDojo, XR-Harness achieves four-dimension average scores of 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Across heterogeneous simulators and real multi-arm hardware, the same upper-stack harness and RAP-compatible tools operate without code changes while substantially reducing discovery cost, token cost, and routine launch latency.",
-    "problem": "未核实",
-    "method": "未核实",
-    "findings": [],
-    "limitations": [],
-    "role": {
-      "model": "未核实",
-      "output": "未核实",
-      "memory": "未核实",
-      "recovery": "未核实",
-      "adaptation": "未核实"
-    },
-    "links": {
-      "paper": "https://arxiv.org/abs/2612.26417v1",
-      "project": null,
-      "code": null
-    },
-    "evidence": [
-      {
-        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
-        "source": "https://arxiv.org/abs/2612.26417v1",
-        "label": "arXiv 元数据"
-      }
-    ],
-    "review": "candidate",
-    "codeStatus": "unknown",
-    "lastChecked": "2026-12-18",
-    "tags": [
-      "自动候选",
-      "标签待审核"
-    ],
-    "curated": false,
-    "deepRead": false,
-    "sourceUpdatedAt": "2026-12-16T11:46:28Z",
-    "discoveredAt": "2026-12-17"
-  },
-  {
     "id": "2612.26338",
     "arxivId": "2612.26338",
     "version": 1,
