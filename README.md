@@ -10,19 +10,19 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 <!-- ATLAS:START -->
 
-**78 curated entries · 68 papers · 9 projects · 1 perspective**
+**82 curated entries · 71 papers · 10 projects · 1 perspective**
 
-77 source-checked · 1 full-review · 0 AI drafts · 714 discovery candidates
+81 source-checked · 1 full-review · 0 AI drafts · 713 discovery candidates
 
 ## Contents
 
 - [Recent papers](#recent-papers)
   - [Reasoning & Planning · 6](#recent-planning)
   - [Memory & Knowledge · 5](#recent-memory)
-  - [Skills & Code · 5](#recent-code)
+  - [Skills & Code · 6](#recent-code)
   - [VLA & World Models · 1](#recent-policies)
-  - [Self-improvement · 1](#recent-learning)
-  - [Benchmarks & Evaluation · 4](#recent-evaluation)
+  - [Self-improvement · 2](#recent-learning)
+  - [Benchmarks & Evaluation · 5](#recent-evaluation)
   - [Other agent research · 14](#recent-other)
 - [Selected earlier foundations](#selected-earlier)
 - [Projects and systems](#projects)
@@ -102,10 +102,10 @@ Each paper appears once under its primary topic; secondary topics remain visible
 
 ### Skills & Code
 
-- **[HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents](https://arxiv.org/abs/2610.23479v2)**<br>
+- **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v4)**<br>
   2026-10-16 · Skills & Code · Self-improvement · Monitoring & Recovery · Benchmarks & Evaluation<br>
-  An online coding agent operates a robot through a thin command-line harness. Between development episodes, an optimizer turns failures into reusable RGB geometry and manipulation tools; frozen tools reach 46.85% weighted success in RoboDojo's official hidden-seed evaluation.<br>
-  [![arXiv: 2610.23479](https://img.shields.io/badge/arXiv-2610.23479-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.23479v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HexaFuture/HexaShell) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://hexafuture.ai/blog/hexashell/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.23479)
+  HexaShell shares a Python API across robots and reuses successful episodes to train HexaRUA-27B.<br>
+  [![arXiv: 2610.23479](https://img.shields.io/badge/arXiv-2610.23479-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.23479v4) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HexaFuture/HexaShell) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://hexafuture.ai/blog/hexashell/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.23479)
 
 - **[RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424v1)**<br>
   2026-10-08 · Skills & Code · Self-improvement · Monitoring & Recovery · Reasoning & Planning<br>
@@ -121,6 +121,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
   2026-10-06 · Skills & Code · Self-improvement · Monitoring & Recovery · Spatial Understanding<br>
   冻结 Astra，让执行 Agent 行动、元 Agent 根据轨迹修订工具和技能，连诊断工具本身也能迭代。<br>
   [![arXiv: 2610.08995](https://img.shields.io/badge/arXiv-2610.08995-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.08995v1) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.08995)
+
+- **[OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459)**<br>
+  2026-10-01 · Skills & Code · Spatial Understanding<br>
+  A coding agent operates through native ROS 2 rather than a bespoke robot API.<br>
+  [![arXiv: 2610.02459](https://img.shields.io/badge/arXiv-2610.02459-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.02459) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terminalworld/OpenRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://openrua.sh/paper) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.02459)
 
 - **[Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools](https://arxiv.org/abs/2609.39018v1)**<br>
   2026-09-30 · Skills & Code · Reasoning & Planning · Monitoring & Recovery · Self-improvement<br>
@@ -140,6 +145,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
 
 ### Self-improvement
 
+- **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>
+  2026-12-01 · Self-improvement · VLA & World Models<br>
+  Neso learns end-effector control with simulation RL and distills successful trajectories into a smaller agent.<br>
+  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
+
 - **[EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://arxiv.org/abs/2610.08432v1)**<br>
   2026-10-06 · Self-improvement · Monitoring & Recovery · Reasoning & Planning · Skills & Code<br>
   冻结具身模型，把执行轨迹变成改进规划、感知工具和失败恢复逻辑的依据。<br>
@@ -148,6 +158,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
 <a id="recent-evaluation"></a>
 
 ### Benchmarks & Evaluation
+
+- **[JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009)**<br>
+  2026-11-11 · Benchmarks & Evaluation · Spatial Understanding · Skills & Code<br>
+  A controlled study isolates the effects of action interfaces, history, experience reuse and scene geometry.<br>
+  [![arXiv: 2611.16009](https://img.shields.io/badge/arXiv-2611.16009-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.16009) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ZefanW/JustRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://zefanw.github.io/JustRUA/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.16009)
 
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409v1)**<br>
   2026-10-07 · Benchmarks & Evaluation · Spatial Understanding · Monitoring & Recovery<br>
@@ -269,6 +284,11 @@ Selected earlier work relevant to current embodied-agent research. Original publ
 ## Projects and systems
 
 Project previews; collection dates are labeled when publication dates are unverified.
+
+- **[FastRUA · ORA: Open Robot-Use Agents](https://openreview.net/forum?id=Z3d0gg7uU0)**<br>
+  added 2026-12-19 · Project preview<br>
+  FastRUA’s ORA lets open-weight models control robots through tools or Python programs.<br>
+  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
 
 - **[Q0-Preview](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Q0_Preview)**<br>
   2026-10-30 · Project preview<br>

@@ -16853,9 +16853,9 @@
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
-      "status": "not-configured",
+      "status": "editorial-preserved",
       "version": 1,
-      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+      "message": "人工内容保留。"
     }
   },
   "2611.16872": {
@@ -28102,6 +28102,84 @@
       "status": "not-configured",
       "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2610.02459": {
+    "arxivId": "2610.02459",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2610.02459",
+      "sourceUrl": "https://arxiv.org/pdf/2610.02459v1",
+      "version": 1,
+      "pageCount": 57,
+      "textPages": 57,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2610.02459-v1.text.json",
+      "extractedAt": "2026-12-19T05:44:43Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: OpenRUA: a minimalist workspace-as-harness for robot-use agents. Given a task such as placing the block in the bowl, OpenRUA enables any off-the-shelf coding agent to operate a real or simulated robot through its native ROS 2 interface, bypassing bespoke abstraction layers. The workspace serves as the harness by only providing ROS 2 documentation and basic tools, making robot perception accessible through file I/O and manipulation through coding, without orchestrating any agentic workflow. Within this workspace, the agent exhibits emergent perception and control capabilities as it works to complete the task. It writes and executes ros2cli commands or rclpy programs that send control requests to the robot’s controllers, here grasping and lifting the wooden block. The agent saves new RGB-D observations as workspace files and uses images, computed measurements, and terminal feedback to autonomously verify progress and refine its actions until the block is placed in the bowl.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2610.02459-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.02459v1",
+      "page": 2,
+      "version": 1,
+      "width": 786,
+      "height": 370,
+      "crop": [
+        109.92,
+        74.21,
+        502.09,
+        258.66
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
+  },
+  "2612.02557": {
+    "arxivId": "2612.02557",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.02557",
+      "sourceUrl": "https://arxiv.org/pdf/2612.02557v1",
+      "version": 1,
+      "pageCount": 37,
+      "textPages": 37,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.02557-v1.text.json",
+      "extractedAt": "2026-12-19T05:44:46Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of Neso training and capabilities. Neso-RL unlocks LLMs’ robot- use capabilities through simulated interaction, enabling Neso-4B/27B to generalize across environments and transfer to real-world robots.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.02557-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.02557v1",
+      "page": 1,
+      "version": 1,
+      "width": 819,
+      "height": 458,
+      "crop": [
+        102.0,
+        448.19,
+        511.0,
+        676.94
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
     }
   }
 }

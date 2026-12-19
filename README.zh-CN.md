@@ -10,19 +10,19 @@
 
 <!-- ATLAS:START -->
 
-**精选 78 条 · 论文 68 篇 · 项目 9 个 · 观点 1 篇**
+**精选 82 条 · 论文 71 篇 · 项目 10 个 · 观点 1 篇**
 
-来源核对 77 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 714 篇
+来源核对 81 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 713 篇
 
 ## 目录
 
 - [近期论文](#recent-papers)
   - [推理与规划 · 6](#recent-planning)
   - [记忆与知识 · 5](#recent-memory)
-  - [技能与代码 · 5](#recent-code)
+  - [技能与代码 · 6](#recent-code)
   - [VLA / WAM · 1](#recent-policies)
-  - [自我改进 · 1](#recent-learning)
-  - [基准与评测 · 4](#recent-evaluation)
+  - [自我改进 · 2](#recent-learning)
+  - [基准与评测 · 5](#recent-evaluation)
   - [其他 Agent 研究 · 14](#recent-other)
 - [重点补充 · 早期首发](#selected-earlier)
 - [项目与系统](#projects)
@@ -102,10 +102,10 @@
 
 ### 技能与代码
 
-- **[HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents](https://arxiv.org/abs/2610.23479v2)**<br>
+- **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v4)**<br>
   2026-10-16 · 技能与代码 · 自我改进 · 监控与恢复 · 基准与评测<br>
-  在线 Coding Agent 通过薄命令行接口操作机器人，开发时由另一个 Agent 把失败修成可复用工具；用 RGB 几何测量支撑动作，在 RoboDojo 官方隐藏种子评测中取得 46.85% 加权成功率。<br>
-  [![arXiv: 2610.23479](https://img.shields.io/badge/arXiv-2610.23479-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.23479v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HexaFuture/HexaShell) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://hexafuture.ai/blog/hexashell/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.23479)
+  HexaShell 让智能体每轮写一段 Python，通过统一接口操作不同机器人。v4 进一步汇集成功轨迹，训练 HexaRUA-27B。<br>
+  [![arXiv: 2610.23479](https://img.shields.io/badge/arXiv-2610.23479-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.23479v4) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HexaFuture/HexaShell) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://hexafuture.ai/blog/hexashell/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.23479)
 
 - **[RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424v1)**<br>
   2026-10-08 · 技能与代码 · 自我改进 · 监控与恢复 · 推理与规划<br>
@@ -121,6 +121,11 @@
   2026-10-06 · 技能与代码 · 自我改进 · 监控与恢复 · 空间理解<br>
   冻结 Astra，让执行 Agent 行动、元 Agent 根据轨迹修订工具和技能，连诊断工具本身也能迭代。<br>
   [![arXiv: 2610.08995](https://img.shields.io/badge/arXiv-2610.08995-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.08995v1) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.08995)
+
+- **[OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459)**<br>
+  2026-10-01 · 技能与代码 · 空间理解<br>
+  只给编码智能体终端、ROS 2 文档和基础工具，让它自己编写感知与控制程序。<br>
+  [![arXiv: 2610.02459](https://img.shields.io/badge/arXiv-2610.02459-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.02459) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terminalworld/OpenRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://openrua.sh/paper) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.02459)
 
 - **[Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools](https://arxiv.org/abs/2609.39018v1)**<br>
   2026-09-30 · 技能与代码 · 推理与规划 · 监控与恢复 · 自我改进<br>
@@ -140,6 +145,11 @@
 
 ### 自我改进
 
+- **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>
+  2026-12-01 · 自我改进 · VLA / WAM<br>
+  27B 模型在仿真中直接学习末端控制，再把成功轨迹蒸馏给 4B 模型。<br>
+  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
+
 - **[EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://arxiv.org/abs/2610.08432v1)**<br>
   2026-10-06 · 自我改进 · 监控与恢复 · 推理与规划 · 技能与代码<br>
   冻结具身模型，把执行轨迹变成改进规划、感知工具和失败恢复逻辑的依据。<br>
@@ -148,6 +158,11 @@
 <a id="recent-evaluation"></a>
 
 ### 基准与评测
+
+- **[JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009)**<br>
+  2026-11-11 · 基准与评测 · 空间理解 · 技能与代码<br>
+  在同一套系统里逐项测试：历史、动作接口、经验复用和场景几何，究竟谁带来收益？<br>
+  [![arXiv: 2611.16009](https://img.shields.io/badge/arXiv-2611.16009-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.16009) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ZefanW/JustRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://zefanw.github.io/JustRUA/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2611.16009)
 
 - **[RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409v1)**<br>
   2026-10-07 · 基准与评测 · 空间理解 · 监控与恢复<br>
@@ -269,6 +284,11 @@
 ## 项目与系统
 
 官方项目预览；首发日期未核实时，明确标注收录日期。
+
+- **[FastRUA · ORA: Open Robot-Use Agents](https://openreview.net/forum?id=Z3d0gg7uU0)**<br>
+  收录于 2026-12-19 · 项目预览<br>
+  ORA 让开放权重语言模型看相机图像，用工具或 Python 程序完成多步操作。<br>
+  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
 
 - **[Q0-Preview](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Q0_Preview)**<br>
   2026-10-30 · 项目预览<br>
