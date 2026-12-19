@@ -25181,27 +25181,27 @@
   },
   "2612.19032": {
     "arxivId": "2612.19032",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.19032",
-      "sourceUrl": "https://arxiv.org/pdf/2612.19032v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.19032v2",
+      "version": 2,
       "pageCount": 28,
       "textPages": 28,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.19032-v1.text.json",
-      "extractedAt": "2026-12-14T05:48:02Z"
+      "textPath": ".cache/papers/2612.19032-v2.text.json",
+      "extractedAt": "2026-12-19T05:06:54Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 3. Architecture of VTA. VTA separates semantic planning from high-frequency execution through action-grounded plan memory. An agentic planner defines a complete semantic subtask, which the video expert imagines as a coherent visual event using the ego view. The IDM compiles this rich visual intention into compact, reusable KV memory, while also decoding actions for motion supervision and synthetic demonstration labeling. The VLA conditions on this memory and live three-view observations to execute the intended behavior through repeated feedback decisions. To learn an execution-relevant interface, Stage I adapts the video expert to the target embodiment using clips segmented at semantic boundaries, while Stage II freezes it and jointly optimizes the IDM and VLA, allowing action-loss gradients to shape the compiled memory. At inference, the dense video cache is released after compilation, preserving event-level intent without burdening the feedback loop. The same visual thought can also provide dense rewards for VLA refinement through PPO.",
       "figureLabel": "Figure 3",
       "selection": "automatic",
-      "path": "assets/papers/2612.19032-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.19032v1",
+      "path": "assets/papers/2612.19032-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.19032v2",
       "page": 5,
-      "version": 1,
+      "version": 2,
       "width": 1039,
       "height": 538,
       "crop": [
@@ -25214,7 +25214,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -27627,6 +27627,435 @@
         49.06,
         564.21,
         275.41
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.25287": {
+    "arxivId": "2612.25287",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.25287",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25287v1",
+      "version": 1,
+      "pageCount": 61,
+      "textPages": 61,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.25287-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:20Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of RUABench. RUABench evaluates dynamic robotic manipulation across 73 configurations spanning three scenarios (top left) and five core capabilities (top right). Its real-time infrastructure advances physics continuously during inference (middle left) under four progressive timing modes from Offline to Online-Real-Time (middle right). Across four single- and dual-arm gripper and dexterous embodiments alongside open-source datasets, code, and harness (bottom right), the leaderboard (bottom left) benchmarks robot-use agents and end-to-end policies under unified real-time constraints.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.25287-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25287v1",
+      "page": 1,
+      "version": 1,
+      "width": 1105,
+      "height": 1101,
+      "crop": [
+        21.78,
+        189.87,
+        573.54,
+        739.5
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
+  },
+  "2612.25782": {
+    "arxivId": "2612.25782",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.25782",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25782v1",
+      "version": 1,
+      "pageCount": 19,
+      "textPages": 19,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.25782-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:23Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: 2026 six-paradigm SOTA landscape on FetchBench++ (v2.1.0, 52 fixed tasks, MuJoCo 35 N, 0/52 settling drops). Comparing Original Protocol (z ∧x ∧e, slate) against exact-mesh StrictCF (teal) exposes 13.5–23.1 pp of hidden collisions across open-loop Partial-PC leaders, 28.8 pp on streaming Freefall E2, and 9.6 pp on DeepSeek-V4.1-Flash (max E2), alongside the jump from raw GUI clicking (E1) to depth-assisted VAMP console control (E2). ∗Cloud CUA in unsigned local studies under a 300 s cap; ∗∗uncapped wall budget (912.2 s median, Table 10).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.25782-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25782v1",
+      "page": 6,
+      "version": 1,
+      "width": 990,
+      "height": 699,
+      "crop": [
+        58.8,
+        58.8,
+        553.23,
+        407.93
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.26639": {
+    "arxivId": "2612.26639",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.26639",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26639v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.26639-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:26Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Explicit intelligence: we represent every task as one nested statechart of pre-compiled, parametric code-as-policies built from a shared atomic skill library, iterate it in a physics-aligned digital twin, and deploy it on the real robot as is. (a, c) Two scenarios, each shown half in the real world and half in its twin. (b) Continuous shelf pick-and-place on the real robot: 15 s per pick-and-place, with only a pause of under 1 s in between to look and plan (dark). (d) Emptying a dishwasher and setting a table in the twin: stages, subtasks, and the recovery branches entered, with one subtask expanded level by level down to the atomic skills of (b).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.26639-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26639v1",
+      "page": 1,
+      "version": 1,
+      "width": 1064,
+      "height": 352,
+      "crop": [
+        42.96,
+        266.38,
+        574.26,
+        441.95
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.27404": {
+    "arxivId": "2612.27404",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.27404",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27404v1",
+      "version": 1,
+      "pageCount": 34,
+      "textPages": 34,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.27404-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:30Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. COOK-E comprises five long-horizon collaborative kitchen tasks (a), featuring dynamic robot subtask allocation (b) with an adaptive human partner (c). Four evaluation modes assess collaboration across inference latency and communication availability (d). Embodied policies do not yet outperform humans working alone on average (e), exhibiting consistent failure patterns in simulation and real-world evaluations (f).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.27404-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.27404v1",
+      "page": 1,
+      "version": 1,
+      "width": 966,
+      "height": 598,
+      "crop": [
+        64.47,
+        138.18,
+        546.75,
+        436.95
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.26252": {
+    "arxivId": "2612.26252",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.26252",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26252v2",
+      "version": 2,
+      "pageCount": 23,
+      "textPages": 23,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.26252-v2.text.json",
+      "extractedAt": "2026-12-19T05:06:32Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Closed-loop evaluation architecture and three evaluation tracks. (a) The agent interacts with the simulator through low-level 6-DoF control, active observation, and autonomous stop actions; an offline verifier scores the final physical state. (b) Three evaluation tracks (RGB, RGB-D, and Oracle) share the same tasks, seeds, low-level control interface, and offline verifier while varying the available perception and state information.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.26252-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26252v2",
+      "page": 5,
+      "version": 2,
+      "width": 1006,
+      "height": 373,
+      "crop": [
+        54.64,
+        60.58,
+        557.46,
+        246.81
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.25705": {
+    "arxivId": "2612.25705",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.25705",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25705v1",
+      "version": 1,
+      "pageCount": 16,
+      "textPages": 16,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.25705-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:35Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Coop3rSLAM System Architecture. From Local Map- ping, Orchestration exchanges periodic beacons with peer agents for discovery and coordinates outgoing Shadow Maps and selectively shared Shadow Frames. Incoming shadow frames undergo Shadow Frame Relocalization in the local frame and are stored in the Shadow Cache. Shadow Map Align- ment uses cached shadow frames as constraints to align peer shadow maps into a unified reference frame, feeding the resulting Aligned Shadow Maps back to inform future Map- aware Selective Sharing within Orchestration.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.25705-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25705v1",
+      "page": 3,
+      "version": 1,
+      "width": 505,
+      "height": 311,
+      "crop": [
+        47.8,
+        77.68,
+        300.0,
+        232.75
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.23760": {
+    "arxivId": "2612.23760",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.23760",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23760v1",
+      "version": 1,
+      "pageCount": 26,
+      "textPages": 26,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.23760-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:38Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview. Invers3R processes a stream of unposed im- ages and incrementally reconstructs a scene-level PBR pointcloud containing geometry and reflectance attributes. As new observa- tions arrive, Invers3R updates the scene representation and extends the PBR point cloud to newly observed areas.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.23760-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23760v1",
+      "page": 1,
+      "version": 1,
+      "width": 498,
+      "height": 309,
+      "crop": [
+        311.25,
+        207.77,
+        559.5,
+        361.52
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.25613": {
+    "arxivId": "2612.25613",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.25613",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25613v1",
+      "version": 1,
+      "pageCount": 8,
+      "textPages": 8,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.25613-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:41Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1: Solution sets for a robot navigating an outdoor environment while minimizing trajectory length and proximity to obstacles. The left column shows the Pareto-optimal trajectories, and the right column shows the corresponding Pareto front. The seven trajectories selected by our approach in (b) capture the main trade-offs present in the full reference set of 135 trajectories shown in (a).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.25613-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.25613v1",
+      "page": 1,
+      "version": 1,
+      "width": 480,
+      "height": 390,
+      "crop": [
+        315.78,
+        173.63,
+        555.43,
+        368.15
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.24804": {
+    "arxivId": "2612.24804",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.24804",
+      "sourceUrl": "https://arxiv.org/pdf/2612.24804v1",
+      "version": 1,
+      "pageCount": 27,
+      "textPages": 27,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.24804-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:45Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Overview of cross-embodiment policy learning. A policy interacts with the physical world through system dynamics and observation mappings (center), both of which vary across embodiments. These differences create dynamics (right) and observation (left) gaps that complicate learning and knowledge transfer. INSIDE extracts observation and dynamics contexts from measured interactions to condition the cross-embodiment policy.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.24804-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.24804v1",
+      "page": 1,
+      "version": 1,
+      "width": 950,
+      "height": 417,
+      "crop": [
+        68.67,
+        220.29,
+        543.31,
+        428.47
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.24762": {
+    "arxivId": "2612.24762",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.24762",
+      "sourceUrl": "https://arxiv.org/pdf/2612.24762v1",
+      "version": 1,
+      "pageCount": 42,
+      "textPages": 42,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.24762-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:48Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1 Overview of surgical action triplet anticipation (STA). Top, the timeline of the inputs and the output: the action triplet sets of the M history segments, which end before the first input frame, the N input frames from t −N to t −1, and the next segment, which starts at t. Bottom, an example of STA. Given the N input frames, the action triplet sets of the M history segments and, for LC, the surgical phase at t −1, a VLM predicts the complete set of one or more concurrent ⟨instrument, verb, target⟩action triplets of the next segment. By default, N = 8 and M = 4. VLM icon made by pojok d from www.flaticon.com.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.24762-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.24762v1",
+      "page": 4,
+      "version": 1,
+      "width": 766,
+      "height": 295,
+      "crop": [
+        118.6,
+        330.47,
+        501.17,
+        477.36
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.23105": {
+    "arxivId": "2612.23105",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.23105",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23105v1",
+      "version": 1,
+      "pageCount": 45,
+      "textPages": 45,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.23105-v1.text.json",
+      "extractedAt": "2026-12-19T05:06:51Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 What should a planner tell an action model? In an agentic robotic system, a VLM planner observes the scene and calls a VLA as the actor, which outputs the action at. Beyond the task instruction, the planner can pass down four levels of context: perception, knowledge, memory and prediction. We study which of them improves execution.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.23105-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23105v1",
+      "page": 1,
+      "version": 1,
+      "width": 961,
+      "height": 363,
+      "crop": [
+        66.0,
+        470.94,
+        546.0,
+        651.68
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",

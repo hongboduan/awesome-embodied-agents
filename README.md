@@ -10,9 +10,9 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 <!-- ATLAS:START -->
 
-**74 curated entries · 64 papers · 9 projects · 1 perspective**
+**78 curated entries · 68 papers · 9 projects · 1 perspective**
 
-73 source-checked · 1 full-review · 0 AI drafts · 714 discovery candidates
+77 source-checked · 1 full-review · 0 AI drafts · 714 discovery candidates
 
 ## Contents
 
@@ -23,7 +23,7 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
   - [VLA & World Models · 1](#recent-policies)
   - [Self-improvement · 1](#recent-learning)
   - [Benchmarks & Evaluation · 4](#recent-evaluation)
-  - [Other agent research · 10](#recent-other)
+  - [Other agent research · 14](#recent-other)
 - [Selected earlier foundations](#selected-earlier)
 - [Projects and systems](#projects)
 - [Perspectives and essays](#perspectives)
@@ -173,6 +173,21 @@ Each paper appears once under its primary topic; secondary topics remain visible
 
 ### Other agent research
 
+- **[openSkydive: Open-source Real-time Computer-use Agent](https://github.com/ThinkFlowLab/openSkydive)**<br>
+  2026-12-18<br>
+  An open-source real-time desktop agent for screen and mouse-keyboard control.<br>
+  [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ThinkFlowLab/openSkydive) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/ThinkFlowLab/openSkydive) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=openskydive)
+
+- **[OpenSky: Open Computer-use Agent](https://github.com/saadkamal/opensky)**<br>
+  2026-12-18<br>
+  开放 Computer-Use Agent 项目，面向桌面屏幕理解和鼠标键盘操作。<br>
+  [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/saadkamal/opensky) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/saadkamal/opensky) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=opensky)
+
+- **[Freefall: Open Computer-use Agent](https://github.com/walidboulanouar/freefall)**<br>
+  2026-12-18<br>
+  开放 Computer-Use Agent 项目，侧重桌面自动化与实时交互。<br>
+  [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/walidboulanouar/freefall) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://github.com/walidboulanouar/freefall) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=freefall)
+
 - **[AnyDive](https://github.com/jd-opensource/AnyDive)**<br>
   2026-12-17<br>
   Joy Future Academy 的统一 Anything-Use Agent 框架，用语音或文本实时控制电脑与模拟机器人，并支持中途打断、纠正和继续。<br>
@@ -182,6 +197,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
   2026-12-16<br>
   XR-Harness 通过 Robot Agent Protocol 将 embodiment 变成运行时可发现的上下文，并用异步 runtime 连接推理、连续控制、验证和人工干预。<br>
   [![arXiv: 2612.26417](https://img.shields.io/badge/arXiv-2612.26417-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.26417) [![Source code](https://img.shields.io/badge/Code-181717?style=flat-square)](https://arxiv.org/abs/2612.26417) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://arxiv.org/abs/2612.26417) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.26417)
+
+- **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)**<br>
+  2026-12-15<br>
+  A real-time dynamic manipulation benchmark that binds wall-clock inference latency to continuously advancing physics.<br>
+  [![arXiv: 2612.25287](https://img.shields.io/badge/arXiv-2612.25287-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25287) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RLinf/RUABench) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://ruabench.github.io/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.25287)
 
 - **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
   2026-12-10<br>
