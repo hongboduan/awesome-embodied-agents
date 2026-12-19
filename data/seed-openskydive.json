@@ -1,0 +1,60 @@
+[
+  {
+    "id": "openskydive",
+    "title": "openSkydive: Open-source Real-time Computer-use Agent",
+    "shortTitle": "openSkydive",
+    "date": "2026-12-18",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "authors": "ThinkFlow Lab",
+    "categories": [
+      "computer-use",
+      "real-time",
+      "open-source-agent"
+    ],
+    "tasks": [
+      "desktop-control"
+    ],
+    "environment": [
+      "desktop"
+    ],
+    "summaryZh": "开源桌面实时 Agent，通过屏幕和鼠标键盘控制电脑，支持本地模型、多平台和 MCP。",
+    "summaryEn": "An open-source real-time desktop agent for screen and mouse-keyboard control.",
+    "problem": "桌面 Agent 需要低延迟执行、跨平台和用户可控的风险边界。",
+    "method": "将任务规划与实时点击/键入执行分离，支持 macOS、Windows、Linux 及多种模型后端。",
+    "findings": [
+      "Apache-2.0 开源",
+      "支持 OpenRouter、Anthropic、OpenAI、Google、Ollama 和 LM Studio"
+    ],
+    "limitations": [
+      "这是 Computer-Use 项目，不应直接当作机器人 benchmark。"
+    ],
+    "role": {
+      "model": "可替换 VLM/LLM",
+      "harness": "桌面执行器与 MCP",
+      "evidence": "屏幕、辅助功能树与动作反馈"
+    },
+    "links": {
+      "paper": null,
+      "project": "https://github.com/ThinkFlowLab/openSkydive",
+      "code": "https://github.com/ThinkFlowLab/openSkydive"
+    },
+    "evidence": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ThinkFlowLab/openSkydive"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "openSkydive",
+      "CUA",
+      "MCP"
+    ]
+  }
+]
