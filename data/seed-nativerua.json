@@ -1,0 +1,97 @@
+[
+  {
+    "id": "2612.28879",
+    "arxivId": "2612.28879",
+    "version": 1,
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "shortTitle": "Native-RUA",
+    "authors": "Zidong Wang et al.",
+    "date": "2026-12-17",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "review": "source-checked",
+    "deepRead": false,
+    "codeStatus": "code",
+    "categories": [
+      "code",
+      "spatial",
+      "recovery",
+      "memory",
+      "learning"
+    ],
+    "tasks": [
+      "manipulation",
+      "long-horizon"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "tags": [
+      "NativeRUA",
+      "Native-RUA-9B",
+      "Robot-Use Agent",
+      "Qwen3.5-9B",
+      "Step-GRPO",
+      "RoboDojo",
+      "RoboTwin 2.0",
+      "LIBERO"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28879",
+      "project": "https://wzdthu.github.io/NativeRUA/",
+      "code": "https://github.com/WZDTHU/NativeRUA",
+      "model": "https://huggingface.co/collections/Good-Fellow/nativerua",
+      "dataset": "https://huggingface.co/datasets/Good-Fellow/NativeRUA-Dataset"
+    },
+    "summaryZh": "模型从 RGB 图像中指出目标，标定几何算出三维位置，再由模型写 Python 完成一段操作。抓空或滑移时，程序提前停下，把新图像和执行结果交回模型。",
+    "summaryEn": "Native-RUA writes Python subgoals relative to 3D anchors derived from calibrated RGB views. Execution returns new observations when a subgoal ends or motion goes wrong.",
+    "problem": "抓取使物体移动后，下一步代码还能沿用上一次测得的位置吗？",
+    "method": "Qwen3.5-9B 在图像上定位目标点，系统通过多视角三角测量或支撑平面投影恢复三维锚点，并做重投影检查。程序相对锚点定义接近、抓取和放置动作。记忆按场景状态记录版本，场景改变后标记需要重新观测的旧信息。训练结合持续预训练、监督微调、在线强化学习与巩固微调。",
+    "findings": [
+      "RoboDojo 42 项任务、6,300 回合：五维成功率 51.3%，得分 59.8；排除 Open 后为 52.9% 和 61.7。",
+      "RoboTwin 2.0 只用 Clean 场景训练，Clean 成功率 70.8%，随机化场景 55.6%。",
+      "LIBERO、LIBERO-PRO、LIBERO-Plus 分别为 95.8%、74.2%、83.3%，三者均值 84.4%。"
+    ],
+    "limitations": [
+      "不用深度图仍需相机标定。真机双臂展示不能替代统计评测。",
+      "官方分别提供 RoboDojo、RoboTwin、Libero 权重，不能把三组结果当成同一冻结模型的跨基准零样本表现。"
+    ],
+    "role": {
+      "model": "Qwen3.5-9B · 冻结视觉编码器",
+      "output": "相对三维锚点的 Python 子目标程序",
+      "memory": "带状态版本的回合记录与持久变量",
+      "recovery": "接触受阻、滑移或抓空时中断并返回新观测与结构化回执",
+      "adaptation": "持续预训练 → SFT → 在线 RL 与巩固 SFT"
+    },
+    "evidence": [
+      {
+        "label": "arXiv v1",
+        "claim": "训练方法与评测范围",
+        "source": "https://arxiv.org/abs/2612.28879"
+      },
+      {
+        "label": "项目主页",
+        "claim": "操作演示",
+        "source": "https://wzdthu.github.io/NativeRUA/"
+      },
+      {
+        "label": "GitHub · 评测表",
+        "claim": "五维与去除 Open 的统计口径",
+        "source": "https://github.com/WZDTHU/NativeRUA"
+      },
+      {
+        "label": "Hugging Face · 模型",
+        "claim": "共享 CPT 与三套下游权重",
+        "source": "https://huggingface.co/collections/Good-Fellow/nativerua"
+      },
+      {
+        "label": "Hugging Face · 数据集",
+        "claim": "训练轨迹与数据划分",
+        "source": "https://huggingface.co/datasets/Good-Fellow/NativeRUA-Dataset"
+      }
+    ]
+  }
+]

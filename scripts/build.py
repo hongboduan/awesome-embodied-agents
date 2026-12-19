@@ -323,6 +323,9 @@ def update_readme(path, papers, english=False, focus_since="2026-09-01"):
                                 alt="GitHub source code" if github else "Source code"))
         if safe_url(links.get("project")):
             badges.append(badge("Project", links["project"], "2563EB", alt="Project website"))
+        for key, label in (("model", "Models"), ("dataset", "Dataset")):
+            if safe_url(links.get(key)):
+                badges.append(badge(label, links[key], "B45309", alt=label))
         if safe_url(links.get("article")):
             badges.append(badge("Article", links["article"], "7C3AED", alt="Read the original article"))
         if home:

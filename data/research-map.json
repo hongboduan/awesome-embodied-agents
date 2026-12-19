@@ -7,7 +7,7 @@
       "title": "代码策略：谁决定下一步？",
       "kicker": "决策边界 · 可执行工具 · 显式状态",
       "question": "把动作写成代码之后，哪些决策仍需要模型在线完成？",
-      "summary": "从 URAI 的完整动作工具、RobotUse 的视觉动作接口，到 COAP 的固定程序，关键差异是模型何时接管。HexaShell 把在线 acting agent 与开发时工具修复分开：工具冻结后，模型仍参与每回合决策。RoboRSI 与 PhysEvo 则扩展可修订的技能和接口。这里按设计问题组织，不表示论文之间存在继承关系。",
+      "summary": "从 URAI 的完整动作工具、RobotUse 的视觉动作接口，到 COAP 的固定程序，关键差异是模型何时接管。HexaShell 把在线 acting agent 与开发时工具修复分开：工具冻结后，模型仍参与每回合决策。RoboRSI 与 PhysEvo 则扩展可修订的技能和接口。这里按设计问题组织，不表示论文之间存在继承关系。Native-RUA 让模型生成一段子目标程序，由执行器在异常时提前交回控制。",
       "readingQuestion": "逐项记录：模型调用发生在哪里？一条工具调用包含多长动作？失败由谁发现和处理？开发成本是否计入？MoCaP 为新发现候选，尚待全文精读。",
       "paperIds": [
         "2609.39018",
@@ -26,7 +26,8 @@
         "pear",
         "2610.02459",
         "2611.16009",
-        "fastrua-ora"
+        "fastrua-ora",
+        "2612.28879"
       ],
       "backgroundIds": [
         "2209.07753",
@@ -69,7 +70,7 @@
       "title": "记忆与恢复：记住以后，还能改对吗？",
       "kicker": "历史证据 · 状态失效 · 局部恢复",
       "question": "旧观察什么时候仍然可信，什么时候必须撤回，并改变下一步动作？",
-      "summary": "RoboICL 保存动作前后的证据，RV-ICL 按需查阅示范；REMM 处理物理变化后的依赖失效；BT-Agent 用局部检查及时中断执行。RobotUse 与 NavGPT-3 展示经验手册、路线状态与执行反馈的不同组织方式。",
+      "summary": "RoboICL 保存动作前后的证据，RV-ICL 按需查阅示范；REMM 处理物理变化后的依赖失效；BT-Agent 用局部检查及时中断执行。RobotUse 与 NavGPT-3 展示经验手册、路线状态与执行反馈的不同组织方式。Native-RUA 用状态版本区分可复用的锚点和需要重新测量的位置。",
       "readingQuestion": "区分历史记录、当前世界状态和跨回合经验：记忆是否会过期？谁验证完成条件？恢复发生在每个控制 tick、技能边界，还是下一次模型调用？",
       "paperIds": [
         "2609.34261",
@@ -78,7 +79,8 @@
         "2610.10787",
         "2610.12710",
         "2610.13862",
-        "2611.16487"
+        "2611.16487",
+        "2612.28879"
       ],
       "backgroundIds": [
         "2411.17735",
@@ -137,7 +139,7 @@
       "title": "Robot-Use Agent：工具和模型各学什么？",
       "kicker": "原生接口 · 几何工具 · 代码执行 · 强化学习",
       "question": "从 ROS 2 到末端控制，能力来自工具设计还是模型训练？",
-      "summary": "OpenRUA 直接使用原生接口，JustRUA 逐项检验几何与历史的价值。FastRUA 的 ORA 把动作组合成代码，HexaShell 进一步把执行轨迹用于训练。Neso 和 PEAR 则让模型学习直接输出末端指令。",
+      "summary": "OpenRUA 直接使用原生接口，JustRUA 逐项检验几何与历史的价值。FastRUA 的 ORA 把动作组合成代码，HexaShell 进一步把执行轨迹用于训练。Neso 和 PEAR 则让模型学习直接输出末端指令。Native-RUA 则训练模型写出相对三维锚点的 Python 子目标。",
       "readingQuestion": "固定模型后增加哪些工具？固定接口后更新哪些参数？比较时分清单项成功率、整套评测和进度分。",
       "paperIds": [
         "2610.02459",
@@ -145,7 +147,8 @@
         "fastrua-ora",
         "2610.23479",
         "2612.02557",
-        "2611.18562"
+        "2611.18562",
+        "2612.28879"
       ],
       "backgroundIds": [],
       "frontierIds": []
@@ -1168,6 +1171,82 @@
         {
           "label": "RURL / PEAR",
           "url": "https://arxiv.org/abs/2611.18562"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "native-rua-neso",
+      "source": "2612.28879",
+      "target": "2612.02557",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：控制指令还是子目标代码",
+      "explanation": "Neso 直接输出末端指令，Native-RUA 生成能串联多次运动的代码。比较一次模型调用覆盖的动作范围。",
+      "sources": [
+        {
+          "label": "Native-RUA",
+          "url": "https://github.com/WZDTHU/NativeRUA"
+        },
+        {
+          "label": "Neso",
+          "url": "https://arxiv.org/abs/2612.02557"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "native-rua-pear",
+      "source": "2612.28879",
+      "target": "2611.18562",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：奖励之前有哪些训练信号？",
+      "explanation": "PEAR 的 RURL 不需要示范；Native-RUA 先用轨迹做持续预训练和监督微调，再结合在线强化学习。",
+      "sources": [
+        {
+          "label": "Native-RUA",
+          "url": "https://github.com/WZDTHU/NativeRUA"
+        },
+        {
+          "label": "PEAR",
+          "url": "https://arxiv.org/abs/2611.18562"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "native-rua-hexashell",
+      "source": "2612.28879",
+      "target": "2610.23479",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：三维位置由谁测量？",
+      "explanation": "HexaShell 用工具把像素与分割轮廓转换成三维位置，Native-RUA 让模型指出像素，再由几何模块计算锚点。",
+      "sources": [
+        {
+          "label": "Native-RUA",
+          "url": "https://github.com/WZDTHU/NativeRUA"
+        },
+        {
+          "label": "HexaShell",
+          "url": "https://arxiv.org/abs/2610.23479"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "native-rua-robodojo",
+      "source": "2612.28879",
+      "target": "resource-robodojo",
+      "type": "evaluated_on",
+      "editorial": false,
+      "label": "RoboDojo · 42 项任务",
+      "explanation": "RoboDojo 42 项任务、6,300 回合：五维成功率 51.3%，得分 59.8；排除 Open 后为 52.9% 和 61.7。",
+      "sources": [
+        {
+          "label": "官方仓库 · RoboDojo 结果表",
+          "url": "https://github.com/WZDTHU/NativeRUA"
         }
       ],
       "checkedAt": "2026-12-19"
