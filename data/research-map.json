@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-23",
+  "updatedAt": "2026-12-19",
   "routes": [
     {
       "id": "code-policy",
@@ -23,7 +23,10 @@
         "go3-nano-preview",
         "worldscape-r2si",
         "embodiedevo",
-        "pear"
+        "pear",
+        "2610.02459",
+        "2611.16009",
+        "fastrua-ora"
       ],
       "backgroundIds": [
         "2209.07753",
@@ -123,7 +126,26 @@
         "2609.39507",
         "2610.00854",
         "2610.10409",
-        "robocurve-rci"
+        "robocurve-rci",
+        "2611.16009"
+      ],
+      "backgroundIds": [],
+      "frontierIds": []
+    },
+    {
+      "id": "robot-use-agents",
+      "title": "Robot-Use Agent：工具和模型各学什么？",
+      "kicker": "原生接口 · 几何工具 · 代码执行 · 强化学习",
+      "question": "从 ROS 2 到末端控制，能力来自工具设计还是模型训练？",
+      "summary": "OpenRUA 直接使用原生接口，JustRUA 逐项检验几何与历史的价值。FastRUA 的 ORA 把动作组合成代码，HexaShell 进一步把执行轨迹用于训练。Neso 和 PEAR 则让模型学习直接输出末端指令。",
+      "readingQuestion": "固定模型后增加哪些工具？固定接口后更新哪些参数？比较时分清单项成功率、整套评测和进度分。",
+      "paperIds": [
+        "2610.02459",
+        "2611.16009",
+        "fastrua-ora",
+        "2610.23479",
+        "2612.02557",
+        "2611.18562"
       ],
       "backgroundIds": [],
       "frontierIds": []
@@ -664,7 +686,7 @@
       "target": "resource-robodojo",
       "type": "evaluated_on",
       "editorial": false,
-      "label": "官方隐藏种子评测",
+      "label": "历史评测 · HexaShell-Preview（v2）",
       "explanation": "RoboDojo 官方在隐藏种子上评测 42 项任务，每项 50 回合；总成功率 46.85%、进度分 53.18，按五类任务等权汇总。2026-10-20 News 名称为 HexaShell-Preview，属于仿真 Agent 榜；论文 v2 写作 46.9% / 53.2。",
       "sources": [
         {
@@ -1069,6 +1091,86 @@
         }
       ],
       "checkedAt": "2026-11-15"
+    },
+    {
+      "id": "compare-2610-02459-fastrua-ora",
+      "source": "2610.02459",
+      "target": "fastrua-ora",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：原生接口与共享工具",
+      "explanation": "OpenRUA 面向 ROS 2 编程，ORA 提供可组合工具。两者都使用代码，但抽象层不同。",
+      "sources": [
+        {
+          "label": "OpenRUA",
+          "url": "https://arxiv.org/abs/2610.02459"
+        },
+        {
+          "label": "FastRUA / ORA",
+          "url": "https://fastrua.ai/blog/2026-11-code-mode/"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "compare-2611-16009-2610-23479",
+      "source": "2611.16009",
+      "target": "2610.23479",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：几何信息如何进入动作",
+      "explanation": "JustRUA 对照几何输入的贡献；HexaShell 把三维测量封装在接口中。",
+      "sources": [
+        {
+          "label": "JustRUA",
+          "url": "https://arxiv.org/abs/2611.16009"
+        },
+        {
+          "label": "HexaShell",
+          "url": "https://arxiv.org/abs/2610.23479v4"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "compare-fastrua-ora-2610-23479",
+      "source": "fastrua-ora",
+      "target": "2610.23479",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：代码如何复用",
+      "explanation": "ORA 关注单轮组合动作，HexaShell v4 还用跨基准成功轨迹训练模型。",
+      "sources": [
+        {
+          "label": "FastRUA / ORA",
+          "url": "https://fastrua.ai/blog/2026-11-code-mode/"
+        },
+        {
+          "label": "HexaShell",
+          "url": "https://arxiv.org/abs/2610.23479v4"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "compare-2612-02557-2611-18562",
+      "source": "2612.02557",
+      "target": "2611.18562",
+      "type": "comparison",
+      "editorial": true,
+      "label": "编辑对照：直接控制的两种训练方案",
+      "explanation": "Neso 与 PEAR 都用仿真强化学习输出末端指令，Neso 另将成功轨迹用于小模型蒸馏。",
+      "sources": [
+        {
+          "label": "Neso",
+          "url": "https://arxiv.org/abs/2612.02557"
+        },
+        {
+          "label": "RURL / PEAR",
+          "url": "https://arxiv.org/abs/2611.18562"
+        }
+      ],
+      "checkedAt": "2026-12-19"
     }
   ],
   "teams": [
@@ -1359,6 +1461,36 @@
         }
       ],
       "checkedAt": "2026-11-15"
+    },
+    {
+      "id": "fastrua",
+      "name": "FastRUA",
+      "summary": "ORA 让开放权重语言模型看相机图像，用工具或 Python 程序完成多步操作。",
+      "workIds": [
+        "fastrua-ora"
+      ],
+      "sources": [
+        {
+          "label": "FastRUA / ORA",
+          "url": "https://fastrua.ai/blog/2026-11-code-mode/"
+        }
+      ],
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "molinx",
+      "name": "MolinX",
+      "summary": "27B 模型在仿真中直接学习末端控制，再把成功轨迹蒸馏给 4B 模型。",
+      "workIds": [
+        "2612.02557"
+      ],
+      "sources": [
+        {
+          "label": "Neso",
+          "url": "https://arxiv.org/abs/2612.02557"
+        }
+      ],
+      "checkedAt": "2026-12-19"
     }
   ]
 }

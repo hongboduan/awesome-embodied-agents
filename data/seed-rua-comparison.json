@@ -1,0 +1,315 @@
+[
+  {
+    "id": "2610.02459",
+    "arxivId": "2610.02459",
+    "version": 1,
+    "shortTitle": "OpenRUA",
+    "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+    "authors": "Zhaoyang Chu et al.",
+    "date": "2026-10-01",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "categories": [
+      "code",
+      "spatial"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "summaryZh": "只给编码智能体终端、ROS 2 文档和基础工具，让它自己编写感知与控制程序。",
+    "summaryEn": "A coding agent operates through native ROS 2 rather than a bespoke robot API.",
+    "problem": "机器人需要多少专用工具？",
+    "method": "把传感器读数作为文件处理，由智能体自行组织工作流程、计算空间量并调用 ROS 2。",
+    "findings": [
+      "作者在 Claude Code + Opus 5 设置下报告 CaP-Bench 99.0%、LIBERO-PRO 87.0% 成功率。"
+    ],
+    "limitations": [
+      "仍需原生机器人软件接口；不同于 Open-RUA 团队的 uni-robot-agent。"
+    ],
+    "role": {
+      "model": "Claude Code / Opus 5",
+      "output": "ROS 2 控制程序",
+      "adaptation": "零样本，无任务专用训练"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.02459",
+      "project": "https://openrua.sh/paper",
+      "code": "https://github.com/terminalworld/OpenRUA"
+    },
+    "evidence": [
+      {
+        "label": "paper",
+        "source": "https://arxiv.org/abs/2610.02459",
+        "url": "https://arxiv.org/abs/2610.02459",
+        "claim": "OpenRUA"
+      },
+      {
+        "label": "project",
+        "source": "https://openrua.sh/paper",
+        "url": "https://openrua.sh/paper",
+        "claim": "OpenRUA"
+      },
+      {
+        "label": "code",
+        "source": "https://github.com/terminalworld/OpenRUA",
+        "url": "https://github.com/terminalworld/OpenRUA",
+        "claim": "OpenRUA"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "OpenRUA",
+      "Robot-Use Agent",
+      "code",
+      "spatial"
+    ]
+  },
+  {
+    "id": "2611.16009",
+    "arxivId": "2611.16009",
+    "version": 1,
+    "shortTitle": "JustRUA",
+    "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+    "authors": "Zefan Wang et al.",
+    "date": "2026-11-11",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "categories": [
+      "evaluation",
+      "spatial",
+      "code"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "summaryZh": "在同一套系统里逐项测试：历史、动作接口、经验复用和场景几何，究竟谁带来收益？",
+    "summaryEn": "A controlled study isolates the effects of action interfaces, history, experience reuse and scene geometry.",
+    "problem": "多种设计同时变化时，如何判断哪一项有效？",
+    "method": "从官方 L3 开始，保留完整回合历史，提前结束单次运动，并从 RGB 预测深度。",
+    "findings": [
+      "论文报告 RoboDojo 仿真分数从 29.7 提至 50.3，场景几何带来的帮助最大。"
+    ],
+    "limitations": [
+      "这里是分数，不是完整任务成功率；经验复用并非总能带来提升。"
+    ],
+    "role": {
+      "model": "GPT-6 Astra",
+      "output": "带几何反馈的动作指令",
+      "adaptation": "不依赖额外学习策略或逐任务调优"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.16009",
+      "project": "https://zefanw.github.io/JustRUA/",
+      "code": "https://github.com/ZefanW/JustRUA"
+    },
+    "evidence": [
+      {
+        "label": "paper",
+        "source": "https://arxiv.org/abs/2611.16009",
+        "url": "https://arxiv.org/abs/2611.16009",
+        "claim": "JustRUA"
+      },
+      {
+        "label": "project",
+        "source": "https://zefanw.github.io/JustRUA/",
+        "url": "https://zefanw.github.io/JustRUA/",
+        "claim": "JustRUA"
+      },
+      {
+        "label": "code",
+        "source": "https://github.com/ZefanW/JustRUA",
+        "url": "https://github.com/ZefanW/JustRUA",
+        "claim": "JustRUA"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "JustRUA",
+      "Robot-Use Agent",
+      "evaluation",
+      "spatial",
+      "code"
+    ]
+  },
+  {
+    "id": "fastrua-ora",
+    "sourceType": "project",
+    "shortTitle": "FastRUA / ORA",
+    "title": "FastRUA · ORA: Open Robot-Use Agents",
+    "authors": "FastRUA",
+    "date": "",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "categories": [
+      "code",
+      "planning"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "summaryZh": "ORA 让开放权重语言模型看相机图像，用工具或 Python 程序完成多步操作。",
+    "summaryEn": "FastRUA’s ORA lets open-weight models control robots through tools or Python programs.",
+    "problem": "如何减少多步操作中的模型往返？",
+    "method": "代码模式把多次工具调用组合到一轮程序里，由运动规划器处理运动。",
+    "findings": [
+      "团队报告 v0.1 使用 DeepSeek-V4.1-Flash 在 RoboDojo 零样本成功率为 39.9%。",
+      "团队对照中每轮动作数从 1.1 增至 3.6。"
+    ],
+    "limitations": [
+      "每轮动作数不等于控制频率，也不能直接换算成端到端加速比。"
+    ],
+    "role": {
+      "model": "开放权重语言模型",
+      "output": "工具调用或 Python 程序",
+      "adaptation": "零样本，不需要 VLA 或任务记忆"
+    },
+    "links": {
+      "paper": "https://openreview.net/forum?id=Z3d0gg7uU0",
+      "project": "https://fastrua.ai/ora/",
+      "code": "https://github.com/fast-rua/ORA",
+      "blog": "https://fastrua.ai/blog/2026-11-code-mode/",
+      "dataset": "https://huggingface.co/datasets/FastRUA/ora-traces"
+    },
+    "evidence": [
+      {
+        "label": "paper",
+        "source": "https://openreview.net/forum?id=Z3d0gg7uU0",
+        "url": "https://openreview.net/forum?id=Z3d0gg7uU0",
+        "claim": "FastRUA / ORA"
+      },
+      {
+        "label": "project",
+        "source": "https://fastrua.ai/ora/",
+        "url": "https://fastrua.ai/ora/",
+        "claim": "FastRUA / ORA"
+      },
+      {
+        "label": "code",
+        "source": "https://github.com/fast-rua/ORA",
+        "url": "https://github.com/fast-rua/ORA",
+        "claim": "FastRUA / ORA"
+      },
+      {
+        "label": "blog",
+        "source": "https://fastrua.ai/blog/2026-11-code-mode/",
+        "url": "https://fastrua.ai/blog/2026-11-code-mode/",
+        "claim": "FastRUA / ORA"
+      },
+      {
+        "label": "dataset",
+        "source": "https://huggingface.co/datasets/FastRUA/ora-traces",
+        "url": "https://huggingface.co/datasets/FastRUA/ora-traces",
+        "claim": "FastRUA / ORA"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "FastRUA / ORA",
+      "Robot-Use Agent",
+      "code",
+      "planning"
+    ]
+  },
+  {
+    "id": "2612.02557",
+    "arxivId": "2612.02557",
+    "version": 1,
+    "shortTitle": "Neso",
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "authors": "Kehan Li et al.",
+    "date": "2026-12-01",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "categories": [
+      "learning",
+      "policies"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [
+      "simulation",
+      "real"
+    ],
+    "summaryZh": "27B 模型在仿真中直接学习末端控制，再把成功轨迹蒸馏给 4B 模型。",
+    "summaryEn": "Neso learns end-effector control with simulation RL and distills successful trajectories into a smaller agent.",
+    "problem": "没有专家示范时，如何让模型获得有效的探索反馈？",
+    "method": "树状课程拆解探索难度，用可验证进度缓解奖励稀疏，分阶段缩短上下文。4B 蒸馏后继续强化学习。",
+    "findings": [
+      "LIBERO-Spatial：27B 从 0.2% 提至 70.6%，4B 达 71.6%。",
+      "27B 在 OpenARM 四项未见真机任务中成功 12/40 次。"
+    ],
+    "limitations": [
+      "RoboDojo 的 60% 仅对应 general-pickup 单项，不是总榜成功率。"
+    ],
+    "role": {
+      "model": "Neso-27B / 4B",
+      "output": "末端执行器指令",
+      "adaptation": "仿真强化学习与轨迹蒸馏"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02557",
+      "project": "https://molinx.com/research/neso/",
+      "code": "https://github.com/molinx-ai/Neso",
+      "model": "https://huggingface.co/collections/molinx-ai/neso"
+    },
+    "evidence": [
+      {
+        "label": "paper",
+        "source": "https://arxiv.org/abs/2612.02557",
+        "url": "https://arxiv.org/abs/2612.02557",
+        "claim": "Neso"
+      },
+      {
+        "label": "project",
+        "source": "https://molinx.com/research/neso/",
+        "url": "https://molinx.com/research/neso/",
+        "claim": "Neso"
+      },
+      {
+        "label": "code",
+        "source": "https://github.com/molinx-ai/Neso",
+        "url": "https://github.com/molinx-ai/Neso",
+        "claim": "Neso"
+      },
+      {
+        "label": "model",
+        "source": "https://huggingface.co/collections/molinx-ai/neso",
+        "url": "https://huggingface.co/collections/molinx-ai/neso",
+        "claim": "Neso"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "Neso",
+      "Robot-Use Agent",
+      "learning",
+      "policies"
+    ]
+  }
+]
