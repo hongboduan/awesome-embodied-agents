@@ -1,0 +1,76 @@
+[
+  {
+    "id": "2612.25287",
+    "arxivId": "2612.25287",
+    "version": 1,
+    "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+    "shortTitle": "RUABench",
+    "date": "2026-12-15",
+    "year": 2026,
+    "addedAt": "2026-12-19",
+    "authors": "RUABench Team et al.",
+    "categories": [
+      "benchmark",
+      "real-time",
+      "robot-use-agent"
+    ],
+    "tasks": [
+      "manipulation",
+      "dynamic-scene"
+    ],
+    "environment": [
+      "simulation"
+    ],
+    "summaryZh": "面向动态操作的实时 Robot-Use Agent 基准，将 wall-clock 推理延迟绑定到连续物理仿真时间。",
+    "summaryEn": "A real-time dynamic manipulation benchmark that binds wall-clock inference latency to continuously advancing physics.",
+    "problem": "静态操作基准无法反映推理延迟对动态任务成功率的影响。",
+    "method": "73 个动态任务配置，覆盖家庭、物流、实验室场景、四种机器人 embodiment、五类能力，并设置四种时序模式。",
+    "findings": [
+      "深度推理在宽松时序下收益明显，但实时 deadline 下优势收窄",
+      "同步 turn-based 执行中的推理延迟会显著降低动态任务表现"
+    ],
+    "limitations": [
+      "实时榜单不能直接与静态 RoboDojo 分数混排。"
+    ],
+    "role": {
+      "model": "robot-use agent / policy",
+      "harness": "实时非阻塞执行与 timing monitor",
+      "evidence": "wall-clock latency与任务完成"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.25287",
+      "project": "https://ruabench.github.io/",
+      "code": "https://github.com/RLinf/RUABench",
+      "dataset": "https://huggingface.co/datasets/RLinf/RUABench"
+    },
+    "evidence": [
+      {
+        "label": "论文",
+        "url": "https://arxiv.org/abs/2612.25287"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://ruabench.github.io/"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/RLinf/RUABench"
+      },
+      {
+        "label": "数据集",
+        "url": "https://huggingface.co/datasets/RLinf/RUABench"
+      }
+    ],
+    "review": "source-checked",
+    "codeStatus": "available",
+    "lastChecked": "2026-12-19",
+    "curated": true,
+    "deepRead": false,
+    "tags": [
+      "2026-12",
+      "RUABench",
+      "dynamic-manipulation",
+      "latency"
+    ]
+  }
+]
