@@ -28181,5 +28181,44 @@
       "version": 1,
       "message": "人工内容保留。"
     }
+  },
+  "2612.28879": {
+    "arxivId": "2612.28879",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.28879",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28879v1",
+      "version": 1,
+      "pageCount": 41,
+      "textPages": 41,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.28879-v1.text.json",
+      "extractedAt": "2026-12-19T07:34:55Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 Overview of Native-RUA. (a) Closed-loop runtime (§3.1–3.2): the example Python cell trian- gulates a 3D anchor from matching head and wrist pixels, sets grasp and lift waypoints relative to that anchor, and lifts only after confirming the grasp. Guarded execution returns fresh RGB views and a receipt for the next turn. (b) Data curation and training (§3.3–3.4): curated trajectories feed continual pre-training, supervised fine-tuning, and recursive improvement that alternates guarded online RL with SFT on self-generated rollouts.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.28879-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.28879v1",
+      "page": 7,
+      "version": 1,
+      "width": 932,
+      "height": 609,
+      "crop": [
+        64.87,
+        37.71,
+        530.44,
+        341.62
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "editorial-preserved",
+      "version": 1,
+      "message": "人工内容保留。"
+    }
   }
 }

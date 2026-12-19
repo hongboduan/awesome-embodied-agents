@@ -10,16 +10,16 @@ A curated reading list on **foundation-model-driven embodied agents**: reasoning
 
 <!-- ATLAS:START -->
 
-**82 curated entries · 71 papers · 10 projects · 1 perspective**
+**83 curated entries · 72 papers · 10 projects · 1 perspective**
 
-81 source-checked · 1 full-review · 0 AI drafts · 713 discovery candidates
+82 source-checked · 1 full-review · 0 AI drafts · 713 discovery candidates
 
 ## Contents
 
 - [Recent papers](#recent-papers)
   - [Reasoning & Planning · 6](#recent-planning)
   - [Memory & Knowledge · 5](#recent-memory)
-  - [Skills & Code · 6](#recent-code)
+  - [Skills & Code · 7](#recent-code)
   - [VLA & World Models · 1](#recent-policies)
   - [Self-improvement · 2](#recent-learning)
   - [Benchmarks & Evaluation · 5](#recent-evaluation)
@@ -52,7 +52,7 @@ Each paper appears once under its primary topic; secondary topics remain visible
 - **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939v2)**<br>
   2026-10-13 · Reasoning & Planning · Skills & Code · VLA & World Models · Benchmarks & Evaluation<br>
   PyRUA-Lean exposes the robot as a programmable Python object so an agent can compose primitives, check outcomes, retry locally and request only the observations it needs.<br>
-  [![arXiv: 2610.01939](https://img.shields.io/badge/arXiv-2610.01939-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01939v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://dagroup-pku.github.io/PyRUA-Lean/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.01939)
+  [![arXiv: 2610.01939](https://img.shields.io/badge/arXiv-2610.01939-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01939v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://dagroup-pku.github.io/PyRUA-Lean/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/DAGroup-PKU/PyRUA-Lean-Coder-v0.1-4B) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.01939)
 
 - **[BT-Agent: Deploying Onboard Robot Agents with Behavior Trees and Multi-Fidelity Evaluation](https://arxiv.org/abs/2610.13862v1)**<br>
   2026-10-09 · Reasoning & Planning · Monitoring & Recovery · Benchmarks & Evaluation · Memory & Knowledge<br>
@@ -102,6 +102,11 @@ Each paper appears once under its primary topic; secondary topics remain visible
 
 ### Skills & Code
 
+- **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)**<br>
+  2026-12-17 · Skills & Code · Spatial Understanding · Monitoring & Recovery · Memory & Knowledge · Self-improvement<br>
+  Native-RUA writes Python subgoals relative to 3D anchors derived from calibrated RGB views. Execution returns new observations when a subgoal ends or motion goes wrong.<br>
+  [![arXiv: 2612.28879](https://img.shields.io/badge/arXiv-2612.28879-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.28879) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WZDTHU/NativeRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://wzdthu.github.io/NativeRUA/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/collections/Good-Fellow/nativerua) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/Good-Fellow/NativeRUA-Dataset) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.28879)
+
 - **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v4)**<br>
   2026-10-16 · Skills & Code · Self-improvement · Monitoring & Recovery · Benchmarks & Evaluation<br>
   HexaShell shares a Python API across robots and reuses successful episodes to train HexaRUA-27B.<br>
@@ -148,7 +153,7 @@ Each paper appears once under its primary topic; secondary topics remain visible
 - **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>
   2026-12-01 · Self-improvement · VLA & World Models<br>
   Neso learns end-effector control with simulation RL and distills successful trajectories into a smaller agent.<br>
-  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
+  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/collections/molinx-ai/neso) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
 
 - **[EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://arxiv.org/abs/2610.08432v1)**<br>
   2026-10-06 · Self-improvement · Monitoring & Recovery · Reasoning & Planning · Skills & Code<br>
@@ -216,7 +221,7 @@ Each paper appears once under its primary topic; secondary topics remain visible
 - **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)**<br>
   2026-12-15<br>
   A real-time dynamic manipulation benchmark that binds wall-clock inference latency to continuously advancing physics.<br>
-  [![arXiv: 2612.25287](https://img.shields.io/badge/arXiv-2612.25287-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25287) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RLinf/RUABench) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://ruabench.github.io/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.25287)
+  [![arXiv: 2612.25287](https://img.shields.io/badge/arXiv-2612.25287-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25287) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RLinf/RUABench) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://ruabench.github.io/) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/RLinf/RUABench) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.25287)
 
 - **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
   2026-12-10<br>
@@ -288,7 +293,7 @@ Project previews; collection dates are labeled when publication dates are unveri
 - **[FastRUA · ORA: Open Robot-Use Agents](https://openreview.net/forum?id=Z3d0gg7uU0)**<br>
   added 2026-12-19 · Project preview<br>
   FastRUA’s ORA lets open-weight models control robots through tools or Python programs.<br>
-  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
+  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/FastRUA/ora-traces) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
 
 - **[Q0-Preview](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Q0_Preview)**<br>
   2026-10-30 · Project preview<br>

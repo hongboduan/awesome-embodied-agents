@@ -10,16 +10,16 @@
 
 <!-- ATLAS:START -->
 
-**精选 82 条 · 论文 71 篇 · 项目 10 个 · 观点 1 篇**
+**精选 83 条 · 论文 72 篇 · 项目 10 个 · 观点 1 篇**
 
-来源核对 81 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 713 篇
+来源核对 82 条 · 全文核读 1 篇 · AI 草稿 0 篇 · 自动候选 713 篇
 
 ## 目录
 
 - [近期论文](#recent-papers)
   - [推理与规划 · 6](#recent-planning)
   - [记忆与知识 · 5](#recent-memory)
-  - [技能与代码 · 6](#recent-code)
+  - [技能与代码 · 7](#recent-code)
   - [VLA / WAM · 1](#recent-policies)
   - [自我改进 · 2](#recent-learning)
   - [基准与评测 · 5](#recent-evaluation)
@@ -52,7 +52,7 @@
 - **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939v2)**<br>
   2026-10-13 · 推理与规划 · 技能与代码 · VLA / WAM · 基准与评测<br>
   PyRUA-Lean 把机器人封装成可编程 Python 对象，让 Agent 在一个代码单元内组合动作原语、按条件检查并局部重试，只把主动请求的图像和状态返回给模型。它把逐步工具调用改成可执行的短程序，减少重复上下文，同时保留 VLA 作为可调用的低层能力。<br>
-  [![arXiv: 2610.01939](https://img.shields.io/badge/arXiv-2610.01939-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01939v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://dagroup-pku.github.io/PyRUA-Lean/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.01939)
+  [![arXiv: 2610.01939](https://img.shields.io/badge/arXiv-2610.01939-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.01939v2) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DAGroup-PKU/PyRUA-Lean) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://dagroup-pku.github.io/PyRUA-Lean/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/DAGroup-PKU/PyRUA-Lean-Coder-v0.1-4B) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2610.01939)
 
 - **[BT-Agent: Deploying Onboard Robot Agents with Behavior Trees and Multi-Fidelity Evaluation](https://arxiv.org/abs/2610.13862v1)**<br>
   2026-10-09 · 推理与规划 · 监控与恢复 · 基准与评测 · 记忆与知识<br>
@@ -102,6 +102,11 @@
 
 ### 技能与代码
 
+- **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)**<br>
+  2026-12-17 · 技能与代码 · 空间理解 · 监控与恢复 · 记忆与知识 · 自我改进<br>
+  模型从 RGB 图像中指出目标，标定几何算出三维位置，再由模型写 Python 完成一段操作。抓空或滑移时，程序提前停下，把新图像和执行结果交回模型。<br>
+  [![arXiv: 2612.28879](https://img.shields.io/badge/arXiv-2612.28879-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.28879) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WZDTHU/NativeRUA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://wzdthu.github.io/NativeRUA/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/collections/Good-Fellow/nativerua) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/Good-Fellow/NativeRUA-Dataset) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.28879)
+
 - **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479v4)**<br>
   2026-10-16 · 技能与代码 · 自我改进 · 监控与恢复 · 基准与评测<br>
   HexaShell 让智能体每轮写一段 Python，通过统一接口操作不同机器人。v4 进一步汇集成功轨迹，训练 HexaRUA-27B。<br>
@@ -148,7 +153,7 @@
 - **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>
   2026-12-01 · 自我改进 · VLA / WAM<br>
   27B 模型在仿真中直接学习末端控制，再把成功轨迹蒸馏给 4B 模型。<br>
-  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
+  [![arXiv: 2612.02557](https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.02557) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/molinx-ai/Neso) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://molinx.com/research/neso/) [![Models](https://img.shields.io/badge/Models-B45309?style=flat-square)](https://huggingface.co/collections/molinx-ai/neso) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.02557)
 
 - **[EMHO: EMbodied Agent Harness Optimization via Experience Traces](https://arxiv.org/abs/2610.08432v1)**<br>
   2026-10-06 · 自我改进 · 监控与恢复 · 推理与规划 · 技能与代码<br>
@@ -216,7 +221,7 @@
 - **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)**<br>
   2026-12-15<br>
   面向动态操作的实时 Robot-Use Agent 基准，将 wall-clock 推理延迟绑定到连续物理仿真时间。<br>
-  [![arXiv: 2612.25287](https://img.shields.io/badge/arXiv-2612.25287-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25287) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RLinf/RUABench) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://ruabench.github.io/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.25287)
+  [![arXiv: 2612.25287](https://img.shields.io/badge/arXiv-2612.25287-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25287) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RLinf/RUABench) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://ruabench.github.io/) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/RLinf/RUABench) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=2612.25287)
 
 - **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>
   2026-12-10<br>
@@ -288,7 +293,7 @@
 - **[FastRUA · ORA: Open Robot-Use Agents](https://openreview.net/forum?id=Z3d0gg7uU0)**<br>
   收录于 2026-12-19 · 项目预览<br>
   ORA 让开放权重语言模型看相机图像，用工具或 Python 程序完成多步操作。<br>
-  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
+  [![Read the paper](https://img.shields.io/badge/Paper-B31B1B?style=flat-square)](https://openreview.net/forum?id=Z3d0gg7uU0) [![GitHub source code](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fast-rua/ORA) [![Project website](https://img.shields.io/badge/Project-2563EB?style=flat-square)](https://fastrua.ai/ora/) [![Dataset](https://img.shields.io/badge/Dataset-B45309?style=flat-square)](https://huggingface.co/datasets/FastRUA/ora-traces) [![中文阅读与横竖屏卡片](https://img.shields.io/badge/Reading%20card-0F766E?style=flat-square)](https://hongboduan.github.io/awesome-embodied-agents/#paper=fastrua-ora)
 
 - **[Q0-Preview](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Q0_Preview)**<br>
   2026-10-30 · 项目预览<br>
