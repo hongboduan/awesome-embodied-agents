@@ -1,5 +1,501 @@
 [
   {
+    "id": "2612.31362",
+    "arxivId": "2612.31362",
+    "version": 1,
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "shortTitle": "Spatial Intelligence",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Shengqiong Wu and Yu Zhao and Tianjie Ju and Jundong Xu and Bobo Li and Jingkang Yang and Shulin Tian and Daoan Zhang and Yanguang Zhao and Xuan Ju and Haoyu Zhao and Yuchen Zhou and Xiangtai Li and Zhedong Zheng and Joy Hsu and Xin Kong and Ruining Li and Cheng Zhang and Chengzu Li and Jiafei Duan and Yu Bryan Zhou and Kenneth Li and Chuanxia Zheng and Lei Cui and Furu Wei and Elisa Ricci and Nanyun Peng and Paul Pu Liang and Ziwei Liu and Heng Ji and Steven K. Feiner and Kai-Wei Chang and Jianfei Cai and Jiebo Luo and Yong Jae Lee and Nicu Sebe and Andrew J. Davison and Ming-Hsuan Yang and Hao Fei",
+    "categories": [
+      "planning",
+      "spatial",
+      "policies",
+      "evaluation"
+    ],
+    "tasks": [
+      "general"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31362v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.31362v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T18:59:52Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.31283",
+    "arxivId": "2612.31283",
+    "version": 1,
+    "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+    "shortTitle": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Jahan Zeb Gul",
+    "categories": [
+      "planning",
+      "evaluation"
+    ],
+    "tasks": [
+      "general"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31283v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.31283v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T18:24:23Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.31068",
+    "arxivId": "2612.31068",
+    "version": 1,
+    "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "shortTitle": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Chenxin Ma and Xin Liu and Hao Jing and Zhihao Zhang and Zeyu Zhang and Ziyuan Jiao",
+    "categories": [
+      "planning",
+      "spatial",
+      "memory",
+      "code",
+      "recovery",
+      "learning"
+    ],
+    "tasks": [
+      "navigation",
+      "manipulation"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile manipulation tasks arrive online without prior knowledge of future goals, this mismatch causes excessive decision overhead, redundant physical travel, and cross-task failures. To move from episodic to continual RUAs without changing the model or robot executor, we identify complementary roles of interaction continuity and persistent experience reuse in reducing agent-side overhead and improving physical execution efficiency. We realize both through a persistent agent-robot runtime that couples shared spatial access, agent-directed proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequentially issued tasks each, our runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5% over conventional tool use. Under fresh-session resets, our memory backend reaches 95.0% completion (vs. 85.0% and 87.5% with adapted 3D-Mem and DovSG backends) while cutting travel by 25.3%-25.8% and tokens by 27.2%-36.1%, and shows initial transfer to multi-target lifelong navigation on HabitatGS.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31068v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.31068v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T16:13:48Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.30865",
+    "arxivId": "2612.30865",
+    "version": 1,
+    "title": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use",
+    "shortTitle": "Force-Aware Keypoint Policies",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Yuka Ariki and Tetsuya Narita",
+    "categories": [
+      "planning"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require collecting new training data. In this paper, we propose Force-Aware Keypoint Policies (FAKP), a visuo-tactile framework for tong manipulation. Our method represents tongs and tweezers using a small set of visual keypoints and fuses them with tactile signals through cross-attention to anticipate the tactile force that the tool will transmit during manipulation. This anticipated force conditions a transformer-based policy that generates low-level actions for grasping and placing. Experiments on a real robot with six tongs (three held out) show that FAKP achieves higher success rates than image-only and image+tactile variants of the same policy, with the largest gains in zeroshot transfer to unseen tongs and to pick positions outside the training distribution. Two existing baselines trained on the same demonstrations rarely completed the task in the unseen settings.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30865v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.30865v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T14:35:29Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.30258",
+    "arxivId": "2612.30258",
+    "version": 1,
+    "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+    "shortTitle": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Yuanlin Duan and Wensen Mao and He Zhu",
+    "categories": [
+      "code",
+      "recovery"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relevant control parameters. For each hypothesis, an LLM constructs an execution plan, identifies the parameters needed to carry it out, and generates parameterized control programs. Environment rollouts guide both parameter optimization and selection among hypothesis-conditioned programs. Execution feedback also refines the search space itself: failures guide revisions to the geometric hypotheses and task-relevant parameterizations that define subsequent policy candidates. New programs are then generated and optimized within this revised space. This combination of search-space construction, execution-based optimization, and feedback-driven refinement enables the synthesis of policies that compute end-effector poses and gripper commands without predefined task-level skill APIs. Experiments across manipulation and tool-use tasks, using both simulator-provided geometry and geometry estimated from RGB-D observations, show substantial improvements over code-as-policies and evolutionary baselines.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30258v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.30258v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T08:00:56Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.30173",
+    "arxivId": "2612.30173",
+    "version": 1,
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "shortTitle": "AstraBrain-Agent",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Wei Wang and Xinchen Yu and Junchen Zhu and Chunze Lin and Qing Luan and Li Yi",
+    "categories": [
+      "planning",
+      "memory",
+      "recovery",
+      "learning",
+      "evaluation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30173v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.30173v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T07:00:35Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.30171",
+    "arxivId": "2612.30171",
+    "version": 1,
+    "title": "D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes",
+    "shortTitle": "D2AVN",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Kaimin Mao and Haitian Zhang and Mohan Liu and Addison Lin Wang",
+    "categories": [
+      "spatial"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Audio-Visual Navigation (AVN) empowers embodied agents to use target-specific acoustic cues to complement visual perception, enabling them to locate sound sources that are visually occluded or outside their immediate field of view. Previous AVN methods predominantly derive directional guidance by estimating the geometric source direction, the direct spatial vector from the agent to the target. However, this paradigm struggles in authentic indoor environments, where multi-source interference obscures target cues and reverberation causes the perceived acoustic Direction of Arrival (DOA) to diverge significantly from the direct source path. We propose D2AVN, a novel direction-decoupled framework that explicitly isolates target acoustic arrival evidence before translating it into actionable navigation guidance. D2AVN employs a target-conditioned DOA (TargetDOA) module that extracts target-specific arrival distributions directly from complex acoustic mixtures, utilizing paired target-only acoustic references that exclude competing sources while preserving environmental propagation. Our Depth-conditioned Reward-Aligned Egocentric Affordance Modeling (DREAM) module reshapes these arrival distributions into reward-aligned navigation direction preferences by incorporating local geometry and egomotion-aligned history. To facilitate robust policy learning in these complex spaces, we implement a training pipeline with effective online acoustic rendering and reinforcement learning. Extensive validation demonstrates that D2AVN achieves a 42.6% success rate with First-Order Ambisonics (FOA) and 26.4% with binaural audio. Notably, under matched binaural input, D2AVN outperforms the strongest evaluated baseline, MAGNet, by 54.4% in Success weighted by Path Length (SPL) and 98.3% in Success weighted by Number of Actions (SNA), demonstrating substantial gains in navigation efficiency.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30171v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.30171v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T06:58:56Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.30012",
+    "arxivId": "2612.30012",
+    "version": 1,
+    "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
+    "shortTitle": "Beyond Scene Geometry",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Zhijie Lin and Shimao Chen and Duanchu Wang and Di Wang",
+    "categories": [
+      "planning",
+      "spatial",
+      "evaluation"
+    ],
+    "tasks": [
+      "general"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpreting geometric quantities relative to the agent's pose and, where relevant, its physical attributes. Existing evaluations cover quantitative scene geometry and qualitative relations from a given pose, leaving quantitative judgments grounded in the agent's configuration insufficiently examined. We introduce Embodied Situated Question Answering (ESQA), a benchmark of 170,251 questions in ScanNet scenes, with eleven tasks spanning situated perception, metric reasoning, and action-oriented geometric assessment. Each question specifies a numerical agent pose and, where needed, physical attributes, so that judgments depend on the agent's configuration as well as the scene. To support this reasoning, we address the separation between object-level visual features and the agent's pose, which is typically supplied as text for subsequent language-model reasoning. We propose SelfRel-a2o, which learns agent-object geometric representations through self-supervised consistency under joint scene-agent transformations and pose-conditioned reconstruction, then uses them for query-wise modulation of the corresponding visual features. On ESQA, our model improves pose-dependent measurement and action judgments, reaching relative-angle and relative-position threshold accuracies of 39.93% and 52.10%, 23.53 and 25.34 percentage points above the respective strongest competitors. SelfRel-a2o also consistently improves multiple object-level backbones on established situated question answering benchmarks and retains its benefits on robot-captured scenes without target-domain fine-tuning.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30012v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.30012v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T04:19:03Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "id": "2612.29963",
+    "arxivId": "2612.29963",
+    "version": 1,
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "shortTitle": "Hidden in Plain Pieces",
+    "date": "2026-12-18",
+    "year": 2026,
+    "authors": "Daichi Zhang and Tianyu Cui and Yong Xiao and Hang Su and Ke Xu and Qi Li",
+    "categories": [
+      "planning",
+      "code",
+      "evaluation"
+    ],
+    "tasks": [
+      "general"
+    ],
+    "environment": [],
+    "summaryZh": "自动发现候选；中文解读待审核。",
+    "abstractEn": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
+    "problem": "未核实",
+    "method": "未核实",
+    "findings": [],
+    "limitations": [],
+    "role": {
+      "model": "未核实",
+      "output": "未核实",
+      "memory": "未核实",
+      "recovery": "未核实",
+      "adaptation": "未核实"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29963v1",
+      "project": null,
+      "code": null
+    },
+    "evidence": [
+      {
+        "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
+        "source": "https://arxiv.org/abs/2612.29963v1",
+        "label": "arXiv 元数据"
+      }
+    ],
+    "review": "candidate",
+    "codeStatus": "unknown",
+    "lastChecked": "2026-12-21",
+    "tags": [
+      "自动候选",
+      "标签待审核"
+    ],
+    "curated": false,
+    "deepRead": false,
+    "sourceUpdatedAt": "2026-12-18T03:22:05Z",
+    "discoveredAt": "2026-12-21"
+  },
+  {
     "id": "2612.29441",
     "arxivId": "2612.29441",
     "version": 1,
@@ -43,7 +539,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -98,7 +594,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -154,7 +650,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -210,7 +706,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -264,7 +760,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -321,7 +817,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -334,7 +830,7 @@
   {
     "id": "2612.27944",
     "arxivId": "2612.27944",
-    "version": 1,
+    "version": 2,
     "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
     "shortTitle": "ATHENA",
     "date": "2026-12-17",
@@ -362,27 +858,27 @@
       "adaptation": "未核实"
     },
     "links": {
-      "paper": "https://arxiv.org/abs/2612.27944v1",
+      "paper": "https://arxiv.org/abs/2612.27944v2",
       "project": null,
       "code": null
     },
     "evidence": [
       {
         "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
-        "source": "https://arxiv.org/abs/2612.27944v1",
+        "source": "https://arxiv.org/abs/2612.27944v2",
         "label": "arXiv 元数据"
       }
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
     ],
     "curated": false,
     "deepRead": false,
-    "sourceUpdatedAt": "2026-12-17T05:24:45Z",
+    "sourceUpdatedAt": "2026-12-18T05:26:03Z",
     "discoveredAt": "2026-12-18"
   },
   {
@@ -430,7 +926,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -484,7 +980,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -539,7 +1035,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -596,7 +1092,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -651,7 +1147,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -707,7 +1203,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -761,7 +1257,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -817,7 +1313,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -870,7 +1366,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -925,7 +1421,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -981,7 +1477,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1038,7 +1534,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1094,7 +1590,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1150,7 +1646,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1203,7 +1699,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1260,7 +1756,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1315,7 +1811,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1369,7 +1865,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1426,7 +1922,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1482,7 +1978,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1538,7 +2034,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1594,7 +2090,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1650,7 +2146,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1705,7 +2201,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1762,7 +2258,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1818,7 +2314,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1872,7 +2368,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1928,7 +2424,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -1983,7 +2479,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2037,7 +2533,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2092,7 +2588,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2148,7 +2644,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2204,7 +2700,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2259,7 +2755,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2313,7 +2809,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2369,7 +2865,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2422,7 +2918,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2479,7 +2975,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2536,7 +3032,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2589,7 +3085,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2645,7 +3141,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2698,7 +3194,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2751,7 +3247,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2806,7 +3302,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2861,7 +3357,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2915,7 +3411,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -2970,7 +3466,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3025,7 +3521,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3081,7 +3577,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3138,7 +3634,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3195,7 +3691,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3252,7 +3748,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3305,7 +3801,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3361,7 +3857,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3415,7 +3911,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3470,7 +3966,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3526,7 +4022,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3582,7 +4078,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3636,7 +4132,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3693,7 +4189,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3747,7 +4243,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3803,7 +4299,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3858,7 +4354,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3911,7 +4407,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -3967,7 +4463,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4021,7 +4517,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4075,7 +4571,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4130,7 +4626,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4184,7 +4680,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4239,7 +4735,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4294,7 +4790,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4347,7 +4843,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4401,7 +4897,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4454,7 +4950,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4510,7 +5006,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4566,7 +5062,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4623,7 +5119,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4679,7 +5175,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4733,7 +5229,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4789,7 +5285,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4842,7 +5338,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4896,7 +5392,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -4951,7 +5447,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5004,7 +5500,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5061,7 +5557,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5114,7 +5610,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5170,7 +5666,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5226,7 +5722,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5281,7 +5777,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5334,7 +5830,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5387,7 +5883,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5441,7 +5937,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5497,7 +5993,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5553,7 +6049,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5607,7 +6103,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5661,7 +6157,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5717,7 +6213,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5773,7 +6269,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5827,7 +6323,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5880,7 +6376,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5935,7 +6431,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -5991,7 +6487,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6046,7 +6542,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6101,7 +6597,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6155,7 +6651,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6208,7 +6704,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6263,7 +6759,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6316,7 +6812,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6372,7 +6868,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6427,7 +6923,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6480,7 +6976,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6533,7 +7029,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6589,7 +7085,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6644,7 +7140,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6701,7 +7197,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6756,7 +7252,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6812,7 +7308,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6867,7 +7363,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6920,7 +7416,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -6974,7 +7470,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7028,7 +7524,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7081,7 +7577,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7135,7 +7631,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7193,7 +7689,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7247,7 +7743,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7301,7 +7797,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7355,7 +7851,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7411,7 +7907,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7468,7 +7964,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7522,7 +8018,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7577,7 +8073,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7633,7 +8129,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7687,7 +8183,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7742,7 +8238,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7798,7 +8294,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7853,7 +8349,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7909,7 +8405,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -7964,7 +8460,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8018,7 +8514,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8073,7 +8569,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8129,7 +8625,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8184,7 +8680,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8240,7 +8736,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8296,7 +8792,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8351,7 +8847,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8405,7 +8901,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8460,7 +8956,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8516,7 +9012,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8571,7 +9067,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8624,7 +9120,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8680,7 +9176,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8736,7 +9232,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8791,7 +9287,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8848,7 +9344,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8903,7 +9399,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -8956,7 +9452,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9012,7 +9508,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9067,7 +9563,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9122,7 +9618,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9177,7 +9673,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9232,7 +9728,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9288,7 +9784,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9341,7 +9837,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9399,7 +9895,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9455,7 +9951,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9512,7 +10008,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9567,7 +10063,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9620,7 +10116,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9673,7 +10169,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9726,7 +10222,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9782,7 +10278,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9837,7 +10333,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9894,7 +10390,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -9949,7 +10445,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10003,7 +10499,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10061,7 +10557,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10115,7 +10611,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10170,7 +10666,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10226,7 +10722,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10281,7 +10777,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10338,7 +10834,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10396,7 +10892,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10454,7 +10950,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10509,7 +11005,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10563,7 +11059,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10617,7 +11113,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10671,7 +11167,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10726,7 +11222,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10781,7 +11277,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10835,7 +11331,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10889,7 +11385,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10942,7 +11438,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -10997,7 +11493,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11051,7 +11547,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11106,7 +11602,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11163,7 +11659,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11216,7 +11712,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11272,7 +11768,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11327,7 +11823,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11383,7 +11879,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11437,7 +11933,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11491,7 +11987,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11545,7 +12041,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11598,7 +12094,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11654,7 +12150,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11708,7 +12204,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11762,7 +12258,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11816,7 +12312,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11871,7 +12367,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11925,7 +12421,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -11980,7 +12476,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12033,7 +12529,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12089,7 +12585,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12143,7 +12639,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12200,7 +12696,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12255,7 +12751,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12308,7 +12804,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12362,7 +12858,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12416,7 +12912,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12472,7 +12968,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12528,7 +13024,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12584,7 +13080,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12638,7 +13134,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12695,7 +13191,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12751,7 +13247,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12806,7 +13302,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12861,7 +13357,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12916,7 +13412,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -12972,7 +13468,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13027,7 +13523,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13083,7 +13579,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13138,7 +13634,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13193,7 +13689,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13251,7 +13747,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13306,7 +13802,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13360,7 +13856,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13413,7 +13909,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13466,7 +13962,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13519,7 +14015,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13575,7 +14071,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13631,7 +14127,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13687,7 +14183,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13742,7 +14238,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13797,7 +14293,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13852,7 +14348,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13907,7 +14403,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -13964,7 +14460,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14021,7 +14517,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14075,7 +14571,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14130,7 +14626,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14183,7 +14679,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14237,7 +14733,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14293,7 +14789,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14346,7 +14842,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14400,7 +14896,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14457,7 +14953,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14510,7 +15006,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14564,7 +15060,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14619,7 +15115,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14673,7 +15169,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14727,7 +15223,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14781,7 +15277,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14836,7 +15332,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14891,7 +15387,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14944,7 +15440,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -14998,7 +15494,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15052,7 +15548,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15106,7 +15602,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15162,7 +15658,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15218,7 +15714,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15272,7 +15768,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15326,7 +15822,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15381,7 +15877,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15436,7 +15932,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15493,7 +15989,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15548,7 +16044,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15604,7 +16100,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15660,7 +16156,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15714,7 +16210,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15767,7 +16263,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15822,7 +16318,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15878,7 +16374,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15933,7 +16429,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -15987,7 +16483,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16043,7 +16539,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16100,7 +16596,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16155,7 +16651,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16210,7 +16706,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16265,7 +16761,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16320,7 +16816,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16374,7 +16870,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16429,7 +16925,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16483,7 +16979,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16541,7 +17037,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16596,7 +17092,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16650,7 +17146,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16705,7 +17201,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16761,7 +17257,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16816,7 +17312,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16873,7 +17369,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16930,7 +17426,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -16985,7 +17481,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17041,7 +17537,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17097,7 +17593,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17154,7 +17650,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17209,7 +17705,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17267,7 +17763,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17324,7 +17820,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17379,7 +17875,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17434,7 +17930,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17490,7 +17986,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17547,7 +18043,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17602,7 +18098,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17659,7 +18155,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17713,7 +18209,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17768,7 +18264,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17822,7 +18318,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17879,7 +18375,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17934,7 +18430,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -17989,7 +18485,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18046,7 +18542,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18101,7 +18597,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18154,7 +18650,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18209,7 +18705,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18265,7 +18761,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18319,7 +18815,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18374,7 +18870,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18428,7 +18924,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18483,7 +18979,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18538,7 +19034,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18592,7 +19088,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18646,7 +19142,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18703,7 +19199,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18757,7 +19253,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18811,7 +19307,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18867,7 +19363,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18921,7 +19417,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -18978,7 +19474,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19034,7 +19530,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19091,7 +19587,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19147,7 +19643,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19203,7 +19699,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19259,7 +19755,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19314,7 +19810,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19368,7 +19864,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19423,7 +19919,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19479,7 +19975,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19534,7 +20030,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19587,7 +20083,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19642,7 +20138,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19697,7 +20193,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19750,7 +20246,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19805,7 +20301,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19858,7 +20354,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19911,7 +20407,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -19967,7 +20463,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20022,7 +20518,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20078,7 +20574,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20131,7 +20627,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20187,7 +20683,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20240,7 +20736,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20294,7 +20790,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20350,7 +20846,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20406,7 +20902,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20461,7 +20957,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20517,7 +21013,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20572,7 +21068,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20626,7 +21122,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20681,7 +21177,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20734,7 +21230,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20789,7 +21285,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20844,7 +21340,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20898,7 +21394,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -20952,7 +21448,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21007,7 +21503,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21062,7 +21558,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21117,7 +21613,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21174,7 +21670,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21227,7 +21723,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21280,7 +21776,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21334,7 +21830,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21390,7 +21886,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21445,7 +21941,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21501,7 +21997,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21559,7 +22055,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21616,7 +22112,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21671,7 +22167,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21725,7 +22221,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21781,7 +22277,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21836,7 +22332,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21891,7 +22387,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -21947,7 +22443,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22000,7 +22496,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22054,7 +22550,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22110,7 +22606,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22165,7 +22661,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22219,7 +22715,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22273,7 +22769,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22326,7 +22822,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22382,7 +22878,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22437,7 +22933,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22490,7 +22986,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22543,7 +23039,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22600,7 +23096,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22656,7 +23152,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22714,7 +23210,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22770,7 +23266,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22826,7 +23322,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22881,7 +23377,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22935,7 +23431,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -22993,7 +23489,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23049,7 +23545,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23103,7 +23599,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23156,7 +23652,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23213,7 +23709,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23266,7 +23762,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23322,7 +23818,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23376,7 +23872,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23432,7 +23928,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23485,7 +23981,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23540,7 +24036,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23593,7 +24089,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23647,7 +24143,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23701,7 +24197,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23757,7 +24253,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23812,7 +24308,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23869,7 +24365,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23927,7 +24423,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -23982,7 +24478,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24038,7 +24534,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24094,7 +24590,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24147,7 +24643,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24200,7 +24696,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24255,7 +24751,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24308,7 +24804,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24363,7 +24859,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24416,7 +24912,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24471,7 +24967,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24527,7 +25023,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24582,7 +25078,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24637,7 +25133,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24691,7 +25187,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24747,7 +25243,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24802,7 +25298,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24856,7 +25352,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24910,7 +25406,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -24965,7 +25461,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25020,7 +25516,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25077,7 +25573,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25130,7 +25626,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25186,7 +25682,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25241,7 +25737,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25295,7 +25791,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25349,7 +25845,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25404,7 +25900,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25458,7 +25954,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25512,7 +26008,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25565,7 +26061,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25619,7 +26115,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25674,7 +26170,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25729,7 +26225,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25786,7 +26282,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25840,7 +26336,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25897,7 +26393,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -25950,7 +26446,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26004,7 +26500,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26058,7 +26554,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26113,7 +26609,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26167,7 +26663,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26220,7 +26716,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26276,7 +26772,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26330,7 +26826,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26383,7 +26879,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26438,7 +26934,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26492,7 +26988,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26546,7 +27042,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26600,7 +27096,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26655,7 +27151,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26711,7 +27207,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26767,7 +27263,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26821,7 +27317,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26876,7 +27372,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26930,7 +27426,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -26985,7 +27481,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27040,7 +27536,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27095,7 +27591,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27150,7 +27646,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27204,7 +27700,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27259,7 +27755,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27313,7 +27809,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27366,7 +27862,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27420,7 +27916,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27474,7 +27970,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27529,7 +28025,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27583,7 +28079,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27638,7 +28134,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27692,7 +28188,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27747,7 +28243,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27803,7 +28299,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27858,7 +28354,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27915,7 +28411,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -27968,7 +28464,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28022,7 +28518,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28078,7 +28574,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28132,7 +28628,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28186,7 +28682,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28239,7 +28735,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28293,7 +28789,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28348,7 +28844,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28405,7 +28901,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28458,7 +28954,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28513,7 +29009,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28567,7 +29063,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28621,7 +29117,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28677,7 +29173,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28733,7 +29229,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28789,7 +29285,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28843,7 +29339,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28896,7 +29392,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -28951,7 +29447,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29006,7 +29502,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29059,7 +29555,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29112,7 +29608,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29166,7 +29662,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29222,7 +29718,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29277,7 +29773,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29332,7 +29828,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29386,7 +29882,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29443,7 +29939,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29500,7 +29996,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29555,7 +30051,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29611,7 +30107,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29666,7 +30162,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29721,7 +30217,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29775,7 +30271,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29828,7 +30324,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29841,12 +30337,12 @@
   {
     "id": "2609.39166",
     "arxivId": "2609.39166",
-    "version": 4,
+    "version": 5,
     "title": "Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds",
     "shortTitle": "Beyond the Remembered World",
     "date": "2026-09-30",
     "year": 2026,
-    "authors": "Mingjian Gao and Zhaocheng Li and Haoyang Huang and Wenqiao Zhang and Yingjie Niu and Hao Zhou and Chao Li and Juncheng Li and Siliang Tang and Yueting Zhuang",
+    "authors": "Mingjian Gao and Haoyang Huang and Zhaocheng Li and Hao Zhou and Juncheng Li and Siliang Tang and Yueting Zhuang and Wenqiao Zhang and Yingjie Niu and Chao Li",
     "categories": [
       "spatial",
       "memory",
@@ -29870,27 +30366,27 @@
       "adaptation": "未核实"
     },
     "links": {
-      "paper": "https://arxiv.org/abs/2609.39166v4",
+      "paper": "https://arxiv.org/abs/2609.39166v5",
       "project": null,
       "code": null
     },
     "evidence": [
       {
         "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
-        "source": "https://arxiv.org/abs/2609.39166v4",
+        "source": "https://arxiv.org/abs/2609.39166v5",
         "label": "arXiv 元数据"
       }
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
     ],
     "curated": false,
     "deepRead": false,
-    "sourceUpdatedAt": "2026-10-12T12:54:59Z",
+    "sourceUpdatedAt": "2026-12-18T16:50:01Z",
     "discoveredAt": "2026-10-11"
   },
   {
@@ -29938,7 +30434,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -29992,7 +30488,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30046,7 +30542,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30101,7 +30597,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30154,7 +30650,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30210,7 +30706,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30264,7 +30760,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30322,7 +30818,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30376,7 +30872,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30431,7 +30927,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30488,7 +30984,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30542,7 +31038,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30596,7 +31092,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30651,7 +31147,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30706,7 +31202,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30762,7 +31258,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30816,7 +31312,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30873,7 +31369,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30928,7 +31424,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -30981,7 +31477,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31036,7 +31532,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31091,7 +31587,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31147,7 +31643,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31201,7 +31697,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31254,7 +31750,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31309,7 +31805,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31363,7 +31859,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31420,7 +31916,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31476,7 +31972,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31530,7 +32026,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31583,7 +32079,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31640,7 +32136,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31695,7 +32191,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31751,7 +32247,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31807,7 +32303,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31861,7 +32357,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31915,7 +32411,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31971,7 +32467,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -31984,7 +32480,7 @@
   {
     "id": "2609.34347",
     "arxivId": "2609.34347",
-    "version": 1,
+    "version": 2,
     "title": "SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former",
     "shortTitle": "SAIL",
     "date": "2026-09-28",
@@ -31999,7 +32495,7 @@
     ],
     "environment": [],
     "summaryZh": "自动发现候选；中文解读待审核。",
-    "abstractEn": "Spatial audio large language models (LLMs) enable embodied agents, wearable assistants, and immersive systems to recognize sound events, localize sources, and reason about their spatial relationships. However, existing spatial audio LLMs often rely on early fusion of acoustic and spatial features and source-agnostic token representations. These designs make it difficult to preserve the correspondence between individual sound events and their spatial attributes, particularly in multi-source scenes. To address this limitation, we propose SAIL, a Spatial Audio Intelligence framework with LLMs that preserves acoustic-spatial structure and source-level correspondence from audio encoding to LLM alignment. SAIL introduces a Disentangled Spatial Audio Transformer that represents Mel-spectrogram and interaural phase difference features as separate acoustic and spatial streams. Source-discriminative task queries further learn event, direction, and distance information for each source. A Dual-Stream Q-Former then aligns the two streams with the LLM using acoustic and spatial queries organized by source slots. Compared with the early-fusion baseline, SAIL achieves consistent improvements in dual-source sound event detection, direction and distance estimation, and spatial reasoning. These results demonstrate the importance of structured, source-discriminative audio representations for multi-source spatial understanding and reasoning.",
+    "abstractEn": "Large language models (LLMs) equipped with spatial audio perception enable embodied agents, wearable assistants, and immersive systems to recognize sound events, localize sources, and reason about their spatial relationships. However, existing spatial audio LLMs often rely on early fusion of acoustic and spatial features and source-agnostic token representations. These designs make it difficult to preserve the correspondence between individual sound events and their spatial attributes, particularly in multi-source scenes. To address this limitation, we propose SAIL, a Spatial Audio Intelligence framework with LLMs that preserves acoustic-spatial structure and source-level correspondence from audio encoding to LLM alignment. SAIL introduces a Disentangled Spatial Audio Transformer that represents Mel-spectrogram and interaural phase difference features as separate acoustic and spatial streams. Source-discriminative task queries further learn event, direction, and distance information for each source. A Dual-Stream Q-Former then aligns the two streams with the LLM using acoustic and spatial queries organized by source slots. Slot-level supervision further ties each slot to a single source. Compared with the early-fusion baseline, SAIL achieves consistent improvements in dual-source sound event detection, direction and distance estimation, and spatial reasoning. These results demonstrate the importance of source-discriminative acoustic-spatial representations for multi-source spatial understanding and reasoning.",
     "problem": "未核实",
     "method": "未核实",
     "findings": [],
@@ -32012,27 +32508,27 @@
       "adaptation": "未核实"
     },
     "links": {
-      "paper": "https://arxiv.org/abs/2609.34347v1",
+      "paper": "https://arxiv.org/abs/2609.34347v2",
       "project": null,
       "code": null
     },
     "evidence": [
       {
         "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
-        "source": "https://arxiv.org/abs/2609.34347v1",
+        "source": "https://arxiv.org/abs/2609.34347v2",
         "label": "arXiv 元数据"
       }
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
     ],
     "curated": false,
     "deepRead": false,
-    "sourceUpdatedAt": "2026-09-28T05:23:23Z",
+    "sourceUpdatedAt": "2026-12-18T16:13:13Z",
     "discoveredAt": "2026-10-11"
   },
   {
@@ -32079,7 +32575,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32133,7 +32629,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32186,7 +32682,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32243,7 +32739,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32300,7 +32796,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32354,7 +32850,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32408,7 +32904,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32464,7 +32960,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32518,7 +33014,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32572,7 +33068,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32628,7 +33124,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32682,7 +33178,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32738,7 +33234,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32792,7 +33288,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32847,7 +33343,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32903,7 +33399,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -32956,7 +33452,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33010,7 +33506,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33067,7 +33563,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33122,7 +33618,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33180,7 +33676,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33234,7 +33730,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33290,7 +33786,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33345,7 +33841,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33401,7 +33897,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33455,7 +33951,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33512,7 +34008,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33568,7 +34064,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33621,7 +34117,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33678,7 +34174,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33732,7 +34228,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33785,7 +34281,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33839,7 +34335,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33895,7 +34391,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -33950,7 +34446,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34006,7 +34502,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34061,7 +34557,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34117,7 +34613,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34170,7 +34666,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34228,7 +34724,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34281,7 +34777,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34335,7 +34831,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34390,7 +34886,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34445,7 +34941,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34499,7 +34995,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34555,7 +35051,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34608,7 +35104,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34621,12 +35117,12 @@
   {
     "id": "2609.19666",
     "arxivId": "2609.19666",
-    "version": 1,
+    "version": 2,
     "title": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
     "shortTitle": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
     "date": "2026-09-17",
     "year": 2026,
-    "authors": "Junlei Zhu and Shenzhe Yao and Chaogui Huang and Wenkai Zhu and Jingwei Peng and Guanqi He and Soren Schwertfeger and Jiahao Chen and Yide Liu",
+    "authors": "Junlei Zhu and Shenzhe Yao and Chaogui Huang and Wenkai Zhu and Jingwei Peng and Guanqi He and Sören Schwertfeger and Jiahao Chen and Yide Liu",
     "categories": [
       "code",
       "policies"
@@ -34649,27 +35145,27 @@
       "adaptation": "未核实"
     },
     "links": {
-      "paper": "https://arxiv.org/abs/2609.19666v1",
+      "paper": "https://arxiv.org/abs/2609.19666v2",
       "project": null,
       "code": null
     },
     "evidence": [
       {
         "claim": "基础元数据与英文摘要由 arXiv API 获取，尚未进行中文精读。",
-        "source": "https://arxiv.org/abs/2609.19666v1",
+        "source": "https://arxiv.org/abs/2609.19666v2",
         "label": "arXiv 元数据"
       }
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
     ],
     "curated": false,
     "deepRead": false,
-    "sourceUpdatedAt": "2026-09-17T04:12:21Z",
+    "sourceUpdatedAt": "2026-12-18T06:53:24Z",
     "discoveredAt": "2026-10-11"
   },
   {
@@ -34715,7 +35211,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34770,7 +35266,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34825,7 +35321,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34878,7 +35374,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34933,7 +35429,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -34989,7 +35485,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35045,7 +35541,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35099,7 +35595,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35153,7 +35649,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35208,7 +35704,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35266,7 +35762,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35321,7 +35817,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35377,7 +35873,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35432,7 +35928,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35488,7 +35984,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35544,7 +36040,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35597,7 +36093,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35653,7 +36149,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35707,7 +36203,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35761,7 +36257,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35815,7 +36311,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35870,7 +36366,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35924,7 +36420,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -35979,7 +36475,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36035,7 +36531,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36090,7 +36586,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36147,7 +36643,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36201,7 +36697,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36256,7 +36752,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36309,7 +36805,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36364,7 +36860,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36420,7 +36916,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36474,7 +36970,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36527,7 +37023,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36580,7 +37076,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36633,7 +37129,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36689,7 +37185,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36743,7 +37239,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36800,7 +37296,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36856,7 +37352,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36910,7 +37406,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -36966,7 +37462,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37023,7 +37519,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37077,7 +37573,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37135,7 +37631,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37192,7 +37688,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37247,7 +37743,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37302,7 +37798,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37359,7 +37855,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37414,7 +37910,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37469,7 +37965,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37524,7 +38020,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37579,7 +38075,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37635,7 +38131,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37690,7 +38186,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37744,7 +38240,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37799,7 +38295,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37855,7 +38351,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37911,7 +38407,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -37967,7 +38463,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38022,7 +38518,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38076,7 +38572,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38131,7 +38627,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38185,7 +38681,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38241,7 +38737,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38294,7 +38790,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38348,7 +38844,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38404,7 +38900,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38460,7 +38956,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38514,7 +39010,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38568,7 +39064,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38623,7 +39119,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38676,7 +39172,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38730,7 +39226,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38786,7 +39282,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38840,7 +39336,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38894,7 +39390,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -38948,7 +39444,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -39003,7 +39499,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -39059,7 +39555,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -39115,7 +39611,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
@@ -39170,7 +39666,7 @@
     ],
     "review": "candidate",
     "codeStatus": "unknown",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-21",
     "tags": [
       "自动候选",
       "标签待审核"
