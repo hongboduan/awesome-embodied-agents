@@ -4294,7 +4294,7 @@
     "version": 1,
     "lastPdfAttempt": {
       "version": 1,
-      "at": "2026-12-19T05:26:26Z",
+      "at": "2026-12-23T06:14:25Z",
       "status": "failed",
       "extractionFingerprint": "3ab234daa08f83f5",
       "error": "ValueError"
@@ -8904,27 +8904,27 @@
   },
   "2610.24767": {
     "arxivId": "2610.24767",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.24767",
-      "sourceUrl": "https://arxiv.org/pdf/2610.24767v1",
-      "version": 1,
-      "pageCount": 8,
-      "textPages": 8,
+      "sourceUrl": "https://arxiv.org/pdf/2610.24767v2",
+      "version": 2,
+      "pageCount": 22,
+      "textPages": 22,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.24767-v1.text.json",
-      "extractedAt": "2026-10-20T04:59:48Z"
+      "textPath": ".cache/papers/2610.24767-v2.text.json",
+      "extractedAt": "2026-12-23T06:14:10Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1: Task overview with representative examples. In Phase 1, the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2, the resulting memory supports navigation and QA tasks drawing on three memory contents: perceptual (object appearance and spatial relations), episodic (trajectory experience), and social (dialogue-derived facts). For QA, the arrow notation shows which memory content identifies the target (before the arrow) and which provides the answer (after the arrow). All Phase 2 examples share the same Phase 1 stream.",
+      "caption": "Figure 1: Task overview with representative examples. Phase 1 streams posed RGB-D and dialogue into memory; Phase 2 queries it for navigation and QA over perceptual, episodic, and social (dialogue-derived) content. For QA, arrows go from the content that identifies the target to the content that provides the answer. All Phase 2 examples share one Phase 1 stream.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.24767-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.24767v1",
+      "path": "assets/papers/2610.24767-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.24767v2",
       "page": 3,
-      "version": 1,
+      "version": 2,
       "width": 1032,
       "height": 702,
       "crop": [
@@ -8937,7 +8937,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -9957,40 +9957,40 @@
   },
   "2609.34347": {
     "arxivId": "2609.34347",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.34347",
-      "sourceUrl": "https://arxiv.org/pdf/2609.34347v1",
-      "version": 1,
-      "pageCount": 13,
-      "textPages": 13,
+      "sourceUrl": "https://arxiv.org/pdf/2609.34347v2",
+      "version": 2,
+      "pageCount": 15,
+      "textPages": 15,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.34347-v1.text.json",
-      "extractedAt": "2026-10-21T13:29:47Z"
+      "textPath": ".cache/papers/2609.34347-v2.text.json",
+      "extractedAt": "2026-12-23T06:14:13Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 2. Illustration of the proposed SAIL architecture. The DSAT encoder disentangles binaural audio into Mel-based acoustic tokens and IPD-based spatial tokens, while the Dual-Stream Q-Former uses dual-stream queries to extract spatial-audio tokens for each sound source. The resulting audio tokens are combined with text tokens and fed into the LoRA-adapted LLM for spatial audio-language reasoning.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2609.34347-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.34347v1",
+      "path": "assets/papers/2609.34347-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.34347v2",
       "page": 3,
-      "version": 1,
-      "width": 794,
-      "height": 588,
+      "version": 2,
+      "width": 789,
+      "height": 585,
       "crop": [
-        108.13,
-        50.83,
-        504.52,
-        344.36
+        109.05,
+        51.44,
+        503.33,
+        343.43
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -11634,27 +11634,27 @@
   },
   "2609.19666": {
     "arxivId": "2609.19666",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.19666",
-      "sourceUrl": "https://arxiv.org/pdf/2609.19666v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2609.19666v2",
+      "version": 2,
       "pageCount": 28,
       "textPages": 28,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.19666-v1.text.json",
-      "extractedAt": "2026-10-24T04:45:35Z"
+      "textPath": ".cache/papers/2609.19666-v2.text.json",
+      "extractedAt": "2026-12-23T06:14:16Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. Overview of dexterous policy post-training. A learned hand-action representation provides a common interface for supervised fine-tuning, corrective data aggregation, and real-world latent residual reinforcement learning, which progressively improve task success. The curves on the right schematically illustrate improvement across post-training stages.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2609.19666-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.19666v1",
+      "path": "assets/papers/2609.19666-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.19666v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 808,
       "height": 442,
       "crop": [
@@ -11667,7 +11667,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -16937,7 +16937,7 @@
     },
     "lastPdfAttempt": {
       "version": 2,
-      "at": "2026-12-19T05:26:23Z",
+      "at": "2026-12-23T06:14:22Z",
       "status": "failed",
       "extractionFingerprint": "3ab234daa08f83f5",
       "error": "http-404"
@@ -18777,7 +18777,7 @@
     },
     "lastPdfAttempt": {
       "version": 2,
-      "at": "2026-12-19T05:26:20Z",
+      "at": "2026-12-23T06:14:19Z",
       "status": "failed",
       "extractionFingerprint": "3ab234daa08f83f5",
       "error": "http-404"
@@ -26234,27 +26234,27 @@
   },
   "2612.22941": {
     "arxivId": "2612.22941",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.22941",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22941v1",
-      "version": 1,
-      "pageCount": 38,
-      "textPages": 38,
+      "sourceUrl": "https://arxiv.org/pdf/2612.22941v2",
+      "version": 2,
+      "pageCount": 39,
+      "textPages": 39,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.22941-v1.text.json",
-      "extractedAt": "2026-12-15T19:40:00Z"
+      "textPath": ".cache/papers/2612.22941-v2.text.json",
+      "extractedAt": "2026-12-23T06:14:07Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. Overview of SPAR: scaling native robot control across the full foundation-model pipeline. Top: Without continuous action heads or external tool harnesses, SPAR converts trajectories from 7 real-robot plat- forms and 7 simulation suites into verified JSON ∆EEF dialogues (left), trains an unmodified Qwen3.5/3.8 back- bone through Embodied CPT, Multi-Task + VLM Co-SFT, and Multi-Turn Agentic RL (center), and deploys in real time on simulated and physical dual-arm robots (right). Bottom: SPAR-9B reaches state-of-the-art accuracy on LIBERO in both zero-CoT Non-Think (99.55%) and Think (99.15%) modes, overcomes the OOD and VLM collapse of action-head VLAs and low-CoT collapse of RL-only RUAs, and runs at 92.0 ms/step (> 10 Hz) on a single consumer RTX 5090D GPU.",
+      "caption": "Figure 1. Overview of SPAR: scaling native robot use across the full foundation-model pipeline. Top: With- out continuous action heads or external tool harnesses, SPAR converts trajectories from 7 real-robot platforms and 7 simulation suites into verified JSON ∆EEF dialogues (left), trains an unmodified Qwen3.5/3.8 backbone through Embodied CPT, Multi-Task + VLM Co-SFT, and Multi-Turn Agentic RL (center), and deploys in real time on simulated and physical dual-arm robots (right). Bottom: SPAR-9B reaches state-of-the-art accuracy on LIBERO in both zero-CoT Non-Think (99.55%) and Think (99.15%) modes, overcomes the OOD and VLM collapse of action-head VLAs and low-CoT collapse of RL-only RUAs, and runs at 92.0 ms/step (> 10 Hz) on a single consumer RTX 5090D GPU.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.22941-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22941v1",
+      "path": "assets/papers/2612.22941-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.22941v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 972,
       "height": 528,
       "crop": [
@@ -26267,7 +26267,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -28875,6 +28875,123 @@
         65.0,
         564.25,
         237.71
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.31800": {
+    "arxivId": "2612.31800",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.31800",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31800v1",
+      "version": 1,
+      "pageCount": 28,
+      "textPages": 28,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.31800-v1.text.json",
+      "extractedAt": "2026-12-23T06:13:57Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: We fine-tune SmolVLA sequentially on these tasks using our optimizer: Gram-Skewon. Our optimizer achieves a 62% success rate as opposed to a 37% success rate achieved by AdamW on the last task.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.31800-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31800v1",
+      "page": 2,
+      "version": 1,
+      "width": 816,
+      "height": 181,
+      "crop": [
+        102.0,
+        75.86,
+        510.0,
+        165.8
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.31854": {
+    "arxivId": "2612.31854",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.31854",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31854v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.31854-v1.text.json",
+      "extractedAt": "2026-12-23T06:14:00Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 MXI-RoboICL. (a) Of 24 transition slots, MXI allocates 18 to a single demonstration and up to six to online history. (b) Each wrist image It carries its capture-time camera pose Tt and robot state qt. (c) The strips show the nominal grasp center and inner finger-pad edges on the same pixel scale. The frozen VLM predicts H bimanual action rows. The next decision uses the new observation and execution receipt. Panel (a) shows Stack Bowls. The wrist and execution views show Insert Tubes.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.31854-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31854v1",
+      "page": 2,
+      "version": 1,
+      "width": 905,
+      "height": 503,
+      "crop": [
+        82.41,
+        68.14,
+        534.38,
+        319.5
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.31692": {
+    "arxivId": "2612.31692",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.31692",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31692v1",
+      "version": 1,
+      "pageCount": 31,
+      "textPages": 31,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.31692-v1.text.json",
+      "extractedAt": "2026-12-23T06:14:04Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of FLaME: grounding LLMs in embod- ied reasoning through scene understanding, probabilistic field modeling, counterfactual reasoning, and active sensing. The language encoder embeds scene graph labels.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.31692-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.31692v1",
+      "page": 1,
+      "version": 1,
+      "width": 498,
+      "height": 350,
+      "crop": [
+        314.13,
+        210.62,
+        562.88,
+        385.09
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
