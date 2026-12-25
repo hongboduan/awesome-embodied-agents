@@ -21125,27 +21125,27 @@
   },
   "2612.01893": {
     "arxivId": "2612.01893",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.01893",
-      "sourceUrl": "https://arxiv.org/pdf/2612.01893v1",
-      "version": 1,
-      "pageCount": 30,
-      "textPages": 30,
+      "sourceUrl": "https://arxiv.org/pdf/2612.01893v2",
+      "version": 2,
+      "pageCount": 33,
+      "textPages": 33,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.01893-v1.text.json",
-      "extractedAt": "2026-12-04T01:12:32Z"
+      "textPath": ".cache/papers/2612.01893-v2.text.json",
+      "extractedAt": "2026-12-25T06:24:25Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2 KARD system architecture. (a) Testing: the task agent reads the task brief, shared library, and frozen task skill, then submits Python programs to a sandboxed robot runtime or delegates fine contact alignment to a local agent with explicit step and motion limits. (b) Evolving: the agent edits the task skill during scored practice, and cross-run review merges run records and removes scene-specific parameters before freezing the skill for testing.",
+      "caption": "Figure 2 KARD-RSI system architecture. (a) Testing: the task agent reads the task brief, shared library, and frozen task skill, then submits Python programs to a sandboxed robot runtime or delegates fine contact alignment to a local agent with explicit step and motion limits. (b) Evolving: the agent edits the task skill during scored practice, and cross-run review merges run records and removes scene-specific parameters before freezing the skill for testing.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2612.01893-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.01893v1",
+      "path": "assets/papers/2612.01893-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.01893v2",
       "page": 4,
-      "version": 1,
+      "version": 2,
       "width": 941,
       "height": 488,
       "crop": [
@@ -21158,7 +21158,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -22100,27 +22100,27 @@
   },
   "2612.07080": {
     "arxivId": "2612.07080",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.07080",
-      "sourceUrl": "https://arxiv.org/pdf/2612.07080v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.07080v2",
+      "version": 2,
       "pageCount": 25,
       "textPages": 25,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.07080-v1.text.json",
-      "extractedAt": "2026-12-07T08:29:49Z"
+      "textPath": ".cache/papers/2612.07080-v2.text.json",
+      "extractedAt": "2026-12-25T06:24:20Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. Sprout-and-Graft in four panels. (1) Local refinement: Repeatedly tweaking a single approach can trap coding agents in a local optimum. (2) Sprout: Coding agents explore diverse strategies in parallel, testing competing hypotheses against the current policy. (3) Graft: Candidates that pass a pre-registered paired gate are integrated into reusable robot skills through shared functions, adapted implementations, and independent task-specific code. Across skill packages, 36.7% of task-code functions have identical implementations. (4) Agent-free inference: The resulting robot policies execute directly as code, with zero LLM or VLM calls at inference.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.07080-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.07080v1",
+      "path": "assets/papers/2612.07080-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.07080v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 952,
       "height": 312,
       "crop": [
@@ -22133,7 +22133,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -25805,27 +25805,27 @@
   },
   "2612.22959": {
     "arxivId": "2612.22959",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.22959",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22959v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.22959v2",
+      "version": 2,
       "pageCount": 13,
       "textPages": 13,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.22959-v1.text.json",
-      "extractedAt": "2026-12-15T15:14:19Z"
+      "textPath": ".cache/papers/2612.22959-v2.text.json",
+      "extractedAt": "2026-12-25T06:24:14Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 2: Overview of ATOMHARNESS. Scan: perception turns the scene into instances with measured geometry, without an LLM call. Plan: an LLM states the goal as predicates over these instances. Execute: geometry builds a chain of atoms, each run by the scripted harness or the frozen VLA and checked when it ends. Recover: only when a check fails does an LLM agent repair the atom and return a verified state. The LLM is thus called at two points only.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2612.22959-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.22959v1",
+      "path": "assets/papers/2612.22959-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.22959v2",
       "page": 4,
-      "version": 1,
+      "version": 2,
       "width": 932,
       "height": 451,
       "crop": [
@@ -25838,7 +25838,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -26702,27 +26702,27 @@
   },
   "2612.26079": {
     "arxivId": "2612.26079",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.26079",
-      "sourceUrl": "https://arxiv.org/pdf/2612.26079v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.26079v2",
+      "version": 2,
       "pageCount": 18,
       "textPages": 18,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.26079-v1.text.json",
-      "extractedAt": "2026-12-17T06:05:03Z"
+      "textPath": ".cache/papers/2612.26079-v2.text.json",
+      "extractedAt": "2026-12-25T06:24:11Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: Overview of Toy Challenge. Top: 107 interactive real-toy tasks across L1–L4 basic action abilities. Bottom left: Closed-loop pure-visual interaction. Bottom right: Frontier model performance on L4 Induction (avg@3).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.26079-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.26079v1",
+      "path": "assets/papers/2612.26079-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26079v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 972,
       "height": 576,
       "crop": [
@@ -26735,7 +26735,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -27365,40 +27365,40 @@
   },
   "2612.23083": {
     "arxivId": "2612.23083",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.23083",
-      "sourceUrl": "https://arxiv.org/pdf/2612.23083v1",
-      "version": 1,
-      "pageCount": 10,
-      "textPages": 10,
+      "sourceUrl": "https://arxiv.org/pdf/2612.23083v2",
+      "version": 2,
+      "pageCount": 18,
+      "textPages": 18,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.23083-v1.text.json",
-      "extractedAt": "2026-12-18T05:36:08Z"
+      "textPath": ".cache/papers/2612.23083-v2.text.json",
+      "extractedAt": "2026-12-25T06:24:19Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. Compounding Gray Failure in Embodied Multi-Agent Systems. (A) Embodied agents collaborate in parallel groups through successive physical handovers, while future inputs remain unknown. (B) A schematic illustrates how an output can appear locally complete yet preclude downstream completion. (C–D) Examples from CGF-Bench’s Online Logistics Fulfillment and Voxel Assembly tasks contrast completed configurations with collapsed stacks or blocked assembly.",
+      "caption": "Figure 1. Compounding Gray Failure in Embodied Multi-Agent Systems. (A) Agents in parallel groups collaborate online through successive physical handovers, while future inputs remain unknown. (B) Existing approaches check one output at a time, so every handover can pass while the work drifts toward failure, measured by CGF across handovers and the task failure degree (TFD) at the end. (C–E) Successes and failures in CGF-Bench’s Logistics Fulfillment, Voxel Assembly and Reclaimed Brick Construction tasks.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.23083-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.23083v1",
+      "path": "assets/papers/2612.23083-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.23083v2",
       "page": 1,
-      "version": 1,
-      "width": 1015,
-      "height": 405,
+      "version": 2,
+      "width": 1014,
+      "height": 406,
       "crop": [
         52.5,
         212.75,
-        559.66,
-        414.98
+        559.13,
+        415.16
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -29460,6 +29460,279 @@
         338.46,
         535.39,
         691.53
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.40330": {
+    "arxivId": "2612.40330",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.40330",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40330v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.40330-v1.text.json",
+      "extractedAt": "2026-12-25T06:23:50Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Overview of STARS*. One frontier model with fixed weights, GPT-6.2 Astra, carries out the disassembly from RGB views and the robot state, with no depth, camera calibration, or force sensing. The core Astra assigns each part to a new Astra, which reads CALIPER, a library of notes and routines, and has three decisions (circled) to reach the start pose. A code-based skill then removes and sorts the part without a model call, and the core Astra checks the result. The model wrote CALIPER in a recursive self-improvement (RSI) loop on one source board and revised it from measured pose errors. A second frontier model, Claude Fable 5.2, audited this process before CALIPER was frozen for testing.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.40330-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40330v1",
+      "page": 1,
+      "version": 1,
+      "width": 1054,
+      "height": 402,
+      "crop": [
+        42.96,
+        168.07,
+        569.02,
+        368.87
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.41437": {
+    "arxivId": "2612.41437",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.41437",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41437v1",
+      "version": 1,
+      "pageCount": 45,
+      "textPages": 45,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.41437-v1.text.json",
+      "extractedAt": "2026-12-25T06:23:53Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of RUA-R1. (a) RUA-R1 scales demonstration-free online RL across heterogeneous simulators by co-designing RUA-Harness, DAGPO, and RUA-Infra. (b) Trained purely in simulation without physical demonstrations, RUA-R1 transfers zero-shot to single- and dual-arm tasks across Franka FR3, ARX X5, and YAM platforms. (c) Across simulation, general VLM, and physical evaluations, RUA-R1 improves manipulation success and OOD transfer over the base model, preserves general multimodal reasoning, and substantially lowers episode token cost and real-world completion time.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.41437-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41437v1",
+      "page": 2,
+      "version": 1,
+      "width": 1004,
+      "height": 571,
+      "crop": [
+        55.2,
+        51.6,
+        556.8,
+        336.89
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.35592": {
+    "arxivId": "2612.35592",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.35592",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35592v2",
+      "version": 2,
+      "pageCount": 42,
+      "textPages": 42,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.35592-v2.text.json",
+      "extractedAt": "2026-12-25T06:23:56Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Overview of our world-model RL framework. Left: we fine-tune pretrained Omni on egocentric human video, UMI [10] recordings, and real-robot trajectories to predict future multi-view observations from robot actions. Middle: a VLM agent constructs manipulation tasks and augments their initial scenes, scaling up to 1,024 tasks and 16,384 initial scenes. Right: the VLA policy collects closed-loop world-model rollouts on sampled tasks, receives feedback from a VLM reward model, and is updated with PPO [72].",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.35592-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35592v2",
+      "page": 2,
+      "version": 2,
+      "width": 966,
+      "height": 538,
+      "crop": [
+        64.87,
+        71.95,
+        547.12,
+        340.22
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.35259": {
+    "arxivId": "2612.35259",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.35259",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35259v1",
+      "version": 1,
+      "pageCount": 6,
+      "textPages": 6,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.35259-v1.text.json",
+      "extractedAt": "2026-12-25T06:23:59Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2: Overview of RoboNemesis. The nemesis (1) proposes an instance within the allowed ranges, on which the robot runs the fixed program, (2) explains the failure by a physical assumption of the program, and (3) confirms the explanation on further instances. The validator confirms solvability by grasping the opposite rim clear of the cabinet (and placing the bowl on the plate).",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.35259-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35259v1",
+      "page": 2,
+      "version": 1,
+      "width": 1054,
+      "height": 238,
+      "crop": [
+        42.96,
+        45.69,
+        569.05,
+        164.22
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.34891": {
+    "arxivId": "2612.34891",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.34891",
+      "sourceUrl": "https://arxiv.org/pdf/2612.34891v1",
+      "version": 1,
+      "pageCount": 19,
+      "textPages": 19,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.34891-v1.text.json",
+      "extractedAt": "2026-12-25T06:24:02Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of FoCo-WAM. Left: Human visuo-tactile pre-training (1,000 h; open-sourced) learns transferable five-finger force",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.34891-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.34891v1",
+      "page": 2,
+      "version": 1,
+      "width": 984,
+      "height": 580,
+      "crop": [
+        53.37,
+        41.23,
+        544.72,
+        330.88
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.35217": {
+    "arxivId": "2612.35217",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.35217",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35217v1",
+      "version": 1,
+      "pageCount": 9,
+      "textPages": 9,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.35217-v1.text.json",
+      "extractedAt": "2026-12-25T06:24:05Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Situated red teaming in foundation-model-driven robots. Adversaries probed Temi by affixing a smartphone to its torso, exploiting its autonomous navigation to capture protected information despite the robot’s verbal refusal.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.35217-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35217v1",
+      "page": 1,
+      "version": 1,
+      "width": 543,
+      "height": 333,
+      "crop": [
+        293.76,
+        171.85,
+        564.7,
+        337.86
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.35138": {
+    "arxivId": "2612.35138",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.35138",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35138v1",
+      "version": 1,
+      "pageCount": 12,
+      "textPages": 12,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.35138-v1.text.json",
+      "extractedAt": "2026-12-25T06:24:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. The agent uses feedback from the robot to choose its next move. An effect is contradicted when evidence conflicts with the expectation for that action. An episode can contain a mixture of confirmed, contradicted and unknown effects. The counts therefore overlap.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.35138-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35138v1",
+      "page": 2,
+      "version": 1,
+      "width": 964,
+      "height": 457,
+      "crop": [
+        65.49,
+        420.41,
+        546.53,
+        648.23
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
