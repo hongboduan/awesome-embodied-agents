@@ -1171,27 +1171,27 @@
   },
   "2610.02204": {
     "arxivId": "2610.02204",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.02204",
-      "sourceUrl": "https://arxiv.org/pdf/2610.02204v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2610.02204v2",
+      "version": 2,
       "pageCount": 17,
       "textPages": 17,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.02204-v1.text.json",
-      "extractedAt": "2026-10-12T06:07:28Z"
+      "textPath": ".cache/papers/2610.02204-v2.text.json",
+      "extractedAt": "2026-12-26T06:09:28Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 1. RPG constructs simulation practice tasks from an offline dataset to develop and refine reusable robot skills. In Reconstruct, an agent identifies manipulation capabilities from an offline dataset and constructs related practice tasks in simulation. In Practice, agents use execution feedback to revise shared skills and the system prompt, then validate the changes across tasks before retaining them. Skill revisions can benefit other tasks that use the same library. In Go Real, the improved system is calibrated and frozen for deployment on the physical robot. The bottom panel shows qualitative examples of real-world deployment. Quantitative evaluation is conducted on the three tasks reported in Sec. IV-E.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.02204-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.02204v1",
+      "path": "assets/papers/2610.02204-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.02204v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 1016,
       "height": 731,
       "crop": [
@@ -1204,7 +1204,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -1756,40 +1756,40 @@
   },
   "2609.35575": {
     "arxivId": "2609.35575",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.35575",
-      "sourceUrl": "https://arxiv.org/pdf/2609.35575v2",
-      "version": 2,
-      "pageCount": 33,
-      "textPages": 33,
+      "sourceUrl": "https://arxiv.org/pdf/2609.35575v3",
+      "version": 3,
+      "pageCount": 11,
+      "textPages": 11,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.35575-v2.text.json",
-      "extractedAt": "2026-10-12T08:02:11Z"
+      "textPath": ".cache/papers/2609.35575-v3.text.json",
+      "extractedAt": "2026-12-26T06:09:30Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2 Overview of the F4R architecture. (A) An initial policy is deployed in the real world to collect failure trajectories and task-relevant observations. (B) F4R reconstructs the failure scene in two stages. The resulting PBR meshes drive physical simulation, while the aligned Gaussians enable photorealistic rendering. (C) The policy first acquires corrective behaviors through failure-conditioned sim-real co-training and then improves them through targeted RL in the reconstructed environments. (D) The refined policy is redeployed and discovers new failure cases, closing the real-to-sim-to-real learning loop.",
+      "caption": "Figure 2 Overview of the F4R architecture. (A) An initial policy is deployed in the real world to collect failure trajectories and task-relevant observations. (B) F4R reconstructs the failure scene at two levels. The resulting PBR meshes drive physical simulation, while the aligned Gaussians enable photorealistic rendering. (C) The policy first acquires corrective behaviors through failure-conditioned sim-real co-training and then improves them through targeted RL in the reconstructed environments. (D) The refined policy is redeployed and discovers new failure cases, closing the real-to-sim-to-real learning loop.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2609.35575-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.35575v2",
-      "page": 4,
-      "version": 2,
+      "path": "assets/papers/2609.35575-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.35575v3",
+      "page": 3,
+      "version": 3,
       "width": 966,
       "height": 484,
       "crop": [
         64.87,
-        57.78,
-        547.12,
-        299.08
+        57.75,
+        547.14,
+        299.09
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -17491,40 +17491,40 @@
   },
   "2609.02653": {
     "arxivId": "2609.02653",
-    "version": 3,
+    "version": 4,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.02653",
-      "sourceUrl": "https://arxiv.org/pdf/2609.02653v3",
-      "version": 3,
-      "pageCount": 20,
-      "textPages": 20,
+      "sourceUrl": "https://arxiv.org/pdf/2609.02653v4",
+      "version": 4,
+      "pageCount": 16,
+      "textPages": 16,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.02653-v3.text.json",
-      "extractedAt": "2026-11-18T07:40:28Z"
+      "textPath": ".cache/papers/2609.02653-v4.text.json",
+      "extractedAt": "2026-12-26T06:09:34Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Fig. 1. Motivation and overview of HINT (Human-INTent INcepTion). (a) Human manipulation strategies that inspire HINT: humans identify the intended target before acting, track it throughout motion, and maintain target-focused attention during interaction. (b) HINT translates these strategies into semantic reasoning at manipulation-pattern transitions, continuous target tracking between transitions, and spatial-intent injection into the action policy via visual highlighting and an attention prior. (c) HINT is evaluated under unseen semantic-compositional variations in objects, layouts, colors, and instructions.",
+      "caption": "Fig. 1. Overview of HINT. (Left) HINT draws inspiration from human visuomotor behavior, where people identify the intended target before acting and maintain visual attention on it throughout the interaction. (Middle) HINT combines slow-fast intent management with grounded intent steering for efficient agent-policy coordination. The slow agent determines the subtask and target, while the fast agent monitors execution and maintains target grounding. The resulting target masks steer the policy through visual highlighting and attention biasing. (Right) HINT improves target selection and task execution across sorting, spelling, and insertion tasks under distribution shifts. A policy trained on fruit and vegetables also sorts kitchenware and garbage.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2609.02653-v3.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.02653v3",
+      "path": "assets/papers/2609.02653-v4.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.02653v4",
       "page": 1,
-      "version": 3,
-      "width": 1012,
-      "height": 593,
+      "version": 4,
+      "width": 1032,
+      "height": 582,
       "crop": [
-        53.04,
-        193.52,
-        558.95,
-        489.84
+        48.0,
+        199.51,
+        563.99,
+        490.07
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 3,
+      "version": 4,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -29733,6 +29733,357 @@
         420.41,
         546.53,
         648.23
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.40783": {
+    "arxivId": "2612.40783",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.40783",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40783v1",
+      "version": 1,
+      "pageCount": 11,
+      "textPages": 11,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.40783-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:36Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 Overview of Obs2Act on the lemon-in-drawer task. (a) The agent decomposes the language instruction into ordered subtasks. (b) Each subtask is executed using Tool Library calls and Experience Memory guidance, where an evolved perception tool replaces a multi-step raw query chain with a single call. (c) Completing each subtask writes a structured Blackboard record 𝑟𝑖that downstream subtasks receive in place of the full multi-turn transcript. (d) After the episode, retrospective review consolidates recurring routines into validated tools and attributes each failure either to a tool defect for repair or to an upstream strategic lesson. In the illustrated episode, an insufficient drawer opening in subtask 1 caused placement failure in subtask 3, routing the lesson “open the drawer wider” into the Experience Memory.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.40783-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40783v1",
+      "page": 4,
+      "version": 1,
+      "width": 938,
+      "height": 516,
+      "crop": [
+        71.92,
+        71.95,
+        540.08,
+        329.13
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.40532": {
+    "arxivId": "2612.40532",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.40532",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40532v1",
+      "version": 1,
+      "pageCount": 40,
+      "textPages": 40,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.40532-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:40Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 WEDex. (a) At each decision the model receives three camera images and a text state report and replies with tool calls; the harness checks each motion against the robot’s model and limits, carries it out and reports what was measured. The images, reply and report are from decision 59 of the only successful trial of serving bread with tongs, as the right hand lowers the bread toward the plate. (b) Success rate per model over 33 tasks with 10 trials each, and the number of tasks solved at least once and in all ten.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.40532-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40532v1",
+      "page": 1,
+      "version": 1,
+      "width": 875,
+      "height": 362,
+      "crop": [
+        79.04,
+        488.2,
+        516.24,
+        668.58
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.41457": {
+    "arxivId": "2612.41457",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.41457",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41457v1",
+      "version": 1,
+      "pageCount": 74,
+      "textPages": 74,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.41457-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:44Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Scene graphs, from visual relations to world-state abstractions. The same living room in four graphs, each object in one color throughout. (a) A graph of one photograph; (b) a graph of the room that agrees across two cameras; (c) the graph after a person enters and the mug moves to the shelf (dotted arrow), with the stale edge dashed and the new edges thick; (d) the graph 𝐺𝑡at time 𝑡as the state over which a robot plans.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.41457-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41457v1",
+      "page": 1,
+      "version": 1,
+      "width": 966,
+      "height": 886,
+      "crop": [
+        64.87,
+        203.34,
+        547.14,
+        645.71
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.40075": {
+    "arxivId": "2612.40075",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.40075",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40075v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.40075-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:46Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Snapshots of all 20 QuickGameBench games, captured mid-episode from each game’s oracle run (768 × 768 canvas). Detailed mechanics, input modalities, time limits, and scoring goals are listed in Appendix A (Table A1).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.40075-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.40075v1",
+      "page": 3,
+      "version": 1,
+      "width": 604,
+      "height": 566,
+      "crop": [
+        155.23,
+        45.84,
+        456.77,
+        328.42
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.38897": {
+    "arxivId": "2612.38897",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.38897",
+      "sourceUrl": "https://arxiv.org/pdf/2612.38897v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.38897-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:51Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2: Overview of Adaptive Peak-Canvas (APC). (1) Adaptive temporal allocation. APC allocates P-windows according to the motion demand estimated from codec bit costs. In the example, three I-anchors and four P-canvases meet the seven-canvas budget, while OV2.0 Readiness uses five canvases. (2) Per-window peak selection. For each source-grid location q, APC selects the highest-scoring frame t⋆",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.38897-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.38897v1",
+      "page": 5,
+      "version": 1,
+      "width": 1095,
+      "height": 636,
+      "crop": [
+        48.61,
+        98.62,
+        596.0,
+        416.42
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.38342": {
+    "arxivId": "2612.38342",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.38342",
+      "sourceUrl": "https://arxiv.org/pdf/2612.38342v1",
+      "version": 1,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.38342-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:54Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 Code-Only-as-Policy pairs discrete skills with LLM-driven self-improvement for urban naviga- tion. Because most sidewalk motions are continuous and permissible, CoCo focuses discrete skills on excluding inadmissible actions while a coding agent covers common and corner cases via paired replays. Here skills combine without online LLM calls to pass a group, yield to a cyclist and stop at red (+n counts active skills), outperforming Qwen3.8-27B with Plan by 2.10× at 27% compute and reaching 89.8% on outdoor PointBench.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.38342-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.38342v1",
+      "page": 1,
+      "version": 1,
+      "width": 911,
+      "height": 663,
+      "crop": [
+        64.34,
+        104.63,
+        519.09,
+        435.84
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.37035": {
+    "arxivId": "2612.37035",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.37035",
+      "sourceUrl": "https://arxiv.org/pdf/2612.37035v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.37035-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:55Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. TouchICL framework. (a) CCC selects intervals by coverage gain per token, retaining more endpoints near contact transitions. (b) ARG uses the selected clips, live observations, and execution history to guide the frozen VLM’s choice of coarse or fine motion. (c) During fine motion, a local monitor matches live touch against full-rate demonstrations and interrupts anomalous chunks. The VLM can select a skill proactively and must do so after an interruption. R1–R4 illustrate skills from the evolving library.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.37035-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.37035v1",
+      "page": 4,
+      "version": 1,
+      "width": 1018,
+      "height": 586,
+      "crop": [
+        51.6,
+        46.56,
+        560.41,
+        339.2
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.36513": {
+    "arxivId": "2612.36513",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.36513",
+      "sourceUrl": "https://arxiv.org/pdf/2612.36513v1",
+      "version": 1,
+      "pageCount": 10,
+      "textPages": 10,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.36513-v1.text.json",
+      "extractedAt": "2026-12-26T06:09:59Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: TempoPlan at a glance: laboratory platforms and tasks, the development-to-test workflow, and success rates on unseen layouts. Each agent runs 890 episodes across 11 tasks. Bars show task macro-averages.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.36513-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.36513v1",
+      "page": 2,
+      "version": 1,
+      "width": 1033,
+      "height": 707,
+      "crop": [
+        48.0,
+        48.0,
+        564.0,
+        400.81
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.37522": {
+    "arxivId": "2612.37522",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.37522",
+      "sourceUrl": "https://arxiv.org/pdf/2612.37522v1",
+      "version": 1,
+      "pageCount": 92,
+      "textPages": 92,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.37522-v1.text.json",
+      "extractedAt": "2026-12-26T06:10:04Z"
+    },
+    "figure": {
+      "kind": "page-preview",
+      "caption": "论文 PDF 第 1 页预览；未自动定位可靠框架图。",
+      "figureLabel": null,
+      "selection": "automatic-fallback",
+      "path": "assets/papers/2612.37522-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.37522v1",
+      "page": 1,
+      "version": 1,
+      "width": 1224,
+      "height": 1584,
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
