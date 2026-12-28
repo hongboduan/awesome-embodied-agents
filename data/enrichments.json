@@ -4291,13 +4291,41 @@
   },
   "2610.18822": {
     "arxivId": "2610.18822",
-    "version": 1,
-    "lastPdfAttempt": {
-      "version": 1,
-      "at": "2026-12-23T06:14:25Z",
-      "status": "failed",
-      "extractionFingerprint": "3ab234daa08f83f5",
-      "error": "ValueError"
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2610.18822",
+      "sourceUrl": "https://arxiv.org/pdf/2610.18822v2",
+      "version": 2,
+      "pageCount": 30,
+      "textPages": 30,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2610.18822-v2.text.json",
+      "extractedAt": "2026-12-28T06:54:54Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of EgoMatrix. Starting from monocular egocentric human videos, EgoMatrix performs contact-aware hand-object reconstruction, dexterous manipulation transfer via retargeting and RL, and physi- cally faithful robot observation synthesis. It produces robot trajectories executable on real hardware and syn- chronized observation videos, with the same trajectories transferable to diverse, task-compatible backgrounds.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2610.18822-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.18822v2",
+      "page": 1,
+      "version": 2,
+      "width": 746,
+      "height": 363,
+      "crop": [
+        119.82,
+        202.73,
+        492.17,
+        383.87
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
   "2610.17326": {
@@ -5745,27 +5773,27 @@
   },
   "2610.10384": {
     "arxivId": "2610.10384",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.10384",
-      "sourceUrl": "https://arxiv.org/pdf/2610.10384v1",
-      "version": 1,
-      "pageCount": 31,
-      "textPages": 31,
+      "sourceUrl": "https://arxiv.org/pdf/2610.10384v2",
+      "version": 2,
+      "pageCount": 40,
+      "textPages": 40,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.10384-v1.text.json",
-      "extractedAt": "2026-10-16T09:08:52Z"
+      "textPath": ".cache/papers/2610.10384-v2.text.json",
+      "extractedAt": "2026-12-28T06:54:55Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1 Overview of OpenViTac. OpenViTac establishes a unified benchmark for visuo-tactile manipulation, spanning four complementary capability dimensions: physical-property perception, fragility-aware interaction, contact-rich manipulation, and precision manipulation. It provides task-corresponding simulation and real-world settings with aligned assets, supports multiple gripper configurations and tactile sensors, and enables consistent evaluation of visuo-tactile policies across both domains.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.10384-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.10384v1",
+      "path": "assets/papers/2610.10384-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.10384v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 1063,
       "height": 704,
       "crop": [
@@ -5778,7 +5806,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -16937,7 +16965,7 @@
     },
     "lastPdfAttempt": {
       "version": 2,
-      "at": "2026-12-23T06:14:22Z",
+      "at": "2026-12-28T06:55:00Z",
       "status": "failed",
       "extractionFingerprint": "3ab234daa08f83f5",
       "error": "http-404"
@@ -18777,7 +18805,7 @@
     },
     "lastPdfAttempt": {
       "version": 2,
-      "at": "2026-12-23T06:14:19Z",
+      "at": "2026-12-28T06:54:57Z",
       "status": "failed",
       "extractionFingerprint": "3ab234daa08f83f5",
       "error": "http-404"
@@ -25220,27 +25248,27 @@
   },
   "2612.18550": {
     "arxivId": "2612.18550",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.18550",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18550v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.18550v2",
+      "version": 2,
       "pageCount": 59,
       "textPages": 59,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.18550-v1.text.json",
-      "extractedAt": "2026-12-14T05:48:06Z"
+      "textPath": ".cache/papers/2612.18550-v2.text.json",
+      "extractedAt": "2026-12-28T06:54:47Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. EmbodiChain system architecture. Green arrows denote data and observations, and blue arrows denote commands and updates. Dashed purple arrows indicate policy gradients. The dashed brown path represents the proposed feedback loop from physical deployment.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.18550-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.18550v1",
+      "path": "assets/papers/2612.18550-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.18550v2",
       "page": 5,
-      "version": 1,
+      "version": 2,
       "width": 966,
       "height": 598,
       "crop": [
@@ -25253,7 +25281,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
