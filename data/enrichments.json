@@ -1327,27 +1327,27 @@
   },
   "2609.39018": {
     "arxivId": "2609.39018",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.39018",
-      "sourceUrl": "https://arxiv.org/pdf/2609.39018v1",
-      "version": 1,
-      "pageCount": 20,
-      "textPages": 20,
+      "sourceUrl": "https://arxiv.org/pdf/2609.39018v2",
+      "version": 2,
+      "pageCount": 24,
+      "textPages": 24,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.39018-v1.text.json",
-      "extractedAt": "2026-10-12T08:54:39Z"
+      "textPath": ".cache/papers/2609.39018-v2.text.json",
+      "extractedAt": "2026-12-29T07:21:22Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. URAI overview. (a) A programming agent writes and validates reusable and task-specific tools. An execution agent selects tools from observations and feedback, while a shared GUI/API backend grounds, checks, and executes multi-phase motions locally. Fading outlines in the demonstration-video frames indicate earlier arm poses within one tool call. (b) Decision boundaries: direct control queries the model for each end-effector command; Code as Policies delegates subsequent decisions to generated code, which may query perception; URAI returns control to the agent between tool executions.",
       "figureLabel": "Figure 1",
       "selection": "source-hint",
-      "path": "assets/papers/2609.39018-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.39018v1",
+      "path": "assets/papers/2609.39018-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.39018v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 966,
       "height": 534,
       "crop": [
@@ -1360,7 +1360,7 @@
     "extractionFingerprint": "4a2bfa93464262c7",
     "ai": {
       "status": "editorial-preserved",
-      "version": 1,
+      "version": 2,
       "message": "人工内容保留。"
     }
   },
@@ -8737,27 +8737,27 @@
   },
   "2610.24177": {
     "arxivId": "2610.24177",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2610.24177",
-      "sourceUrl": "https://arxiv.org/pdf/2610.24177v1",
-      "version": 1,
-      "pageCount": 33,
-      "textPages": 33,
+      "sourceUrl": "https://arxiv.org/pdf/2610.24177v2",
+      "version": 2,
+      "pageCount": 44,
+      "textPages": 44,
       "textTruncated": false,
-      "textPath": ".cache/papers/2610.24177-v1.text.json",
-      "extractedAt": "2026-10-20T04:59:28Z"
+      "textPath": ".cache/papers/2610.24177-v2.text.json",
+      "extractedAt": "2026-12-29T07:22:00Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1: Enabling long-horizon exploration with a video planner. Left: Random exploration struggles to reach later stages of long-horizon tasks that require specific sequences of actions. Right: The video planner guides exploration. As the V2A model learns from achieved transitions, the agent follows the plan more accurately and reaches progressively later stages of the task. These new transitions further improve the model, eventually enabling the agent to execute the full plan.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2610.24177-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2610.24177v1",
+      "path": "assets/papers/2610.24177-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.24177v2",
       "page": 3,
-      "version": 1,
+      "version": 2,
       "width": 816,
       "height": 263,
       "crop": [
@@ -8770,7 +8770,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -17480,40 +17480,40 @@
   },
   "2611.19274": {
     "arxivId": "2611.19274",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2611.19274",
-      "sourceUrl": "https://arxiv.org/pdf/2611.19274v1",
-      "version": 1,
-      "pageCount": 22,
-      "textPages": 22,
+      "sourceUrl": "https://arxiv.org/pdf/2611.19274v2",
+      "version": 2,
+      "pageCount": 5,
+      "textPages": 5,
       "textTruncated": false,
-      "textPath": ".cache/papers/2611.19274-v1.text.json",
-      "extractedAt": "2026-11-18T07:40:15Z"
+      "textPath": ".cache/papers/2611.19274-v2.text.json",
+      "extractedAt": "2026-12-29T07:21:53Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. One chain of chore T1 (instrument count before closure): five sub-tasks in one simulation with no reset, after two unscored warm-ups. Top: a scripted robot passes all five (frames from an earlier scene version, before the KEEP card). Arrows: what the next sub-task takes from the scene or the picture: V a trolley pose, C a choice the robot made, P what the last step placed. The first link is also F, a fact shown once (a KEEP card in the first picture of T1.01 names the forceps to leave). Bottom: first results, 15 of 60 planned runs. Each row is a chore and start state, each group of chips a model at high effort, each chip a sub-task T#.01 to T#.05. Chores T1 and T10 ran from both start states and T3 from start 0, one run per cell.",
+      "caption": "Figure 1: HospitalBench in one look. (A) Ten chores of five chained steps each, where T#.0k is step k and step 1 is guided. (B) The scripted robot passes all five steps of T1, while Opus 5.5 fails step 2. (C) Where the failed chains first break (pale bar: guided step 1) and why (orange: rule tags, red: the person rule).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2611.19274-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2611.19274v1",
+      "path": "assets/papers/2611.19274-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2611.19274v2",
       "page": 1,
-      "version": 1,
-      "width": 892,
-      "height": 201,
+      "version": 2,
+      "width": 1033,
+      "height": 699,
       "crop": [
-        111.47,
-        445.86,
-        556.87,
-        545.92
+        48.0,
+        185.63,
+        564.01,
+        534.86
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -27471,27 +27471,27 @@
   },
   "2612.26417": {
     "arxivId": "2612.26417",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.26417",
-      "sourceUrl": "https://arxiv.org/pdf/2612.26417v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2612.26417v3",
+      "version": 3,
       "pageCount": 23,
       "textPages": 23,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.26417-v2.text.json",
-      "extractedAt": "2026-12-22T06:51:31Z"
+      "textPath": ".cache/papers/2612.26417-v3.text.json",
+      "extractedAt": "2026-12-29T07:21:26Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. Physical problem solving as a source of experience. The instruction names neither the object nor its destination. Once the robot lifts the toast, the drawing prompts the model to replace the remaining clearing steps with a plan to put the apple in the basket. XR-Harness preserves the link between this observation, the plan revision, the ensuing motion, and the visual confirmation of success. The dashed arrow indicates a potential use of such traces in training future models.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.26417-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.26417v2",
+      "path": "assets/papers/2612.26417-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.26417v3",
       "page": 2,
-      "version": 2,
+      "version": 3,
       "width": 996,
       "height": 619,
       "crop": [
@@ -27504,7 +27504,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "editorial-preserved",
-      "version": 2,
+      "version": 3,
       "message": "人工内容保留。"
     }
   },
@@ -29577,27 +29577,27 @@
   },
   "2612.35592": {
     "arxivId": "2612.35592",
-    "version": 2,
+    "version": 3,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.35592",
-      "sourceUrl": "https://arxiv.org/pdf/2612.35592v2",
-      "version": 2,
+      "sourceUrl": "https://arxiv.org/pdf/2612.35592v3",
+      "version": 3,
       "pageCount": 42,
       "textPages": 42,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.35592-v2.text.json",
-      "extractedAt": "2026-12-25T06:23:56Z"
+      "textPath": ".cache/papers/2612.35592-v3.text.json",
+      "extractedAt": "2026-12-29T07:21:51Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1 Overview of our world-model RL framework. Left: we fine-tune pretrained Omni on egocentric human video, UMI [10] recordings, and real-robot trajectories to predict future multi-view observations from robot actions. Middle: a VLM agent constructs manipulation tasks and augments their initial scenes, scaling up to 1,024 tasks and 16,384 initial scenes. Right: the VLA policy collects closed-loop world-model rollouts on sampled tasks, receives feedback from a VLM reward model, and is updated with PPO [72].",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.35592-v2.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.35592v2",
+      "path": "assets/papers/2612.35592-v3.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.35592v3",
       "page": 2,
-      "version": 2,
+      "version": 3,
       "width": 966,
       "height": 538,
       "crop": [
@@ -29610,7 +29610,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 2,
+      "version": 3,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -30541,6 +30541,279 @@
         66.0,
         559.48,
         325.0
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.43096": {
+    "arxivId": "2612.43096",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.43096",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43096v1",
+      "version": 1,
+      "pageCount": 15,
+      "textPages": 15,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.43096-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:28Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. The framework. Agent2Body, our operating platform, connects an off-the-shelf CLI agent to SONIC, an off-the-shelf whole-body controller. The agent sends one command at a time. Agent2Body turns it into continuous motion through SONIC and answers with images and a receipt. The bottom row shows a real exchange from the task in Figure 1. Distances are in millimeters, in the order forward, left, up, measured from the midpoint between the ankles.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.43096-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43096v1",
+      "page": 3,
+      "version": 1,
+      "width": 997,
+      "height": 355,
+      "crop": [
+        49.44,
+        61.06,
+        547.45,
+        238.25
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.43021": {
+    "arxivId": "2612.43021",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.43021",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43021v1",
+      "version": 1,
+      "pageCount": 27,
+      "textPages": 27,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.43021-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:32Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of the MidRobo framework. (1) Four-pillar open-source corpus combining embodied trajectories (E), online failure reflections (R), spatial-visual QA (U), and code (C). (2) Trajectory-to-loop compilation (CaP Block vs. per-step actions), dual-gate physics/VLM verification, and state-aware thinking dropout. (3) Closed-loop coding agent alternating looped transit with visual feedback, alongside frozen-weight dual-arm whiteboard execution at top right (Appendix B).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.43021-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43021v1",
+      "page": 2,
+      "version": 1,
+      "width": 980,
+      "height": 561,
+      "crop": [
+        50.45,
+        58.64,
+        539.87,
+        338.92
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.42494": {
+    "arxivId": "2612.42494",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.42494",
+      "sourceUrl": "https://arxiv.org/pdf/2612.42494v1",
+      "version": 1,
+      "pageCount": 6,
+      "textPages": 6,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.42494-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1: System architecture of CAFE.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.42494-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.42494v1",
+      "page": 4,
+      "version": 1,
+      "width": 490,
+      "height": 406,
+      "crop": [
+        73.81,
+        49.52,
+        318.24,
+        252.4
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.41662": {
+    "arxivId": "2612.41662",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.41662",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41662v1",
+      "version": 1,
+      "pageCount": 21,
+      "textPages": 21,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.41662-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:38Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Skill reuse through parameter binding in RUA. A persistent Python session holds 3D targets from camera views and reusable tools. When the robot cannot reach a pose for placing a toy car, the planner makes gripper pitch adjustable. Later in the same RoboDojo episode, it reuses deposit to place two action cameras in the blue bin. The bindings θ1 and θ2 specify different arms, target positions, and yaw angles. Both calls verify arrival at the release pose before opening the gripper.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.41662-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41662v1",
+      "page": 4,
+      "version": 1,
+      "width": 932,
+      "height": 459,
+      "crop": [
+        64.87,
+        64.86,
+        530.42,
+        293.91
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.41960": {
+    "arxivId": "2612.41960",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.41960",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41960v1",
+      "version": 1,
+      "pageCount": 10,
+      "textPages": 10,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.41960-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:41Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. Left: information flow of PR-deadline (schematic). Plans returned by the slow planner are cached; the teal bracket marks the prefetched prefix, whose length is chosen from lookahead accuracy, time left and latency (dashed: not yet requested). The next cached subgoal is re-grounded on the current image when adopted. The prefetch trigger (Eq. (1)) fires once the current subtask could end before a request issued now returns, which for long latencies can be at the start of a subtask. Right: test episode 5 of ButtonUnmaskSwap at L = 6 s, replayed step-identically. One request at 6.05 s prefetches subgoals 1–4; the containers swap while it is in flight; when subgoal 2 is adopted at 17.45 s its stored target (×) is the wrong container and re-grounding on the current image (◦) finds the right one. The policy-camera views show the cached and refreshed target coordinates; the side view provides scene context.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.41960-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41960v1",
+      "page": 2,
+      "version": 1,
+      "width": 1054,
+      "height": 382,
+      "crop": [
+        42.96,
+        44.54,
+        569.06,
+        235.05
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.41945": {
+    "arxivId": "2612.41945",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.41945",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41945v1",
+      "version": 1,
+      "pageCount": 7,
+      "textPages": 7,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.41945-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:44Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 3. ImiAgent overview. (A) Offline, the agent practices, reflects on its rollouts, and revises its harness; a candidate is promoted only if it improves on held-out layouts, and lessons are stored in the codebook B. (B) Online, the frozen model runs under the pinned harness, querying demonstrations and geometric evidence tools before each validated action. The tool trace is illustrative.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.41945-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41945v1",
+      "page": 3,
+      "version": 1,
+      "width": 1054,
+      "height": 572,
+      "crop": [
+        42.96,
+        48.0,
+        569.13,
+        333.96
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.43759": {
+    "arxivId": "2612.43759",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.43759",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43759v1",
+      "version": 1,
+      "pageCount": 36,
+      "textPages": 36,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.43759-v1.text.json",
+      "extractedAt": "2026-12-29T07:21:48Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 Representative experimental recordings, workflow annotation and root cause analysis. (a–h) Ego- centric recordings captured using LabOS [10] across eight laboratory activities: PCR master mix preparation, white graphite exfoliation, flame-assisted post-transformation preparation, mammalian cell culture, Ni-NTA pro- tein purification, animal tissue handling, bacterial plating and multiwell spleen tissue handling. (i) Structured annotations of a mouse Glut1-flox genotyping workflow capture procedural descriptions, temporal boundaries, deviations and the experimental outcome. (j) Root cause analysis as a use case for LabWM. An offline video analysis following the LabWM reasoning framework traced three negative plasmid DNA concentration read- ings to the instrument’s reference setting. The suspected reference error agreed with the operator’s diagnosis, and both samples yielded positive readings after the reference was changed.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.43759-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.43759v1",
+      "page": 5,
+      "version": 1,
+      "width": 1005,
+      "height": 888,
+      "crop": [
+        56.04,
+        35.74,
+        558.28,
+        479.06
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
