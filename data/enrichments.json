@@ -3121,40 +3121,40 @@
   },
   "2609.19138": {
     "arxivId": "2609.19138",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.19138",
-      "sourceUrl": "https://arxiv.org/pdf/2609.19138v1",
-      "version": 1,
-      "pageCount": 32,
-      "textPages": 32,
+      "sourceUrl": "https://arxiv.org/pdf/2609.19138v2",
+      "version": 2,
+      "pageCount": 50,
+      "textPages": 50,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.19138-v1.text.json",
-      "extractedAt": "2026-10-13T06:52:50Z"
+      "textPath": ".cache/papers/2609.19138-v2.text.json",
+      "extractedAt": "2026-12-30T06:46:37Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 2 Overall architecture of GPT-Policy. The task instruction, current state, task references, and interaction history are combined with shared instructions and tool schemas to form the VLM input. A fixed VLM selects tool requests, which constrained robot tools execute. Returned observations and execution feedback update the context for the next decision. The images illustrate inputs from different experimental conditions.",
+      "caption": "Figure 2 Overview of the GPT-Policy framework. Given a task instruction and demonstrations, a context compiler builds structured references. (I–II) A frozen VLM uses references, live observations, and history to select one tool call per turn. We integrate two key modules: geometric grounding triangulates stationary features from calibrated wrist-camera views (III-a), while action chunking lets the VLM plan sequences of end-effector waypoints (III-b). (IV) Execution adapters validate and retime trajectories, then return feedback for the next decision.",
       "figureLabel": "Figure 2",
       "selection": "automatic",
-      "path": "assets/papers/2609.19138-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.19138v1",
+      "path": "assets/papers/2609.19138-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.19138v2",
       "page": 4,
-      "version": 1,
-      "width": 990,
-      "height": 541,
+      "version": 2,
+      "width": 954,
+      "height": 615,
       "crop": [
-        56.74,
-        45.92,
-        551.19,
-        315.88
+        70.13,
+        58.04,
+        546.9,
+        365.22
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -17519,27 +17519,27 @@
   },
   "2609.02653": {
     "arxivId": "2609.02653",
-    "version": 4,
+    "version": 5,
     "pdf": {
       "status": "extracted",
       "arxivId": "2609.02653",
-      "sourceUrl": "https://arxiv.org/pdf/2609.02653v4",
-      "version": 4,
+      "sourceUrl": "https://arxiv.org/pdf/2609.02653v5",
+      "version": 5,
       "pageCount": 16,
       "textPages": 16,
       "textTruncated": false,
-      "textPath": ".cache/papers/2609.02653-v4.text.json",
-      "extractedAt": "2026-12-26T06:09:34Z"
+      "textPath": ".cache/papers/2609.02653-v5.text.json",
+      "extractedAt": "2026-12-30T06:46:40Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 1. Overview of HINT. (Left) HINT draws inspiration from human visuomotor behavior, where people identify the intended target before acting and maintain visual attention on it throughout the interaction. (Middle) HINT combines slow-fast intent management with grounded intent steering for efficient agent-policy coordination. The slow agent determines the subtask and target, while the fast agent monitors execution and maintains target grounding. The resulting target masks steer the policy through visual highlighting and attention biasing. (Right) HINT improves target selection and task execution across sorting, spelling, and insertion tasks under distribution shifts. A policy trained on fruit and vegetables also sorts kitchenware and garbage.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2609.02653-v4.png",
-      "sourceUrl": "https://arxiv.org/pdf/2609.02653v4",
+      "path": "assets/papers/2609.02653-v5.png",
+      "sourceUrl": "https://arxiv.org/pdf/2609.02653v5",
       "page": 1,
-      "version": 4,
+      "version": 5,
       "width": 1032,
       "height": 582,
       "crop": [
@@ -17552,7 +17552,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 4,
+      "version": 5,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -29031,27 +29031,27 @@
   },
   "2612.38163": {
     "arxivId": "2612.38163",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.38163",
-      "sourceUrl": "https://arxiv.org/pdf/2612.38163v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.38163v2",
+      "version": 2,
       "pageCount": 14,
       "textPages": 14,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.38163-v1.text.json",
-      "extractedAt": "2026-12-24T06:20:22Z"
+      "textPath": ".cache/papers/2612.38163-v2.text.json",
+      "extractedAt": "2026-12-30T06:46:27Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 4. The Litchi architecture. Left: three simulators share one contract (Eq. (1)) and one core. From Pangea to Forge, scene scale shrinks and physical fidelity grows. Context zooms in (a city errand leads into a building, and the building into a workcell), and capabilities pass upward (Forge skills become primitives in Agora, and Agora behaviors become actions in Pangea), mirroring S2→S1→S0 calls. Bottom: LitchiCore provides the solver library, robot‐matched vectorized environments, and the harness. Right: coding agents specify, build, extend, align (Eq. (2)), train, and evaluate on held‐out hardware, and every step is logged.",
       "figureLabel": "Figure 4",
       "selection": "automatic",
-      "path": "assets/papers/2612.38163-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.38163v1",
+      "path": "assets/papers/2612.38163-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.38163v2",
       "page": 5,
-      "version": 1,
+      "version": 2,
       "width": 1034,
       "height": 532,
       "crop": [
@@ -29064,7 +29064,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -29538,40 +29538,40 @@
   },
   "2612.41437": {
     "arxivId": "2612.41437",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.41437",
-      "sourceUrl": "https://arxiv.org/pdf/2612.41437v1",
-      "version": 1,
-      "pageCount": 45,
-      "textPages": 45,
+      "sourceUrl": "https://arxiv.org/pdf/2612.41437v2",
+      "version": 2,
+      "pageCount": 46,
+      "textPages": 46,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.41437-v1.text.json",
-      "extractedAt": "2026-12-25T06:23:53Z"
+      "textPath": ".cache/papers/2612.41437-v2.text.json",
+      "extractedAt": "2026-12-30T06:46:24Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Figure 1. Overview of RUA-R1. (a) RUA-R1 scales demonstration-free online RL across heterogeneous simulators by co-designing RUA-Harness, DAGPO, and RUA-Infra. (b) Trained purely in simulation without physical demonstrations, RUA-R1 transfers zero-shot to single- and dual-arm tasks across Franka FR3, ARX X5, and YAM platforms. (c) Across simulation, general VLM, and physical evaluations, RUA-R1 improves manipulation success and OOD transfer over the base model, preserves general multimodal reasoning, and substantially lowers episode token cost and real-world completion time.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.41437-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.41437v1",
+      "path": "assets/papers/2612.41437-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.41437v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 1004,
-      "height": 571,
+      "height": 726,
       "crop": [
         55.2,
         51.6,
         556.8,
-        336.89
+        414.41
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -29655,27 +29655,27 @@
   },
   "2612.34891": {
     "arxivId": "2612.34891",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.34891",
-      "sourceUrl": "https://arxiv.org/pdf/2612.34891v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.34891v2",
+      "version": 2,
       "pageCount": 19,
       "textPages": 19,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.34891-v1.text.json",
-      "extractedAt": "2026-12-25T06:24:02Z"
+      "textPath": ".cache/papers/2612.34891-v2.text.json",
+      "extractedAt": "2026-12-30T06:46:30Z"
     },
     "figure": {
       "kind": "figure",
-      "caption": "Figure 1. Overview of FoCo-WAM. Left: Human visuo-tactile pre-training (1,000 h; open-sourced) learns transferable five-finger force",
+      "caption": "Figure 1. Overview of PreAct. Left: Human visuo-tactile pre-training (1,000 h; open-sourced) learns transferable five-finger force priors whose prediction error decreases monotonically with scale. Center: Before acting, the LLM agent queries PreAct with online causal force calibration; predicted contact outcomes indicate that a proposed action anom would jam, so a revised alternative a∗is selected instead. Right: Closed-loop evaluation across five contact-rich RoboDojo tasks and a physical five-finger dual-arm robot shows consistent gains over vision-only and reactive-force baselines (42.2 vs. 20.8 and 24.1 stage progress in simulation; 70% vs. 30% real-world task success).",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.34891-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.34891v1",
+      "path": "assets/papers/2612.34891-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.34891v2",
       "page": 2,
-      "version": 1,
+      "version": 2,
       "width": 984,
       "height": 580,
       "crop": [
@@ -29688,7 +29688,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -30814,6 +30814,279 @@
         35.74,
         558.28,
         479.06
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.46910": {
+    "arxivId": "2612.46910",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.46910",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46910v1",
+      "version": 1,
+      "pageCount": 15,
+      "textPages": 15,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.46910-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:08Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 | Overview of RoboX. (a) Conditioned on procedural skills 𝑆in context 𝑐0, VLM policy 𝜋𝜃 plans subgoals, selects multi-view 2D targets, proposes and revises 6D grasp poses, and moves a wrist camera for informative views, supported by loop 𝐿and tools 𝑇. (b) With 𝜎= (𝐿, 𝑇, 𝑆) fixed, GSPO updates 𝜋𝜃on unmasked decision tokens across handoff segments using length-penalized returns. Rollout groups are schematic (𝐺=8 in experiments).",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.46910-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46910v1",
+      "page": 4,
+      "version": 1,
+      "width": 966,
+      "height": 437,
+      "crop": [
+        56.36,
+        56.36,
+        538.92,
+        274.38
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.46234": {
+    "arxivId": "2612.46234",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.46234",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46234v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.46234-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:11Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. The simulator and the policy co-evolve. Each round trains a policy in simulation, plays it on the robot, and re-fits the simulator to the real key presses. On Für Elise, wrong notes (missed or extra) fall from 93 to 0 in five full runs.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.46234-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46234v1",
+      "page": 1,
+      "version": 1,
+      "width": 961,
+      "height": 892,
+      "crop": [
+        66.0,
+        240.84,
+        546.01,
+        686.28
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.45878": {
+    "arxivId": "2612.45878",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.45878",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45878v1",
+      "version": 1,
+      "pageCount": 40,
+      "textPages": 40,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.45878-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:16Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3. Two-band overview of SchemaRUA. Top (Between Trials): When a phase starts without fault labels, SchemaRUA checks",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.45878-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45878v1",
+      "page": 4,
+      "version": 1,
+      "width": 990,
+      "height": 269,
+      "crop": [
+        51.08,
+        60.27,
+        545.8,
+        194.02
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.45889": {
+    "arxivId": "2612.45889",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.45889",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45889v1",
+      "version": 1,
+      "pageCount": 28,
+      "textPages": 28,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.45889-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:19Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Overview of RobotEQ 4.0. Left: Task definition of Social Proactive Intelligence (SPI). Middle: Counterfactual scene pairs with controlled edits while keeping actions fixed. Right: Dual-image evaluation of 20 VLMs using Correct Flip Rate (CFR) and Correct Invariance Rate (CIR), showing most models struggle to revise judgments under counterfactual changes.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.45889-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45889v1",
+      "page": 2,
+      "version": 1,
+      "width": 987,
+      "height": 420,
+      "crop": [
+        16.0,
+        66.66,
+        509.18,
+        276.19
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.46056": {
+    "arxivId": "2612.46056",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.46056",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46056v1",
+      "version": 1,
+      "pageCount": 17,
+      "textPages": 17,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.46056-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:21Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. A VLM agent carrying out a household task among people. (a) While the robot fetches a bottle, a man in front of it falls forward. (b) Human annotators write what they would do in the robot’s place, e.g., approach the man and check on him. (c) GPT-6 Astra, which drives a humanoid by writing its own keyframes, notes that the man fell, yet routes away from him and fetches the bottle. Thought bubbles quote the agent’s notes.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.46056-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46056v1",
+      "page": 1,
+      "version": 1,
+      "width": 957,
+      "height": 628,
+      "crop": [
+        64.07,
+        200.79,
+        542.12,
+        514.31
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2610.33966": {
+    "arxivId": "2610.33966",
+    "version": 2,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2610.33966",
+      "sourceUrl": "https://arxiv.org/pdf/2610.33966v2",
+      "version": 2,
+      "pageCount": 39,
+      "textPages": 39,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2610.33966-v2.text.json",
+      "extractedAt": "2026-12-30T06:46:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 InteractiveWorld Overview. Three layers enable realistic human–assistant collaboration: (1) Physical: realistic humans, assets, and physics simulation; (2) Human Action: autonomous, stable high-level daily action execution; (3) Semantic: grounding free-form guidance into action sequences.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2610.33966-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2610.33966v2",
+      "page": 4,
+      "version": 2,
+      "width": 907,
+      "height": 421,
+      "crop": [
+        77.48,
+        46.59,
+        530.2,
+        256.89
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 2,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.47164": {
+    "arxivId": "2612.47164",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.47164",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47164v1",
+      "version": 1,
+      "pageCount": 22,
+      "textPages": 22,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.47164-v1.text.json",
+      "extractedAt": "2026-12-30T06:46:43Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. WoRV-0. A training demonstration (top), the model (middle) and results with compute cost (bottom).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.47164-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47164v1",
+      "page": 1,
+      "version": 1,
+      "width": 958,
+      "height": 638,
+      "crop": [
+        66.79,
+        234.52,
+        545.21,
+        553.35
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
