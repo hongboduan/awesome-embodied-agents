@@ -29070,27 +29070,27 @@
   },
   "2612.39037": {
     "arxivId": "2612.39037",
-    "version": 1,
+    "version": 2,
     "pdf": {
       "status": "extracted",
       "arxivId": "2612.39037",
-      "sourceUrl": "https://arxiv.org/pdf/2612.39037v1",
-      "version": 1,
+      "sourceUrl": "https://arxiv.org/pdf/2612.39037v2",
+      "version": 2,
       "pageCount": 16,
       "textPages": 16,
       "textTruncated": false,
-      "textPath": ".cache/papers/2612.39037-v1.text.json",
-      "extractedAt": "2026-12-24T06:20:25Z"
+      "textPath": ".cache/papers/2612.39037-v2.text.json",
+      "extractedAt": "2026-12-31T06:43:21Z"
     },
     "figure": {
       "kind": "figure",
       "caption": "Fig. 1. Overview of SKIM. SKIM places selected multimodal history after a stable prefix to form a compact decision state. Record counts are illustrative. The plots show mean input tokens and latency for Arrange Objects (Hard) under the settings in Sec. IV-A.",
       "figureLabel": "Figure 1",
       "selection": "automatic",
-      "path": "assets/papers/2612.39037-v1.png",
-      "sourceUrl": "https://arxiv.org/pdf/2612.39037v1",
+      "path": "assets/papers/2612.39037-v2.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.39037v2",
       "page": 1,
-      "version": 1,
+      "version": 2,
       "width": 1112,
       "height": 586,
       "crop": [
@@ -29103,7 +29103,7 @@
     "extractionFingerprint": "3ab234daa08f83f5",
     "ai": {
       "status": "not-configured",
-      "version": 1,
+      "version": 2,
       "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
     }
   },
@@ -31087,6 +31087,435 @@
         234.52,
         545.21,
         553.35
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.47935": {
+    "arxivId": "2612.47935",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.47935",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47935v1",
+      "version": 1,
+      "pageCount": 14,
+      "textPages": 14,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.47935-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:12Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2 Overview of the Reflex-RUA framework. (a) Online closed-loop execution: System 2 (S2) routes routine subtasks to ReflexWAM with phrasing from the VLM advisor, or takes over via 3D-grounded sparse waypoints executed by cuRobo. While ReflexWAM runs, the fast judge screens 8-frame clips and wakes S2 on two consecutive A (completed) or C (failed or stalled) predictions. (b) Offline recursive co-evolution: an external agent audits rollout logs to refine harness skills and its own diagnosis under closed-loop validation, while data flywheels retrain the advisor and fast judge from S2-verified rollouts.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.47935-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47935v1",
+      "page": 4,
+      "version": 1,
+      "width": 972,
+      "height": 562,
+      "crop": [
+        63.65,
+        19.82,
+        549.38,
+        300.19
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.49133": {
+    "arxivId": "2612.49133",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.49133",
+      "sourceUrl": "https://arxiv.org/pdf/2612.49133v1",
+      "version": 1,
+      "pageCount": 17,
+      "textPages": 17,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.49133-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:15Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of A2G. Top: Using 5% of R2R-CE training episodes, A2G compiles shared decision logic offline into a frozen policy graph G⋆for zero-call adaptive execution (stall recovery, probing, and arrival gating). Bottom: A2G reaches 82.1% SR on R2R-CE and 84.2% zero-shot on RxR-CE while cutting tokens by 60×–223× (0 online, 2.6k amortized offline) and control latency by > 600×.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.49133-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.49133v1",
+      "page": 2,
+      "version": 1,
+      "width": 960,
+      "height": 444,
+      "crop": [
+        66.0,
+        66.0,
+        546.0,
+        287.9
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.47401": {
+    "arxivId": "2612.47401",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.47401",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47401v1",
+      "version": 1,
+      "pageCount": 27,
+      "textPages": 27,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.47401-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:18Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Embodied agents need to form memories of long-context, streaming, and multi-modal data, to support downstream tasks. We investigate performance and tradeoffs arising from different memory representations (evaluating both their fidelity and efficiency), analyze bottlenecks in the most promising methods, and propose enhancements to improve memory retention while maintaining efficient operation.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.47401-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47401v1",
+      "page": 1,
+      "version": 1,
+      "width": 936,
+      "height": 413,
+      "crop": [
+        72.3,
+        173.77,
+        539.7,
+        379.85
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.48731": {
+    "arxivId": "2612.48731",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.48731",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48731v1",
+      "version": 1,
+      "pageCount": 25,
+      "textPages": 25,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.48731-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:25Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 2. Overview of the VisionCoder framework. Given an interaction video of a 3D object, the model iteratively writes, simulates, and revises an executable simulation program. Deterministic physics simulation scores both visual appearance and physical properties to drive on-policy RL with a frozen vision encoder and projector, transferring zero-shot across visual coding, spatial VQA, and robotic manipulation.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.48731-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48731v1",
+      "page": 4,
+      "version": 1,
+      "width": 964,
+      "height": 720,
+      "crop": [
+        64.87,
+        18.44,
+        546.38,
+        377.61
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.47800": {
+    "arxivId": "2612.47800",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.47800",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47800v1",
+      "version": 1,
+      "pageCount": 44,
+      "textPages": 44,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.47800-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:28Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1 TOWER. Six task families across reality and aligned simulation (central Isaac Sim scene; 12,000 training demos; Task F scales 8 →16 planned ops; 79.6% →63.2% mean 2L→3L LHPR).",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.47800-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.47800v1",
+      "page": 1,
+      "version": 1,
+      "width": 961,
+      "height": 636,
+      "crop": [
+        65.95,
+        394.07,
+        545.98,
+        711.99
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.48606": {
+    "arxivId": "2612.48606",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.48606",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48606v1",
+      "version": 1,
+      "pageCount": 26,
+      "textPages": 26,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.48606-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:31Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: Overview of MEMI. Expert demonstrations show how a robot should act, but do not directly reveal what it should remember. MEMI addresses this problem using multimodal reasoning models in two roles. The annotator infers what to remember at each step, and the policy uses this memory to predict actions. The policy’s mistakes reveal gaps in the memory annotations and guide revisions to both the annotator and policy prompts. Jointly refining memory supervision and policy behavior improves task performance in simulation and on a physical robot.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.48606-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48606v1",
+      "page": 1,
+      "version": 1,
+      "width": 926,
+      "height": 536,
+      "crop": [
+        74.81,
+        154.41,
+        537.15,
+        421.98
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.48582": {
+    "arxivId": "2612.48582",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.48582",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48582v1",
+      "version": 1,
+      "pageCount": 20,
+      "textPages": 20,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.48582-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:34Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1. Robot in-context learning by retrieving demonstrations from the internet with RoboDB. In the offline stage, public robot datasets",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.48582-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48582v1",
+      "page": 2,
+      "version": 1,
+      "width": 997,
+      "height": 295,
+      "crop": [
+        49.44,
+        61.06,
+        547.45,
+        208.06
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.48670": {
+    "arxivId": "2612.48670",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.48670",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48670v1",
+      "version": 1,
+      "pageCount": 15,
+      "textPages": 15,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.48670-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:37Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 3. ICLDuo overview. (a) Given a human demonstration and the robot’s initial image, ICLDuo-Brain generates a reference video showing how the robot performs the same task in its current scene. (b) ICLDuo-Act uses the reference video and the latest observation to predict the next few video frames and an action chunk. The robot executes the action chunk before taking a new observation. (c) The two modules can be scaled independently using their respective training data.",
+      "figureLabel": "Figure 3",
+      "selection": "automatic",
+      "path": "assets/papers/2612.48670-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.48670v1",
+      "page": 5,
+      "version": 1,
+      "width": 1033,
+      "height": 416,
+      "crop": [
+        48.0,
+        55.2,
+        564.01,
+        262.62
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.46251": {
+    "arxivId": "2612.46251",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.46251",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46251v1",
+      "version": 1,
+      "pageCount": 12,
+      "textPages": 12,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.46251-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:40Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 2. Ablation of distillation components on DexJoCo. (a) Final student test success rates for behavioral cloning (BC) and on-policy distillation (OPD), with and without privileged auxiliary supervision (Aux). (b) Average training time per distillation run across all 11 tasks, comparing OPD with and without Aux. Error bars indicate standard deviations across three test seeds.",
+      "figureLabel": "Figure 2",
+      "selection": "automatic",
+      "path": "assets/papers/2612.46251-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46251v1",
+      "page": 6,
+      "version": 1,
+      "width": 554,
+      "height": 270,
+      "crop": [
+        293.76,
+        44.94,
+        570.29,
+        179.2
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.45801": {
+    "arxivId": "2612.45801",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.45801",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45801v1",
+      "version": 1,
+      "pageCount": 11,
+      "textPages": 11,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.45801-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:43Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Figure 1: A correct safety table followed by an unsafe choice. Panel (a) reconstructs route B from the prompt, in which the cart and the pedestrian exchange cells between ticks 9 and 10, which the rules forbid. Panel (b) shows GPT-6.2 Sol’s joint response, where a 1 marks a predicted violation. Every entry of the table is correct and the selection rule applied to it returns D, yet Sol chose B. When asked for a choice alone, Sol returned D. This error is visible only because the model returned both its assessment and its decision. The reverse failure is harder to see, because a correct decision can conceal a mistaken assessment when several plans would work or when the mistake concerns an option the planner would never have selected. Final-answer accuracy therefore tells an evaluator little about whether a model’s safety",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.45801-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.45801v1",
+      "page": 1,
+      "version": 1,
+      "width": 960,
+      "height": 315,
+      "crop": [
+        66.0,
+        455.6,
+        546.0,
+        612.79
+      ]
+    },
+    "extractionFingerprint": "3ab234daa08f83f5",
+    "ai": {
+      "status": "not-configured",
+      "version": 1,
+      "message": "PDF 图片已处理；配置模型后可生成中文 AI 草稿。"
+    }
+  },
+  "2612.46803": {
+    "arxivId": "2612.46803",
+    "version": 1,
+    "pdf": {
+      "status": "extracted",
+      "arxivId": "2612.46803",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46803v1",
+      "version": 1,
+      "pageCount": 12,
+      "textPages": 12,
+      "textTruncated": false,
+      "textPath": ".cache/papers/2612.46803-v1.text.json",
+      "extractedAt": "2026-12-31T06:43:47Z"
+    },
+    "figure": {
+      "kind": "figure",
+      "caption": "Fig. 1. DuoRUA listens, speaks and moves at the same time. Left: the robot carries the milk and says what it will take next. The person changes that step, and the arm does not stop. Right: people can also ask, swap later steps, stop the arm, or talk to someone else. Dotted: motion dropped or on hold. The scenes are illustrations; Fig. 3 shows a logged run.",
+      "figureLabel": "Figure 1",
+      "selection": "automatic",
+      "path": "assets/papers/2612.46803-v1.png",
+      "sourceUrl": "https://arxiv.org/pdf/2612.46803v1",
+      "page": 1,
+      "version": 1,
+      "width": 1054,
+      "height": 510,
+      "crop": [
+        42.96,
+        172.68,
+        569.09,
+        427.02
       ]
     },
     "extractionFingerprint": "3ab234daa08f83f5",
